@@ -902,7 +902,7 @@ add_filter( 'rank_math/json_ld', function ( $data, $jsonld ) {
 	}
 	$url  = get_permalink( 3147 );
 	$home = home_url( '/' );
-	$name = 'Quà Moissanite Noel & Năm mới 2027: bông tai, mặt dây chuyền bạc S925';
+	$name = 'Quà Moissanite Noel và Năm mới 2027: bông tai, mặt dây chuyền bạc S925';
 	$desc = 'Bông tai nụ và mặt dây chuyền Moissanite 4 li, 5 li trên bạc S925 xi bạch kim, kèm thẻ kiểm định GRA, hộp quà sẵn. Nội thành TP.HCM đặt trước 19h giao hỏa tốc 4 giờ, miễn phí ship.';
 
 	// Landing không phải bài báo: bỏ NewsArticle/Article và Person tác giả.
@@ -964,7 +964,7 @@ add_filter( 'rank_math/json_ld', function ( $data, $jsonld ) {
 		'@id'             => $url . '#breadcrumb',
 		'itemListElement' => array(
 			array( '@type' => 'ListItem', 'position' => 1, 'name' => 'Trang chủ', 'item' => $home ),
-			array( '@type' => 'ListItem', 'position' => 2, 'name' => 'Quà Moissanite Noel & Năm mới 2027', 'item' => $url ),
+			array( '@type' => 'ListItem', 'position' => 2, 'name' => 'Quà Moissanite Noel và Năm mới 2027', 'item' => $url ),
 		),
 	);
 	$data['oplItemList'] = array(
