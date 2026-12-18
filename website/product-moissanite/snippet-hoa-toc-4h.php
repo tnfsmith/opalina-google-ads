@@ -1,4 +1,4 @@
-/* Dòng "Giao hỏa tốc 4 giờ nội thành TP.HCM" ngay dưới dải niềm tin (gần nút Mua) cho 4 sản phẩm Moissanite chạy Google Ads.
+/* Dòng "Giao hỏa tốc 4 giờ nội thành TP.HCM" ngay dưới nút Thêm vào giỏ / Mua ngay cho 4 sản phẩm Moissanite chạy Google Ads.
  * Nguồn: github.com/tnfsmith/opalina-google-ads/tree/main/website/product-moissanite . Tắt snippet này để trả lại như cũ. */
 add_action('wp_footer', function () {
 	if ( ! is_singular( 'product' ) || ! in_array( get_the_ID(), array( 1545, 1546, 1547, 1548 ), true ) ) {
@@ -14,7 +14,7 @@ add_action('wp_footer', function () {
 </style>
 <script id="opl-hoa-toc-4h-js" data-no-optimize="1" data-no-defer="1">
 (function(){
-  var t=document.querySelector('.opl-trust'); if(!t||document.querySelector('.opl-ship4h'))return;
+  var t=document.querySelector('form.variations_form.cart, form.cart')||document.querySelector('.opl-trust'); if(!t||document.querySelector('.opl-ship4h'))return;
   var d=document.createElement('div'); d.className='opl-ship4h';
   d.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Nội thành TP.HCM:</b> giao hỏa tốc trong 4 giờ, miễn phí ship.</span><a href="https://zalo.me/0935231818" target="_blank" rel="noopener">Cần gấp?</a>';
   t.parentNode.insertBefore(d,t.nextSibling);
