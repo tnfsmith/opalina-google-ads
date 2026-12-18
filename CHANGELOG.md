@@ -48,3 +48,11 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Chưa có lượt hiển thị (chiến dịch vừa bắt đầu học).
 
 **Tạo repo này** để agent khác tiếp quản được.
+
+**18:45: header và footer theo mùa cho 2 trang landing** (anh Thai yêu cầu: đồng bộ header/footer với body trang Noel và Tết, không ảnh hưởng trang chủ, logo không được chìm vào nền)
+- Trang [Quà Noel & Năm mới](https://opalina.vn/qua-noel-nam-moi/) (page 2964): header và footer nền xanh thông, chữ kem, điểm nhấn vàng kim.
+- Trang [Quà Tết 2027](https://opalina.vn/qua-tet-2027/) (page 2969): header và footer nền đỏ son, chữ kem, điểm nhấn vàng kim.
+- Logo ở header và footer: chữ đổi sang vàng sáng, thêm viền sáng nhẹ và quầng sáng; mũ Noel / hoa mai Tết có bóng sáng để nổi trên nền tối. Header dính khi cuộn và thanh công cụ dưới cùng trên điện thoại cũng đổi theo.
+- Cách làm: thêm snippet mới #19 trong Code Snippets "Header + footer theo mùa cho trang Quà Noel (2964) và Quà Tết (2969)", chỉ in CSS khi `is_page(2964, 2969)`. Không sửa theme, header builder, footer, hay snippet cũ nào (#14 đến #18 giữ nguyên). Mã nguồn: [website/](website/).
+- Hoàn tác: tắt snippet #19 trong Snippets, rồi xóa cache LiteSpeed 2 trang (Toolbox > Purge > Post ID 2964, 2969).
+- Kiểm tra: đã xóa cache LiteSpeed theo Post ID 2964, 2969. Khách chưa đăng nhập tải 2 trang thấy CSS mới; trang chủ không có CSS này, header trang chủ vẫn nền kem như cũ. Đã xem thử desktop và mobile (390px).
