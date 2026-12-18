@@ -38,7 +38,7 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 4. **Thứ Hai 21/12:** viết báo cáo tuần đầu.
 5. **Website:** ghi rõ "free ship nội thành TP.HCM" và "giao hỏa tốc 4 giờ" trên trang sản phẩm, để khớp với quảng cáo.
 6. **Video:** đủ 3 khổ, cả 2 nhóm đạt Excellent (18/12).
-7. **Landing page:** khi trang mới xong, hỏi anh Thai trước khi đổi Final URL.
+7. **Landing page:** đã dùng `/qua-moissanite/` làm Final URL cho 2 nhóm từ 18/12 21:20. So sánh tỷ lệ chuyển đổi sau 7 ngày.
 8. **01/01/2027, khoảng 15:00 giờ Việt Nam:** chiến dịch tự dừng (tài khoản dùng múi giờ GMT-8). Viết tổng kết và đề xuất cho Tết Nguyên đán.
 
 ## Quy ước về thông tin trong repo

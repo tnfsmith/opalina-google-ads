@@ -41,7 +41,7 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 ## Nhóm tài sản 1: Bong tai nu Moissanite
 
 - **Sản phẩm (listing group, lọc theo Item ID):** `gla_2719` đến `gla_2726` (bông tai nụ trắng và xanh lá, mọi biến thể)
-- **Final URL:** `https://opalina.vn/san-pham/bong-tai-nu-3-canh-moissanite-trang-4-li-bac-s925/`
+- **Final URL:** `https://opalina.vn/qua-moissanite/#bong-tai` (từ 18/12 21:20; trước đó là trang sản phẩm bông tai trắng 4 li)
 - **Trạng thái:** Eligible. Độ mạnh quảng cáo: Poor (xem phần "Việc cải thiện")
 
 **13 tiêu đề (tối đa 30 ký tự):**
@@ -83,7 +83,7 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 ## Nhóm tài sản 2: Mat day Moissanite
 
 - **Sản phẩm (listing group):** `gla_2357`, `gla_2359`, `gla_2360`, `gla_2362`, `gla_2730`, `gla_2731`, `gla_2732`, `gla_2733` (mặt dây trắng và xanh lá, mặt lẻ, dây, combo)
-- **Final URL:** `https://opalina.vn/san-pham/mat-day-moissanite-trang-5-li-bac-s925-xi-bach-kim/`
+- **Final URL:** `https://opalina.vn/qua-moissanite/#mat-day` (từ 18/12 21:20; trước đó là trang sản phẩm mặt dây trắng 5 li)
 - **Trạng thái:** Eligible. Độ mạnh quảng cáo: Poor
 
 **13 tiêu đề:**

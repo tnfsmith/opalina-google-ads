@@ -69,3 +69,10 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Từ 4 clip dọc, tạo bản vuông 1:1 (cắt giữa khung) và ngang 16:9 (clip dọc ở giữa, nền mờ), lưu ở `assets/ads-videos/`. Đăng qua kênh lưu trữ quảng cáo như lần trước.
 - Mỗi nhóm giờ có 6 video. Kiểm tra: độ mạnh quảng cáo cả 2 nhóm là **Excellent**, Google báo không có vấn đề chính sách.
 - Trang sản phẩm (chỉ đọc, không sửa): đã có nút "Mua Ngay" đưa thẳng tới thanh toán, dock Zalo/Messenger nổi trên di động, dòng giao hỏa tốc 4 giờ. Bộ ảnh sản phẩm chưa có ảnh hộp quà và thẻ GRA. Phần hỏi đáp còn ghi "nội thành nhận sau 1–2 ngày". Có 0 đánh giá.
+
+**21:20: đổi Final URL sang landing page mới** (anh Thai duyệt "Công khai + đổi Final URL" ở luồng landing page)
+- Nhóm "Bong tai nu Moissanite": `https://opalina.vn/qua-moissanite/#bong-tai` (trước đó là trang sản phẩm bông tai trắng 4 li).
+- Nhóm "Mat day Moissanite": `https://opalina.vn/qua-moissanite/#mat-day` (trước đó là trang sản phẩm mặt dây trắng 5 li).
+- Google đặt gclid và hậu tố URL trước dấu `#`, nên đo lường không bị ảnh hưởng. Nút "Mua ngay" trên landing đưa thẳng tới /checkout/, nên chuyển đổi G4W vẫn ghi như cũ.
+- Kiểm tra: mở lại 2 nhóm thấy URL mới đã lưu, Google báo không có vấn đề chính sách, độ mạnh quảng cáo vẫn Excellent.
+- Quảng cáo mua sắm (Shopping) vẫn dẫn về trang sản phẩm theo Merchant Center.
