@@ -65,3 +65,10 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - 21:15: **công khai** `/qua-moissanite/` (anh Thai chọn "Công khai + đổi Final URL"). Luồng Google Ads đổi Final URL lúc 21:20: bông tai → `#bong-tai`, mặt dây → `#mat-day`. Không đổi slug và 2 anchor này nếu chưa báo.
 - Kiểm tra: trang trả 200 khi chưa đăng nhập, kể cả có UTM và gclid; năm 1988, 1990, 1995 ra đúng Đại Lâm Mộc, Lộ Bàng Thổ, Sơn Đầu Hỏa; video tự chạy khi cuộn tới. Đã xóa cache LiteSpeed cho 3147 và 1545–1548.
 - Lưu ý: tham số `?m=` trên URL là tham số lưu trữ của WordPress, sẽ ra 404. Đừng dùng nó khi gắn tham số quảng cáo.
+
+**21:52–22:20: landing `/qua-moissanite/` theo yêu cầu anh Thai** (anh yêu cầu trong luồng landing)
+- Header và footer dùng chung giao diện Noel: thêm page 3147 vào snippet #19 (header/footer theo mùa) ngay trên site. Mã nguồn snippet #19 nằm ở nhánh của luồng header, cần thêm `3147` ở đó cho khớp.
+- Dải "Trợ lý AI phong thủy Opalina · Tư vấn miễn phí" như trang Noel; nút đỏ "Tư vấn AI miễn phí" ở hero, nút nổi (máy tính, hiện sau khi cuộn qua hero) và trên thanh mua di động. Bấm mở popup Trợ lý AI Opalina của site.
+- Phong thủy rút gọn: chỉ nhập năm sinh dương lịch, kết quả hiện ngay dưới ô, không popup.
+- SEO/GEO: title, mô tả, ảnh chia sẻ riêng (media 3165), bảng giá tĩnh "Tóm tắt nhanh", schema Breadcrumb/ItemList/FAQ/Video, bỏ NewsArticle. Chi tiết ở `website/landing-moissanite/README.md`. Slug và anchor `#bong-tai`, `#mat-day` giữ nguyên.
+- Kiểm tra: trang 200 khi chưa đăng nhập, schema đọc được (1 khối JSON-LD), og:image mới, nhập 1990 ra Canh Ngọ Lộ Bàng Thổ, nút AI mở popup, xem máy tính và di động 390px. Đã xóa cache LiteSpeed page 3147.
