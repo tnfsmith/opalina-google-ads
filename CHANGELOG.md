@@ -57,3 +57,10 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Kiểm tra: cả 2 nhóm lưu xong, Google báo không có vấn đề chính sách. Độ mạnh quảng cáo đang tính lại (trước khi lọc, nhóm bông tai đạt Good).
 - Chưa gắn video: thư viện chỉ có video ngọc trai.
 - Mâu thuẫn còn mở: trang chính sách vận chuyển ghi 3 đến 7 ngày cho mọi đơn, chưa nhắc giao 4 giờ nội thành TP.HCM như quảng cáo. Chờ anh Thai quyết.
+
+**19:50: gắn video** (anh Thai gửi 4 clip, chọn đăng qua kênh lưu trữ quảng cáo của YouTube)
+- 4 clip dọc 9:16, 12 đến 18 giây, chuyển sang H.264, lưu ở `assets/ads-videos/`.
+- Đăng lên YouTube ở chế độ không công khai, qua kênh lưu trữ do YouTube tạo cho quảng cáo, không dùng kênh cá nhân đang đăng nhập.
+- Nhóm bông tai: clip bông tai xanh lá và trắng. Nhóm mặt dây: clip mặt dây xanh lá và trắng.
+- Kiểm tra: bảng nhóm tài sản hiện "+2 videos" ở cả 2 nhóm, Google báo không có vấn đề chính sách.
+- Lưu ý: agent không nghe được nhạc nền. Nếu YouTube báo bản quyền âm thanh thì phải thay nhạc.

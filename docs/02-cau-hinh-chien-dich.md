@@ -146,6 +146,6 @@ Không xóa. Tạm dừng giữ nguyên lịch sử, bật lại được.
 
 ## Việc cải thiện (chưa làm)
 
-- **Video:** chưa có. Thư viện chỉ có video ngọc trai (sai sản phẩm) nên không gắn. Cần video Moissanite dưới 60 giây (dọc 9:16 hoặc vuông).
+- **Video:** mỗi nhóm có 2 video dọc 9:16 (file trong `assets/ads-videos/`, đăng không công khai qua kênh lưu trữ quảng cáo của YouTube). Nên thêm video ngang 16:9 và vuông 1:1.
 - Thêm từ khóa phủ định cấp tài khoản: vàng, giá rẻ, sỉ, cũ, PNJ, DOJI, Bảo Tín, kim cương thật.
 - Sửa các ảnh bị từ chối (đúng tỷ lệ, không có chữ đè, không viền).
