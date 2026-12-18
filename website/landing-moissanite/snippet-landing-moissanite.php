@@ -228,10 +228,10 @@ body{overflow-x:clip}
 .oplm .fs-ai a{color:#ead6a2;font-weight:700;text-decoration:underline}
 .oplm .fs-ai .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2);margin-right:4px}
 .oplm .fs-right{position:relative;min-height:440px;display:grid;place-items:center}
-.oplm .fs-wheel{position:relative;width:min(400px,86vw);aspect-ratio:1;transition:opacity .4s,transform .4s}
+.oplm .fs-wheel{--rad:162px;position:relative;width:min(400px,86vw);aspect-ratio:1;transition:opacity .4s,transform .4s}
 .oplm .fs-wheel svg{position:absolute;inset:0;width:100%;height:100%;animation:oplm-rot 40s linear infinite}
 @keyframes oplm-rot{to{transform:rotate(360deg)}}
-.oplm .fs-wheel .el{position:absolute;left:50%;top:50%;--r:42%;transform:translate(-50%,-50%) rotate(calc(var(--a)*72deg)) translateY(calc(var(--r)*-1)) rotate(calc(var(--a)*-72deg));display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.85);transition:transform .4s}
+.oplm .fs-wheel .el{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(calc(var(--a)*72deg)) translateY(calc(var(--rad)*-1)) rotate(calc(var(--a)*-72deg));display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.85);transition:transform .4s}
 .oplm .fs-wheel .el i{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 10%,var(--c) 45%,rgba(0,0,0,.5));box-shadow:0 0 24px -2px var(--c);transition:transform .4s,box-shadow .4s}
 .oplm .fs-wheel .el.hit i{transform:scale(1.35);box-shadow:0 0 0 6px rgba(255,255,255,.15),0 0 40px 6px var(--c)}
 .oplm .fs-wheel .el.dim{opacity:.35}
@@ -243,7 +243,7 @@ body{overflow-x:clip}
 .oplm .fs-result .hd{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:10px}
 .oplm .fs-result .hd b{font-family:Lora,serif;font-size:22px;color:#ead6a2}
 .oplm .fs-result .hd span{font-size:13.5px;color:rgba(255,255,255,.75)}
-.oplm .fs-result .why{font-size:14px;color:rgba(255,255,255,.85);margin-bottom:14px}
+.oplm .fs-result .fs-why{font-size:14px;color:rgba(255,255,255,.85);margin-bottom:14px}
 .oplm .fs-result .bars{display:grid;gap:8px;margin-bottom:16px}
 .oplm .fs-result .bar{display:grid;grid-template-columns:96px 1fr 44px;gap:10px;align-items:center;font-size:13px}
 .oplm .fs-result .bar .tr{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
@@ -332,7 +332,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   .oplm .fs-form{flex-direction:column}
   .oplm .fs-form .btn{width:100%}
   .oplm .fs-picks{grid-template-columns:1fr}
-  .oplm .fs-wheel{width:min(320px,80vw)}
+  .oplm .fs-wheel{width:min(320px,80vw);--rad:min(128px,32vw)}
   .oplm .fs-wheel .el i{width:38px;height:38px}
   .oplm .ways{grid-template-columns:1fr}
   .oplm .fs-result .bar{grid-template-columns:84px 1fr 40px}
@@ -758,7 +758,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
     var picks=byTone(best).map(function(p){return '<a class="fs-pick" href="#'+p.anchor+'" data-anchor="'+p.anchor+'"><img src="'+img(p,p.imgs[0]).replace('-683x1024','-150x150')+'" alt=""><span><b>'+p.name+'</b><span>Từ '+vnd(pmin(p))+'</span></span></a>';}).join('');
     var nm={w:'Moissanite Trắng',g:'Moissanite Xanh lá'};
     res.innerHTML='<div class="hd"><b>'+(who==='gift'?'Người nhận':'Bạn')+' mệnh '+el+'</b><span>Năm '+y+' · '+CAN[c]+' '+CHI[z]+' · '+n+'</span></div>'+
-      '<p class="why">Sắc hợp nhất: <b>'+nm[best]+'</b>. '+F[best][1]+'.</p>'+
+      '<p class="fs-why">Sắc hợp nhất: <b>'+nm[best]+'</b>. '+F[best][1]+'.</p>'+
       '<div class="bars"><div class="bar"><span>'+nm[best].replace('Moissanite ','Đá ')+'</span><div class="tr"><i data-w="'+F[best][0]+'"></i></div><em>'+F[best][0]+'%</em></div>'+
       '<div class="bar"><span>'+nm[other].replace('Moissanite ','Đá ')+'</span><div class="tr"><i data-w="'+F[other][0]+'"></i></div><em>'+F[other][0]+'%</em></div></div>'+
       '<div class="fs-picks">'+picks+'</div>'+
