@@ -332,6 +332,45 @@ body.oplm-fab-on .oplm-fab{opacity:1;visibility:visible;translate:0 0}
 .oplm .qi-facts dt{font-weight:700;color:#16513d;font-size:14px}
 .oplm .qi-facts dd{margin:0;font-size:14px;color:var(--ink)}
 @media(max-width:860px){.oplm .qi-grid{grid-template-columns:1fr}.oplm .qi .opt{display:none}.oplm .qi tbody th small{display:block}.oplm .qi th,.oplm .qi td{padding:12px}.oplm .qi td b{white-space:normal}.oplm .qi-facts div{grid-template-columns:92px 1fr}}
+/* KHUNG CHAT TRỢ LÝ PHONG THỦY (Dify), giống trang Quà Noel */
+.oplm .fs-ask{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px 16px;border-radius:16px;background:linear-gradient(135deg,rgba(227,38,47,.22),rgba(110,10,16,.35));border:1px solid rgba(232,196,106,.6);color:#fff!important;text-decoration:none;transition:filter .2s,transform .2s}
+.oplm .fs-ask:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.oplm .fs-ask b{display:block;color:#f6cf62;font-size:15px}
+.oplm .fs-ask small{display:block;font-size:12.5px;color:rgba(255,255,255,.75)}
+.oplm .fs-cta .btn-tg{gap:8px}
+html.oplc-lock,html.oplc-lock body{overflow:hidden!important}
+.oplc{position:fixed;inset:0;z-index:2147483647;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(18,12,6,.62);backdrop-filter:blur(4px);font-family:"Plus Jakarta Sans",Arial,sans-serif}
+.oplc.on{display:flex}
+.oplc-dlg{width:760px;max-width:100%;max-height:calc(100vh - 32px);display:flex;flex-direction:column;overflow:hidden;background:#fffdf9;border-radius:26px;border:2px solid #c9a24a;box-shadow:0 40px 90px rgba(0,0,0,.4);color:#2a211a;font-size:16px;line-height:1.55;position:relative;animation:oplm-up .3s ease}
+.oplc-hd{position:relative;display:flex;gap:16px;align-items:center;padding:20px 64px 20px 24px;color:#fff;background:radial-gradient(420px 200px at 92% 0%,rgba(201,162,74,.35),transparent 60%),radial-gradient(2px 2px at 20% 30%,rgba(255,255,255,.5),transparent),radial-gradient(2px 2px at 60% 70%,rgba(255,255,255,.4),transparent),radial-gradient(2px 2px at 80% 25%,rgba(255,255,255,.45),transparent),linear-gradient(135deg,#0e3b2c,#1d5a44);border-bottom:1px solid rgba(201,162,74,.6)}
+.oplc-hd b{display:block;font-family:Lora,Georgia,serif;font-size:22px;line-height:1.25;color:#f3d98a}
+.oplc-hd span{font-size:14.5px;color:rgba(255,255,255,.85)}
+.oplc-orb{width:34px;height:34px;flex:0 0 34px;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#fff6d8,#e8cf8f 35%,#b8862b 70%,#6d4a12);box-shadow:0 0 0 3px rgba(232,207,143,.25),0 0 18px rgba(232,207,143,.55)}
+.oplc-x{position:absolute;top:14px;right:16px;width:38px;height:38px;min-height:0;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.oplc-bd{display:flex;flex-direction:column;gap:12px;padding:18px 22px 20px;overflow:auto}
+.oplc-ctx{display:flex;flex-wrap:wrap;gap:8px;font-size:14px}
+.oplc-ctx span{background:#f6efe2;border:1px solid #eadfcd;border-radius:999px;padding:4px 12px;color:#5a4d40}
+.oplc-log{display:flex;flex-direction:column;gap:10px;min-height:200px;max-height:min(46vh,440px);overflow:auto;padding:4px 2px;overscroll-behavior:contain}
+.oplc-m{max-width:88%;padding:12px 16px;border-radius:18px;font-size:15.5px;line-height:1.55;overflow-wrap:anywhere}
+.oplc-m.bot{align-self:flex-start;background:#fff;border:1px solid #eadfcd;border-bottom-left-radius:6px}
+.oplc-m.me{align-self:flex-end;background:#2b1f15;color:#f3e6c8;border-bottom-right-radius:6px;white-space:pre-wrap}
+.oplc-m p{margin:0 0 8px}.oplc-m p:last-child{margin:0}
+.oplc-m ul{margin:4px 0 8px 18px;padding:0}.oplc-m li{margin:2px 0}
+.oplc-m a{color:#8a5a12;text-decoration:underline}
+.oplc-m.err{border-color:#e7b3a6;background:#fff6f3}
+.oplc-dots i{display:inline-block;width:7px;height:7px;margin-right:4px;border-radius:50%;background:#c9a24a;animation:oplc-dot 1.2s infinite}
+.oplc-dots i:nth-child(2){animation-delay:.2s}.oplc-dots i:nth-child(3){animation-delay:.4s}
+@keyframes oplc-dot{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+.oplc-wait{font-size:13px;color:#7a6d60;margin-left:4px}
+.oplc-sug{display:flex;flex-wrap:wrap;gap:8px}
+.oplc-sug button{background:#fff;border:1px solid #d9c7a3;color:#5a3d12;border-radius:999px;padding:7px 14px;min-height:0;font:500 14px "Plus Jakarta Sans",Arial,sans-serif;line-height:1.3;cursor:pointer;text-transform:none;letter-spacing:0}
+.oplc-sug button:hover{background:#f6efe2}
+.oplc-cmp{display:flex;gap:8px;align-items:center;margin:0}
+.oplc-cmp textarea{flex:1;resize:none;height:48px;min-height:48px!important;max-height:120px!important;padding:12px 18px!important;line-height:22px!important;border:1px solid #d9c7a3!important;border-radius:24px!important;background:#fff!important;color:#2a211a!important;font:16px "Plus Jakarta Sans",Arial,sans-serif!important;margin:0!important;box-shadow:none!important;box-sizing:border-box!important}
+.oplc-cmp button{flex:0 0 auto;height:48px;min-height:48px;padding:0 22px;border:0;border-radius:999px;cursor:pointer;font:700 15px "Plus Jakarta Sans",Arial,sans-serif;color:#fff;background:linear-gradient(135deg,#c8232c,#8e0f17);text-transform:none;letter-spacing:0}
+.oplc-cmp button[disabled]{opacity:.55;cursor:wait}
+.oplc-note{font-size:12.5px;color:#7a6d60;margin:0}
+@media(max-width:767px){.oplc{padding:0;align-items:flex-end}.oplc-dlg{border-radius:22px 22px 0 0;max-height:92vh}.oplc-hd{padding:16px 56px 16px 18px}.oplc-hd b{font-size:19px}.oplc-hd span{font-size:13px}.oplc-bd{padding:14px 14px 16px}.oplc-m{max-width:94%;font-size:15px}}
 /* FAQ */
 .oplm .faq{background:var(--cream)}
 .oplm .faq-list{max-width:860px;margin:0 auto;display:grid;gap:12px}
@@ -849,11 +888,94 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
       '<div class="bars"><div class="bar"><span>'+nm[best].replace('Moissanite ','Đá ')+'</span><div class="tr"><i data-w="'+F[best][0]+'"></i></div><em>'+F[best][0]+'%</em></div>'+
       '<div class="bar"><span>'+nm[other].replace('Moissanite ','Đá ')+'</span><div class="tr"><i data-w="'+F[other][0]+'"></i></div><em>'+F[other][0]+'%</em></div></div>'+
       '<div class="fs-picks">'+picks+'</div>'+
-      '<div class="fs-cta"><a class="btn btn-gold" href="#'+byTone(best)[0].anchor+'" data-anchor="'+byTone(best)[0].anchor+'">Chọn mẫu hợp mệnh</a><a class="btn btn-tg" href="https://t.me/opalinasell_bot" target="_blank" rel="noopener">Hỏi thêm qua Telegram</a></div>';
+      '<div class="fs-cta"><a class="btn btn-gold" href="#'+byTone(best)[0].anchor+'" data-anchor="'+byTone(best)[0].anchor+'">Chọn mẫu hợp mệnh</a><a class="btn btn-tg" href="https://t.me/opalinasell_bot" target="_blank" rel="noopener" data-tg-buy><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>Đặt mua qua Telegram</a></div>'+
+      '<a class="fs-ask" href="#" data-fs-chat><span class="orb" aria-hidden="true"></span><span><b>Hỏi thêm trợ lý phong thủy AI</b><small>Mở khung chat ngay trên trang, tư vấn theo mệnh '+el+'</small></span></a>';
+    fsCtx=buildCtx(y,c,z,n,el);
     res.hidden=false; if(window.innerWidth<1025) setTimeout(function(){res.scrollIntoView({behavior:'smooth',block:'center'});},120); setTimeout(function(){res.querySelectorAll('.tr i').forEach(function(i){i.style.width=i.getAttribute('data-w')+'%';});},60);
     res.querySelectorAll('[data-anchor]').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var p=P.filter(function(q){return q.anchor===a.getAttribute('data-anchor');})[0];p.el.scrollIntoView({behavior:'smooth',block:'start'});p.el.classList.remove('flash');void p.el.offsetWidth;p.el.classList.add('flash');});});
+    var tb=res.querySelector('[data-tg-buy]'); if(tb) tb.addEventListener('click',function(){var p=byTone(best)[0],v=cur(p);var t='Mình muốn đặt: '+p.name+' – '+v[1]+' – '+vnd(v[2])+' (mã '+v[0]+', mệnh '+el+', từ opalina.vn/qua-moissanite)';var ok=copy(t);toast(ok?'Đã sao chép mẫu hợp mệnh. Mở Telegram, dán vào bot để đặt mua.':'Mở Telegram và gửi tên mẫu cho bot để đặt mua.');tgEvent('phong thuy - '+p.name);});
+    var ca=res.querySelector('[data-fs-chat]'); if(ca) ca.addEventListener('click',function(ev){ev.preventDefault();openChat();});
     try{if(window.gtag)gtag('event','phong_thuy_check',{event_label:el});}catch(e){}
   });
+
+  // ===== Trợ lý phong thủy AI (bot Dify, cùng bot với khung chat trang Quà Noel) =====
+  // Mã ứng dụng web công khai của Dify (cũng nằm trong mã trang /qua-noel-nam-moi/), không phải khóa bí mật.
+  var DIFY={api:'https://app1.ainextbrain.com/api',code:'7mYlCaLXbRRXfB2J'};
+  var LB={dip:'Dịp',ngay_sinh:'Ngày sinh',menh:'Mệnh',nap_am:'Nạp âm',nam_am:'Năm âm lịch',mau_hop:'Màu hợp',da_hop:'Đá hợp',han_che:'Nên hạn chế',nguoi_nhan:'Người nhận quà',phong_cach:'Phong cách',loai:'Loại trang sức',ngan_sach:'Ngân sách',goi_y:'Sản phẩm được phép giới thiệu (tên | giá | link | lý do)',han_chot:'Lịch giao hàng'};
+  var MAU={
+    'Kim':['Trắng, bạc, xám (bản mệnh); vàng, nâu đất (Thổ sinh Kim)','Đỏ, hồng, tím (Hỏa khắc Kim)'],
+    'Thủy':['Đen, xanh dương (bản mệnh); trắng, bạc (Kim sinh Thủy)','Vàng, nâu đất (Thổ khắc Thủy)'],
+    'Mộc':['Xanh lá (bản mệnh); đen, xanh dương (Thủy sinh Mộc)','Trắng, bạc (Kim khắc Mộc)'],
+    'Hỏa':['Đỏ, hồng, tím (bản mệnh); xanh lá (Mộc sinh Hỏa)','Đen, xanh dương (Thủy khắc Hỏa)'],
+    'Thổ':['Vàng, nâu đất (bản mệnh); đỏ, hồng, tím (Hỏa sinh Thổ)','Xanh lá (Mộc khắc Thổ)']
+  };
+  var fsCtx=null, chat={pass:'',conv:'',busy:false,sent:''}, cm=null;
+  function escH(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function pmax(p){var m=0;p.v.forEach(function(v){if(!v[4]&&v[2]>m)m=v[2];});return m;}
+  function buildCtx(y,c,z,n,el){var F=FIT[el], nm={w:'Moissanite trắng',g:'Moissanite xanh lá'}, best=F.best, other=best==='w'?'g':'w';
+    var list=byTone(best).concat(byTone(other)).map(function(p){var t=(p.c==='#f4f6f8')?'w':'g';return p.name+' | '+vnd(pmin(p))+' – '+vnd(pmax(p))+' | https://opalina.vn'+p.link+' | '+F[t][1]+' ('+F[t][0]+'% hợp)';}).join('\n');
+    return {dip:'Quà Noel và Năm mới 2027, trang Moissanite opalina.vn/qua-moissanite/',ngay_sinh:'Năm '+y+' (khách chỉ nhập năm dương lịch)',menh:el,nap_am:n,nam_am:CAN[c]+' '+CHI[z]+' '+y,
+      mau_hop:MAU[el][0],da_hop:nm[best]+' ('+F[best][0]+'%), '+nm[other]+' ('+F[other][0]+'%)',han_che:MAU[el][1],nguoi_nhan:'Chưa chọn (bản thân hoặc người nhận quà)',phong_cach:'Chưa chọn',
+      loai:'Bông tai nụ và mặt dây chuyền Moissanite 4 li, 5 li, bạc S925 xi bạch kim, kèm thẻ GRA',ngan_sach:'Chưa chọn',goi_y:list,
+      han_chot:'Nội thành TP.HCM: đơn đặt trước 19h giao hỏa tốc trong 4 giờ, miễn phí ship. Đơn thường: nội thành 1–2 ngày, các tỉnh 2–4 ngày. Hộp quà, thiệp, thẻ bảo hành và thẻ GRA có sẵn.'};}
+  var SAFE=/^https:\/\/((www\.)?opalina\.vn\/|(t\.me\/opalinasell_bot|zalo\.me\/0935231818)([\/?#]|$))/i;
+  function md(t){t=String(t||'').replace(/<think>[\s\S]*?(<\/think>|$)/gi,'').replace(/^\s+/,'');
+    function inl(x){x=escH(x);x=x.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
+      x=x.replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,function(m0,a,u){u=u.replace(/&amp;/g,'&');return SAFE.test(u)?'<a href="'+escH(u)+'" target="_blank" rel="noopener">'+a+'</a>':a;});return x;}
+    var out='',ul=false;t.split(/\n/).forEach(function(line){var m0=line.match(/^\s*(?:[-*•]|\d+[.)])\s+(.*)$/);
+      if(m0){if(!ul){out+='<ul>';ul=true;}out+='<li>'+inl(m0[1])+'</li>';return;}if(ul){out+='</ul>';ul=false;}
+      var h=line.replace(/^#{1,6}\s+/,'');if(h.trim())out+='<p>'+(h!==line?'<b>'+inl(h)+'</b>':inl(h))+'</p>';});
+    if(ul)out+='</ul>';return out;}
+  function sse(buf,on){var parts=buf.split(/\n\n/),rest=parts.pop();parts.forEach(function(ev){ev.split(/\n/).forEach(function(line){if(line.indexOf('data:')!==0)return;var j;try{j=JSON.parse(line.slice(5).trim());}catch(e){return;}on(j);});});return rest;}
+  function hdrs(){var h={'Content-Type':'application/json','X-App-Code':DIFY.code};if(chat.pass)h['X-App-Passport']=chat.pass;return h;}
+  function passport(){if(chat.pass)return Promise.resolve(chat.pass);return fetch(DIFY.api+'/passport',{headers:{'X-App-Code':DIFY.code},credentials:'omit'}).then(function(r){if(!r.ok)throw new Error('passport '+r.status);return r.json();}).then(function(j){if(!j||!j.access_token)throw new Error('passport');chat.pass=j.access_token;return chat.pass;});}
+  var SUG=['Mẫu nào hợp mệnh nhất để làm quà?','Màu đá nào nên tránh?','Nên chọn bông tai hay dây chuyền?','Đặt hôm nay bao giờ nhận được?','Nên chọn 4 li hay 5 li?','Có giấy kiểm định không?'], sugTurn=0;
+  function chips(list){var g=cm.querySelector('.oplc-sug');g.innerHTML='';list.slice(0,4).forEach(function(q){var b=document.createElement('button');b.type='button';b.textContent=q;g.appendChild(b);});g.style.display=list.length?'flex':'none';}
+  function bubble(cls,html){var d=document.createElement('div');d.className='oplc-m '+cls;d.innerHTML=html;var lg=cm.querySelector('.oplc-log');lg.appendChild(d);lg.scrollTop=lg.scrollHeight;return d;}
+  function mkModal(){if(cm)return cm;cm=document.createElement('div');cm.className='oplc';cm.setAttribute('role','dialog');cm.setAttribute('aria-modal','true');cm.setAttribute('aria-labelledby','oplc-t');
+    cm.innerHTML='<div class="oplc-dlg"><div class="oplc-hd"><span class="oplc-orb" aria-hidden="true"></span><div><b id="oplc-t">Trợ lý phong thủy Opalina</b><span>Chọn Moissanite hợp mệnh làm quà. Miễn phí, có câu trả lời ngay.</span></div><button type="button" class="oplc-x" aria-label="Đóng">×</button></div>'+
+      '<div class="oplc-bd"><div class="oplc-ctx"></div><div class="oplc-log" aria-live="polite"></div><div class="oplc-sug"></div><form class="oplc-cmp"><textarea rows="1" maxlength="600" placeholder="Hỏi trợ lý phong thủy Opalina…" aria-label="Câu hỏi cho trợ lý phong thủy"></textarea><button type="submit">Gửi</button></form>'+
+      '<p class="oplc-note">Trợ lý AI tư vấn theo quan niệm ngũ hành, mang tính tham khảo, có thể chưa chính xác. Giá và tình trạng hàng theo trang sản phẩm. Anh chị bấm vào mẫu để đặt mua ngay trên website.</p></div></div>';
+    document.body.appendChild(cm);var ta=cm.querySelector('textarea'),fm=cm.querySelector('.oplc-cmp');
+    cm.addEventListener('click',function(e){if(e.target===cm||e.target.closest('.oplc-x'))closeChat();var b=e.target.closest('.oplc-sug button');if(b)send(b.textContent);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&cm.classList.contains('on'))closeChat();});
+    fm.addEventListener('submit',function(e){e.preventDefault();if(send(ta.value)){ta.value='';ta.style.height='';}});
+    ta.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();fm.requestSubmit?fm.requestSubmit():fm.querySelector('button').click();}});
+    ta.addEventListener('input',function(){ta.style.height='';ta.style.height=Math.max(48,Math.min(ta.scrollHeight,120))+'px';});
+    return cm;}
+  function openChat(){if(!fsCtx)return;mkModal();
+    if(chat.forCtx!==fsCtx){chat.forCtx=fsCtx;chat.conv='';chat.sent='';cm.querySelector('.oplc-log').innerHTML='';
+      cm.querySelector('.oplc-ctx').innerHTML='<span>Mệnh '+escH(fsCtx.menh)+' · '+escH(fsCtx.nap_am)+'</span><span>Năm '+escH(fsCtx.nam_am)+'</span><span>Hợp: '+escH(fsCtx.da_hop.split(' (')[0])+'</span>';
+      bubble('bot',md('Chào anh chị, em là trợ lý phong thủy Opalina. Người đeo mệnh **'+fsCtx.menh+'** ('+fsCtx.nap_am+'). Anh chị muốn em tư vấn thêm điều gì: chọn mẫu làm quà, phối màu đá, hay thời gian giao hàng ạ?'));
+      chips(SUG.slice(0,4));}
+    cm.classList.add('on');document.documentElement.classList.add('oplc-lock');
+    setTimeout(function(){if(window.innerWidth>767)cm.querySelector('textarea').focus();},60);
+    try{if(window.gtag)gtag('event','phong_thuy_chat_open',{event_label:fsCtx.menh});}catch(e){}}
+  function closeChat(){if(cm)cm.classList.remove('on');document.documentElement.classList.remove('oplc-lock');}
+  function send(q){q=String(q||'').trim();if(!q||chat.busy||!fsCtx)return false;chat.busy=true;chips([]);var btn=cm.querySelector('.oplc-cmp button');btn.disabled=true;
+    bubble('me',escH(q));var bot=bubble('bot','<span class="oplc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="oplc-wait">Đang tra cứu…</span>');
+    var s=JSON.stringify(fsCtx), query=q;
+    if(!chat.conv||chat.sent!==s){var t=['[THONG TIN TU TRANG]'];Object.keys(LB).forEach(function(k){t.push(LB[k]+': '+(String(fsCtx[k]||'')||'(trống)'));});t.push('[HET THONG TIN]');query=t.join('\n')+'\n\n'+q;}
+    var ans='',mid='',frame=0,retried=false,ctl=window.AbortController?new AbortController():null,
+      t1=setTimeout(function(){var w=bot.querySelector('.oplc-wait');if(w)w.textContent='Trợ lý đang soạn câu trả lời, anh chị chờ em chút nhé…';},9000),t2=setTimeout(function(){if(ctl)ctl.abort();},150000);
+    function paint(){frame=0;var c=ans.replace(/<think>[\s\S]*?(<\/think>|$)/gi,'').trim();if(c){bot.innerHTML=md(ans);var lg=cm.querySelector('.oplc-log');lg.scrollTop=lg.scrollHeight;}}
+    function req(){return passport().then(function(){return fetch(DIFY.api+'/chat-messages',{method:'POST',headers:hdrs(),credentials:'omit',signal:ctl?ctl.signal:undefined,body:JSON.stringify({inputs:{},query:query,response_mode:'streaming',conversation_id:chat.conv||''})});}).then(function(r){
+      if(r.ok)return r;if(!retried&&(r.status===401||r.status===403)){retried=true;chat.pass='';return req();}
+      if(!retried&&(r.status===404||r.status===400)&&chat.conv){retried=true;chat.conv='';var t=['[THONG TIN TU TRANG]'];Object.keys(LB).forEach(function(k){t.push(LB[k]+': '+(String(fsCtx[k]||'')||'(trống)'));});t.push('[HET THONG TIN]');query=t.join('\n')+'\n\n'+q;return req();}
+      throw new Error('http '+r.status);});}
+    var magent='', mmsg='';
+    function on(j){if(j.conversation_id)chat.conv=j.conversation_id;if(j.message_id)mid=j.message_id;
+      if((j.event==='message'||j.event==='agent_message')&&typeof j.answer==='string'){if(j.event==='message')mmsg+=j.answer;else magent+=j.answer;ans=magent.length>=mmsg.length?magent:mmsg;if(!frame)frame=requestAnimationFrame(paint);}
+      else if(j.event==='message_replace'&&typeof j.answer==='string'){ans=j.answer;paint();}
+      else if(j.event==='error')throw new Error(j.message||'error');}
+    req().then(function(r){if(!r.body||!r.body.getReader)return r.text().then(function(t){sse(t+'\n\n',on);});var rd=r.body.getReader(),dec=new TextDecoder(),buf='';
+      return (function pump(){return rd.read().then(function(c){if(c.done){if(buf)sse(buf+'\n\n',on);return;}buf=sse(buf+dec.decode(c.value,{stream:true}),on);return pump();});})();
+    }).then(function(){chat.sent=s;paint();if(!ans.trim())throw new Error('empty');
+      sugTurn++;var k=(sugTurn*2)%SUG.length;chips(SUG.slice(k).concat(SUG.slice(0,k)).slice(0,3));
+      if(mid)fetch(DIFY.api+'/messages/'+encodeURIComponent(mid)+'/suggested-questions',{headers:hdrs(),credentials:'omit'}).then(function(r){return r.ok?r.json():null;}).then(function(j){var d=j&&(j.data||j.suggested_questions);if(d&&d.length&&!chat.busy)chips(d.map(function(x){return String(x).slice(0,80);}));}).catch(function(){});
+    }).catch(function(){bot.classList.add('err');bot.innerHTML=md('Trợ lý đang bận, anh chị thử lại sau ít phút, hoặc nhắn Zalo [0935.23.1818](https://zalo.me/0935231818) để được tư vấn ngay.');chips(SUG.slice(0,3));
+    }).then(function(){clearTimeout(t1);clearTimeout(t2);chat.busy=false;btn.disabled=false;});
+    return true;}
 })();
 </script>
 <!-- /wp:html -->
