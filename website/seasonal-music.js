@@ -7,7 +7,7 @@
  * Kèm: hoa mai + hoa đào ở logo chân trang Tết (lấy đúng hình đang dùng ở header, snippet #18). */
 (function () {
 	var B = document.body;
-	var isNoel = B.classList.contains('page-id-2964');
+	var isNoel = (B.classList.contains('page-id-2964')||B.classList.contains('page-id-3147'));
 	var isTet = B.classList.contains('page-id-2969');
 	if (!isNoel && !isTet) return;
 	var THEME = isNoel ? 'noel' : 'tet';

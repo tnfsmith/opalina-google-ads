@@ -3,64 +3,64 @@
    - Quà Tết 2027:       page-id 2969 (đỏ son, vàng kim)
    Chỉ áp cho 2 page-id này. Trang chủ và trang khác không đổi. */
 
-body.page-id-2964{--opls-bg1:#0f3326;--opls-bg2:#1d5a44;--opls-deep:#0b281e;--opls-line:rgba(246,207,98,.45);--opls-text:#fff4dc;--opls-muted:rgba(255,244,220,.74);--opls-gold:#f6cf62;--opls-gold2:#c9a24a;--opls-hot:#e3262f}
+body.page-id-2964,body.page-id-3147{--opls-bg1:#0f3326;--opls-bg2:#1d5a44;--opls-deep:#0b281e;--opls-line:rgba(246,207,98,.45);--opls-text:#fff4dc;--opls-muted:rgba(255,244,220,.74);--opls-gold:#f6cf62;--opls-gold2:#c9a24a;--opls-hot:#e3262f}
 body.page-id-2969{--opls-bg1:#5a070d;--opls-bg2:#8e0c14;--opls-deep:#45050a;--opls-line:rgba(255,215,122,.45);--opls-text:#fff1d2;--opls-muted:rgba(255,236,200,.74);--opls-gold:#ffd77a;--opls-gold2:#e8b84f;--opls-hot:#ffd77a}
 
 /* ---------- HEADER ---------- */
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .whb-row{background:linear-gradient(90deg,var(--opls-bg1),var(--opls-bg2) 50%,var(--opls-bg1))!important;border-color:transparent!important}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .whb-header-bottom{border-top:1px solid var(--opls-line)!important;box-shadow:inset 0 -1px 0 var(--opls-line)}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a .nav-link-text{color:var(--opls-text)!important}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li:hover>a,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li:hover>a .nav-link-text,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li.current-menu-item>a,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li.current-menu-item>a .nav-link-text{color:var(--opls-gold)!important}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a .nav-link-text:after{background-color:var(--opls-gold)!important}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a:after{color:var(--opls-muted)!important;background:none!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .whb-row{background:linear-gradient(90deg,var(--opls-bg1),var(--opls-bg2) 50%,var(--opls-bg1))!important;border-color:transparent!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .whb-header-bottom{border-top:1px solid var(--opls-line)!important;box-shadow:inset 0 -1px 0 var(--opls-line)}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a .nav-link-text{color:var(--opls-text)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li:hover>a,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li:hover>a .nav-link-text,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li.current-menu-item>a,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li.current-menu-item>a .nav-link-text{color:var(--opls-gold)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a .nav-link-text:after{background-color:var(--opls-gold)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-nav-main>li>a:after{color:var(--opls-muted)!important;background:none!important}
 /* logo chữ đồng -> vàng sáng trên nền tối */
 /* Logo: chữ vàng sáng + viền sáng nhẹ để không chìm vào nền tối; giữ hiệu ứng mũ Noel / hoa Tết nổi rõ */
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .site-logo{background:radial-gradient(closest-side,rgba(255,244,220,.16),rgba(255,244,220,0));border-radius:50%}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-logo img{filter:brightness(2.05) saturate(1.3) drop-shadow(0 0 1px rgba(255,244,220,.55)) drop-shadow(0 1px 6px rgba(0,0,0,.35))}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-logo::before,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-logo::after{filter:drop-shadow(0 0 3px rgba(255,244,220,.7)) drop-shadow(0 1px 2px rgba(0,0,0,.35))}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element>a,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .wd-tools-icon,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .wd-tools-text,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .wd-cart-subtotal,
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .amount{color:var(--opls-text)!important}
-:is(body.page-id-2964,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element>a:hover .wd-tools-icon{color:var(--opls-gold)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .site-logo{background:radial-gradient(closest-side,rgba(255,244,220,.16),rgba(255,244,220,0));border-radius:50%}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-logo img{filter:brightness(2.05) saturate(1.3) drop-shadow(0 0 1px rgba(255,244,220,.55)) drop-shadow(0 1px 6px rgba(0,0,0,.35))}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-logo::before,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-logo::after{filter:drop-shadow(0 0 3px rgba(255,244,220,.7)) drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element>a,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .wd-tools-icon,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .wd-tools-text,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .wd-cart-subtotal,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element .amount{color:var(--opls-text)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) :is(.whb-header,.whb-clone) .wd-tools-element>a:hover .wd-tools-icon{color:var(--opls-gold)!important}
 
 /* ---------- FOOTER ---------- */
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer{background:radial-gradient(900px 400px at 85% 0,rgba(246,207,98,.10),transparent 60%),linear-gradient(180deg,var(--opls-deep),var(--opls-bg1))!important;border-top:2px solid var(--opls-line);color:var(--opls-muted)}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer :is(h1,h2,h3,h4,h5,h6,.title,.wd-toggle .wd-toggle-title,.elementor-heading-title){color:var(--opls-gold)!important}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer :is(p,li,span,div.wd-text-block,.wd-text-block *,label){color:var(--opls-muted)}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer a:not(.wd-social-icon):not(.ff-btn){color:var(--opls-text)!important}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer a:not(.wd-social-icon):not(.ff-btn):hover{color:var(--opls-gold)!important}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer .wd-image img,
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer .elementor-widget-wd_image_or_svg img{filter:brightness(2.05) saturate(1.3) drop-shadow(0 0 1px rgba(255,244,220,.55)) drop-shadow(0 1px 6px rgba(0,0,0,.35))}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer a[href="https://opalina.vn/"]::before{filter:drop-shadow(0 0 3px rgba(255,244,220,.7)) drop-shadow(0 1px 2px rgba(0,0,0,.35))!important}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer :is(hr,.elementor-divider-separator){border-color:var(--opls-line)!important}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer [class*=elementor-element]{border-color:var(--opls-line)}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer input:not([type=submit]){background:rgba(255,255,255,.08)!important;border-color:var(--opls-line)!important;color:var(--opls-text)!important}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer input::placeholder{color:var(--opls-muted)!important}
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer .ff-btn-submit{background:linear-gradient(135deg,#f3dd9e,var(--opls-gold2) 55%,#a3802f)!important;color:#2a1a08!important;border:0!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer{background:radial-gradient(900px 400px at 85% 0,rgba(246,207,98,.10),transparent 60%),linear-gradient(180deg,var(--opls-deep),var(--opls-bg1))!important;border-top:2px solid var(--opls-line);color:var(--opls-muted)}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer :is(h1,h2,h3,h4,h5,h6,.title,.wd-toggle .wd-toggle-title,.elementor-heading-title){color:var(--opls-gold)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer :is(p,li,span,div.wd-text-block,.wd-text-block *,label){color:var(--opls-muted)}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer a:not(.wd-social-icon):not(.ff-btn){color:var(--opls-text)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer a:not(.wd-social-icon):not(.ff-btn):hover{color:var(--opls-gold)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer .wd-image img,
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer .elementor-widget-wd_image_or_svg img{filter:brightness(2.05) saturate(1.3) drop-shadow(0 0 1px rgba(255,244,220,.55)) drop-shadow(0 1px 6px rgba(0,0,0,.35))}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer a[href="https://opalina.vn/"]::before{filter:drop-shadow(0 0 3px rgba(255,244,220,.7)) drop-shadow(0 1px 2px rgba(0,0,0,.35))!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer :is(hr,.elementor-divider-separator){border-color:var(--opls-line)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer [class*=elementor-element]{border-color:var(--opls-line)}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer input:not([type=submit]){background:rgba(255,255,255,.08)!important;border-color:var(--opls-line)!important;color:var(--opls-text)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer input::placeholder{color:var(--opls-muted)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer .ff-btn-submit{background:linear-gradient(135deg,#f3dd9e,var(--opls-gold2) 55%,#a3802f)!important;color:#2a1a08!important;border:0!important}
 
 /* ---------- THANH CÔNG CỤ DƯỚI CÙNG (mobile) ---------- */
-:is(body.page-id-2964,body.page-id-2969) .wd-toolbar{background:linear-gradient(90deg,var(--opls-bg1),var(--opls-bg2) 50%,var(--opls-bg1))!important;border-top:1px solid var(--opls-line);box-shadow:0 -4px 14px rgba(0,0,0,.18)!important}
-:is(body.page-id-2964,body.page-id-2969) .wd-toolbar :is(a,.wd-toolbar-label,.wd-tools-icon){color:var(--opls-text)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) .wd-toolbar{background:linear-gradient(90deg,var(--opls-bg1),var(--opls-bg2) 50%,var(--opls-bg1))!important;border-top:1px solid var(--opls-line);box-shadow:0 -4px 14px rgba(0,0,0,.18)!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) .wd-toolbar :is(a,.wd-toolbar-label,.wd-tools-icon){color:var(--opls-text)!important}
 
 /* ---------- FOOTER LOGO: nhỏ lại 20% (300px -> 240px) ---------- */
-:is(body.page-id-2964,body.page-id-2969) footer.wd-footer a[href="https://opalina.vn/"] img{width:240px!important;max-width:100%!important;height:auto!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) footer.wd-footer a[href="https://opalina.vn/"] img{width:240px!important;max-width:100%!important;height:auto!important}
 /* nón Noel (snippet #14) thu nhỏ theo logo */
-body.page-id-2964 footer.wd-footer a[href="https://opalina.vn/"]::before{width:51px!important;height:40px!important;top:-19px!important;left:2px!important}
-@media(max-width:767px){body.page-id-2964 footer.wd-footer a[href="https://opalina.vn/"]::before{width:40px!important;height:31px!important;top:-15px!important;left:0!important}}
+body.page-id-2964 footer.wd-footer a[href="https://opalina.vn/"]::before,body.page-id-3147 footer.wd-footer a[href="https://opalina.vn/"]::before{width:51px!important;height:40px!important;top:-19px!important;left:2px!important}
+@media(max-width:767px){body.page-id-2964 footer.wd-footer a[href="https://opalina.vn/"]::before,body.page-id-3147 footer.wd-footer a[href="https://opalina.vn/"]::before{width:40px!important;height:31px!important;top:-15px!important;left:0!important}}
 /* hoa mai (chữ O) + hoa đào (chữ A) ở logo chân trang Tết, giống header, không có pháo hoa */
 body.page-id-2969 footer.wd-footer .opl-ft-flower{position:absolute;z-index:2;pointer-events:none;background:transparent center/contain no-repeat}
 body.page-id-2969 footer.wd-footer .opl-ft-mai{left:-28px;top:-26px;width:85px;height:85px;animation:oplTetGlow 3s ease-in-out infinite}
 body.page-id-2969 footer.wd-footer .opl-ft-dao{left:203px;top:-22px;width:47px;height:55px;animation:oplTetGlow2 3.6s ease-in-out infinite}
 
 /* ---------- NÚT NHẠC CẠNH LOGO ---------- */
-:is(body.page-id-2964,body.page-id-2969) .site-logo{position:relative;overflow:visible!important}
+:is(body.page-id-2964,body.page-id-3147,body.page-id-2969) .site-logo{position:relative;overflow:visible!important}
 .opl-music{position:absolute;top:50%;left:calc(100% + 8px);transform:translateY(-50%);width:36px;height:36px;padding:0!important;margin:0;border-radius:50%;border:1.5px solid var(--opls-gold,#f6cf62)!important;background:radial-gradient(circle at 35% 30%,rgba(255,236,170,.30),rgba(255,215,122,.10) 70%)!important;color:var(--opls-gold,#f6cf62)!important;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:5;box-shadow:0 0 0 0 rgba(255,215,122,.5);transition:background .2s,box-shadow .2s;line-height:1;min-height:0!important}
 .opl-music:hover,.opl-music:focus-visible{background:radial-gradient(circle at 35% 30%,rgba(255,236,170,.45),rgba(255,215,122,.18) 70%)!important;outline:none;box-shadow:0 0 0 3px rgba(255,215,122,.25)}
 .opl-music svg{width:22px;height:22px;display:block;overflow:visible}
