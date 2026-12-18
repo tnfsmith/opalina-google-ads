@@ -147,5 +147,5 @@ Không xóa. Tạm dừng giữ nguyên lịch sử, bật lại được.
 ## Việc cải thiện (chưa làm)
 
 - **Video:** mỗi nhóm có 6 video, gồm 2 dọc 9:16, 2 vuông 1:1 và 2 ngang 16:9 (file trong `assets/ads-videos/`, đăng không công khai qua kênh lưu trữ quảng cáo của YouTube). Độ mạnh quảng cáo: Excellent.
-- Thêm từ khóa phủ định cấp tài khoản: vàng, giá rẻ, sỉ, cũ, PNJ, DOJI, Bảo Tín, kim cương thật.
+- Từ khóa phủ định: đã thêm danh sách `Opalina - Phu dinh chung` (39 từ, 18/12, xem CHANGELOG). Không phủ định "vàng", "free/miễn phí", tên thương hiệu đối thủ. Xem báo cáo cụm từ tìm kiếm mỗi 3 đến 5 ngày để bổ sung.
 - Sửa các ảnh bị từ chối (đúng tỷ lệ, không có chữ đè, không viền).

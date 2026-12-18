@@ -76,3 +76,19 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Google đặt gclid và hậu tố URL trước dấu `#`, nên đo lường không bị ảnh hưởng. Nút "Mua ngay" trên landing đưa thẳng tới /checkout/, nên chuyển đổi G4W vẫn ghi như cũ.
 - Kiểm tra: mở lại 2 nhóm thấy URL mới đã lưu, Google báo không có vấn đề chính sách, độ mạnh quảng cáo vẫn Excellent.
 - Quảng cáo mua sắm (Shopping) vẫn dẫn về trang sản phẩm theo Merchant Center.
+
+**22:45: thêm từ khóa phủ định** (anh Thai yêu cầu: nghiên cứu kỹ, không làm theo nguyên văn Advisor, giữ khách tìm vàng)
+- Tạo danh sách dùng chung `Opalina - Phu dinh chung` (sharedSetId 12396116359) gồm 39 từ, gắn vào PMax 24643960943. Trước đó chiến dịch có 0 phủ định.
+- Đồ cũ, không mua mới: thanh lý, "đồ cũ", "hàng cũ", secondhand, "second hand", 2hand, "cho thuê", "cho mượn", "cầm đồ", "thu mua", "bán lại", "định giá".
+- Việc làm, học nghề, tự làm: tuyển dụng, "việc làm", "tuyển thợ", "khóa học", "học nghề", "dạy làm", "tự làm", diy, "hướng dẫn làm".
+- Dụng cụ thử đá: "bút thử", "máy thử", "máy đo", "máy kiểm tra".
+- File thiết kế, hình vẽ: "file 3d", stl, "bản vẽ", vector, cad, "hình nền", "ảnh vẽ", "tranh vẽ", png, clipart.
+- Nguyên liệu: "đá thô", "phôi bạc", "phôi đá", "nguyên liệu làm".
+- **Cố ý không thêm** những từ Advisor gợi ý sau:
+  - "miễn phí" và "free": sẽ chặn "free ship" và "miễn phí vận chuyển".
+  - "cho tặng": dễ trùng với "mua để tặng".
+  - "cũ" đứng một mình: chặn cả "người yêu cũ". Thay bằng "đồ cũ" và "hàng cũ".
+  - "hình ảnh": người xem mẫu cũng có thể mua.
+  - Vàng 24k, 9999, vàng tây: anh Thai muốn giữ khách tìm vàng.
+- Cũng không thêm tên thương hiệu đối thủ, để giữ khách đang so sánh giá.
+- Kiểm tra: danh sách hiện "1 - 10 of 39". Công cụ ước tính mức ảnh hưởng báo mất 0% giá trị chuyển đổi, vì chiến dịch chưa có dữ liệu.
