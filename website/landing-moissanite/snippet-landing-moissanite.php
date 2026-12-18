@@ -55,8 +55,12 @@ body{overflow-x:clip}
 .oplm .hero-points svg{color:var(--gold2)}
 .oplm .hero-art{position:relative;height:560px}
 .oplm .hero-art .arch{position:absolute;right:40px;top:0;width:66%;height:100%;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);border:1px solid rgba(234,214,162,.45)}
-.oplm .hero-art .arch img{width:100%;height:100%;object-fit:cover}
-.oplm .hero-art .arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,37,25,.55))}
+.oplm .hero-art .arch img,.oplm .hero-art .arch video{width:100%;height:100%;object-fit:cover;display:block}
+.oplm .live{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:2;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);color:#fff;font-size:12px;font-weight:600;letter-spacing:.04em;white-space:nowrap}
+.oplm .live i{width:8px;height:8px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 0 0 rgba(255,77,77,.7);animation:oplm-pulse 1.6s infinite}
+@keyframes oplm-pulse{70%{box-shadow:0 0 0 8px rgba(255,77,77,0)}100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}}
+.oplm .hero-art .arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(8,37,25,.5));pointer-events:none}
+.oplm .hero-art .arch{outline:1px solid rgba(234,214,162,.35);outline-offset:10px}
 .oplm .hero-art .float{position:absolute;left:0;bottom:46px;width:42%;aspect-ratio:4/5;border-radius:22px;overflow:hidden;border:5px solid #fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-4deg)}
 .oplm .hero-art .float img{width:100%;height:100%;object-fit:cover}
 .oplm .hero-art .seal{position:absolute;right:0;top:34px;width:118px;height:118px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff7df,#e2c47f 60%,#b48b3d);color:#3a2a0b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 18px 40px -14px rgba(0,0,0,.6);animation:oplm-spin 24s linear infinite}
@@ -158,6 +162,47 @@ body{overflow-x:clip}
 .oplm .gift-item b{display:block;font-size:15px;margin-bottom:2px}
 .oplm .gift-item span{font-size:13px;color:rgba(255,255,255,.72);line-height:1.4;display:block}
 
+/* REELS */
+.oplm .reels{background:radial-gradient(900px 420px at 50% 0,#1f6a50,transparent 70%),linear-gradient(180deg,#0b3326,#082519);color:#fff;position:relative;overflow:hidden}
+.oplm .reels .sec-head h2{color:#fff}.oplm .reels .sec-head h2 em{color:var(--gold2);font-style:italic}.oplm .reels .sec-head p{color:rgba(255,255,255,.72)}
+.oplm .reel-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.oplm .reel{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;background:#0a2c20;cursor:pointer;isolation:isolate;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);transition:transform .35s}
+.oplm .reel::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(140deg,#f5e6bd,rgba(200,164,87,.2) 40%,#c8a457 70%,#fff4d6);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:3;pointer-events:none}
+.oplm .reel:hover{transform:translateY(-6px)}
+.oplm .reel video{width:100%;height:100%;object-fit:cover;display:block}
+.oplm .reel .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:46px 14px 14px;background:linear-gradient(180deg,transparent,rgba(5,25,18,.92));}
+.oplm .reel .cap b{display:block;font-family:Lora,serif;font-size:17px;line-height:1.25}
+.oplm .reel .cap span{display:block;font-size:13px;color:var(--gold2);margin:4px 0 10px;font-weight:700}
+.oplm .reel .cap em{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;padding:8px 12px;border-radius:999px;background:linear-gradient(135deg,#e9d39b,#c8a457 55%,#b18a3e);color:#1b1408}
+.oplm .reel .tagc{position:absolute;left:12px;top:12px;z-index:2;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:5px 10px;border-radius:999px;background:rgba(0,0,0,.4);backdrop-filter:blur(6px)}
+
+/* DECOR */
+.oplm .btn-gold{position:relative;overflow:hidden}
+.oplm .btn-gold::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:oplm-shine 3.2s ease-in-out infinite}
+@keyframes oplm-shine{0%,60%{left:-60%}100%{left:130%}}
+.oplm .btn-red{position:relative;overflow:hidden}
+.oplm .btn-red::after{content:"";position:absolute;top:0;left:-60%;width:35%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:oplm-shine 3.6s ease-in-out 1s infinite}
+.oplm .ornaments{position:absolute;top:0;left:0;right:0;height:0;z-index:1;pointer-events:none}
+.oplm .ornaments i{position:absolute;top:0;width:1px;background:linear-gradient(#ead6a2,rgba(234,214,162,.2));height:var(--l);left:var(--x);transform-origin:top center;animation:oplm-sway 5s ease-in-out var(--dl,0s) infinite}
+.oplm .ornaments i::after{content:"";position:absolute;left:50%;bottom:calc(var(--r)*-1.6);width:calc(var(--r)*2);height:calc(var(--r)*2);margin-left:calc(var(--r)*-1);border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 8%,var(--c1) 22%,var(--c2) 75%);box-shadow:0 8px 18px -6px rgba(0,0,0,.6)}
+.oplm .ornaments i::before{content:"";position:absolute;left:50%;bottom:calc(var(--r)*.3 - 2px);width:8px;height:6px;margin-left:-4px;border-radius:2px;background:#d8b468;z-index:1}
+@keyframes oplm-sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.oplm .ribbon{background:linear-gradient(90deg,#8f1d17,#c62f26 25%,#8f1d17 50%,#c62f26 75%,#8f1d17);background-size:200% 100%;animation:oplm-slide 8s linear infinite}
+@keyframes oplm-slide{to{background-position:200% 0}}
+.oplm .ribbon [data-rush] b{color:#ffe7a8}
+.oplm .card{position:relative}
+.oplm .card::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:linear-gradient(140deg,#ead6a2,transparent 35%,transparent 65%,#c8a457);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}
+.oplm .card:hover::after{opacity:1}
+.oplm .gal video.main{background:#000}
+.oplm .gal .thumbs button.vid{position:relative}
+.oplm .gal .thumbs button.vid::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.25) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/16px no-repeat}
+.oplm .gal .vtag{position:absolute;right:12px;top:12px;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;backdrop-filter:blur(6px);display:none}
+.oplm .gal.is-video .vtag{display:inline-block}
+.oplm .sec-head h2 em{position:relative}
+.oplm .divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:-6px 0 24px}
+.oplm .divider::before,.oplm .divider::after{content:"";width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.oplm .divider::after{transform:scaleX(-1)}
+
 /* REVIEWS */
 .oplm .reviews{background:#fff}
 .oplm .rv-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
@@ -207,6 +252,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   .oplm .hero-grid{grid-template-columns:1fr;gap:40px}
   .oplm .hero-art{height:480px;max-width:560px;margin:0 auto;width:100%}
   .oplm .usp-grid{grid-template-columns:repeat(3,1fr)}
+  .oplm .reel-row{grid-template-columns:repeat(2,1fr)}
   .oplm .cards{grid-template-columns:1fr}
   .oplm .why-grid{grid-template-columns:1fr}
   .oplm .why-img{max-width:520px;margin:0 auto;aspect-ratio:1/1}
@@ -214,6 +260,10 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   .oplm .gift-art{max-width:520px;margin:0 auto;width:100%}
 }
 @media (max-width:767px){
+  .oplm .reel-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:0 20px 8px;scrollbar-width:none}
+  .oplm .reel-row::-webkit-scrollbar{display:none}
+  .oplm .reel{flex:0 0 62%;scroll-snap-align:center}
+  .oplm .ornaments i:nth-child(n+5){display:none}
   .site-content .oplm,.main-page-wrapper .oplm{margin-top:-30px}
   .oplm{font-size:15px}
   .oplm .sec{padding:56px 0}
@@ -251,6 +301,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   <!-- HERO -->
   <section class="hero">
     <div class="sparkles" aria-hidden="true"></div>
+    <div class="ornaments" aria-hidden="true"><i style="--x:4%;--l:70px;--r:13px;--c1:#e8c770;--c2:#8a6420"></i><i style="--x:11%;--l:40px;--r:9px;--c1:#e0463c;--c2:#7d120d;--dl:-1s"></i><i style="--x:88%;--l:52px;--r:11px;--c1:#e0463c;--c2:#7d120d;--dl:-2s"></i><i style="--x:95%;--l:86px;--r:14px;--c1:#e8c770;--c2:#8a6420;--dl:-3s"></i><i style="--x:47%;--l:30px;--r:8px;--c1:#f2f2f2;--c2:#9aa7a0;--dl:-1.5s"></i><i style="--x:62%;--l:44px;--r:9px;--c1:#e8c770;--c2:#8a6420;--dl:-2.5s"></i></div>
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow" data-season-eyebrow>Quà Noel &amp; Năm mới 2027</span>
@@ -263,13 +314,13 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
           <a class="btn btn-ghost" href="https://zalo.me/0935231818" target="_blank" rel="noopener">Tư vấn qua Zalo</a>
         </div>
         <div class="hero-points">
-          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Hỏa tốc 4 giờ nội thành TP.HCM</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Hỏa tốc 4 giờ (đặt trước 19h, nội thành TP.HCM)</span>
           <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Bảo hành 12 tháng</span>
-          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>Kiểm định GRA</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>Kèm thẻ kiểm định GRA</span>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="arch"><img src="/wp-content/uploads/2026/07/OPL-E3-MSW-4-4-683x1024.jpg" alt="" fetchpriority="high"></div>
+        <div class="arch"><video src="/wp-content/uploads/2026/12/opl-bong-tai-moissanite-trang-web.mp4" poster="/wp-content/uploads/2026/12/opl-bong-tai-moissanite-trang-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video><span class="live"><i></i>Video thật</span></div>
         <div class="float"><img src="/wp-content/uploads/2026/07/OPL-PP-MSW-5-3-683x1024.jpg" alt="" loading="lazy"></div>
         <div class="seal"><span>Độ cứng</span><b>9.25</b><span>thang Mohs</span></div>
         <div class="tag"><i>
@@ -284,19 +335,31 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
     <div class="wrap">
       <span data-ribbon-text>Còn</span>
       <span class="cd" data-cd><b data-d>0</b><small>ngày</small><b data-h>00</b><small>giờ</small><b data-m>00</b><small>phút</small></span>
-      <span>· Nội thành TP.HCM giao hỏa tốc trong 4 giờ</span>
+      <span class="rb-sep">·</span><span data-rush>Nội thành TP.HCM: đặt trước 19h, nhận trong 4 giờ</span>
     </div>
   </div>
 
   <!-- USP -->
   <section class="usp">
     <div class="wrap usp-grid">
-      <div class="usp-item hot"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><b>Hỏa tốc 4 giờ</b><span>Nội thành TP.HCM</span></div>
+      <div class="usp-item hot"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><b>Hỏa tốc 4 giờ</b><span>Nội thành TP.HCM, đặt trước 19h</span></div>
       <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><b>Free ship</b><span>Nội thành TP.HCM và toàn quốc</span></div>
       <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><b>Bảo hành 12 tháng</b><span>Đánh bóng miễn phí trọn đời</span></div>
-      <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/><circle cx="17" cy="15" r="2"/></svg></div><b>Kiểm định GRA</b><span>Thẻ cứng + thư, theo yêu cầu</span></div>
+      <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/><circle cx="17" cy="15" r="2"/></svg></div><b>Kèm thẻ GRA</b><span>Thẻ cứng + thư, có sẵn trong hộp</span></div>
       <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div><b>Đổi trả 7 ngày</b><span>Theo chính sách Opalina</span></div>
       <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M12 21 8 9l4-6 4 6z"/></svg></div><b>Bạc S925 xi bạch kim</b><span>Ảnh tự chụp trên mẫu thật</span></div>
+    </div>
+  </section>
+
+  <!-- REELS -->
+  <section class="sec reels" id="video">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Video thật, không chỉnh màu</span>
+        <h2>Xem <em>lửa đá</em> nhảy múa dưới ánh đèn</h2>
+        <p>Clip Opalina tự quay trên sản phẩm thật. Chạm vào clip để chọn đúng mẫu.</p>
+      </div>
+      <div class="reel-row" data-reels></div>
     </div>
   </section>
 
@@ -333,7 +396,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
         <div class="feat">
           <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></span><div><b>Bắt sáng vượt trội</b><span>Chỉ số tán sắc của Moissanite cao hơn kim cương, nên lửa đá nhiều màu và lấp lánh dưới đèn.</span></div></div>
           <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l3 6-9 12L3 9z"/></svg></span><div><b>Cứng và bền</b><span>Độ cứng 9.25/10 thang Mohs, chỉ sau kim cương, đeo hằng ngày vẫn giữ độ sáng.</span></div></div>
-          <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Nói thật về nguồn gốc</b><span>Đá nhân tạo (lab-created), không phải kim cương. Opalina công bố rõ, giấy GRA cũng ghi rõ như vậy.</span></div></div>
+          <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Nói thật về nguồn gốc</b><span>Đá nhân tạo (lab-created), không phải kim cương. Opalina công bố rõ, thẻ GRA kèm theo cũng ghi rõ như vậy.</span></div></div>
         </div>
         <table class="cmp">
           <tr><th></th><th class="hl">Moissanite</th><th>Kim cương</th><th>Đá CZ</th></tr>
@@ -361,7 +424,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
           <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/></svg></div><div><b>Hộp trang sức cao cấp</b><span>Hộp nhung Opalina, thích hợp làm quà</span></div></div>
           <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div><div><b>Túi xách Opalina</b><span>Túi thời trang để trao tay</span></div></div>
           <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><b>Thẻ bảo hành &amp; thiệp</b><span>Bảo hành 12 tháng, kèm thiệp cảm ơn</span></div></div>
-          <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/><circle cx="17" cy="15" r="2"/></svg></div><div><b>Kiểm định GRA</b><span>Thẻ cứng kèm thư, khi Quý khách yêu cầu</span></div></div>
+          <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/><circle cx="17" cy="15" r="2"/></svg></div><div><b>Thẻ kiểm định GRA</b><span>Thẻ cứng kèm thư, có sẵn cho mỗi sản phẩm Moissanite</span></div></div>
         </div>
         <a class="btn btn-gold" href="#chon-qua" style="margin-top:26px">Chọn quà trong hộp này</a>
       </div>
@@ -387,9 +450,9 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
         <h2>Trước khi <em>đặt quà</em></h2>
       </div>
       <div class="faq-list">
-        <details open><summary>Giao hàng bao lâu? Có kịp Noel không?</summary><div class="a">Nội thành TP.HCM giao hỏa tốc trong 4 giờ và miễn phí giao hàng. Các tỉnh khác giao theo đơn vị vận chuyển, Opalina freeship toàn quốc theo chính sách. Cần gấp, Quý khách nhắn Zalo 0935.23.1818 để Opalina xếp đơn sớm nhất.</div></details>
+        <details open><summary>Giao hàng bao lâu? Có kịp Noel không?</summary><div class="a"><b>Hỏa tốc:</b> nội thành TP.HCM, đơn đặt trước 19h được giao trong 4 giờ, miễn phí ship.<br><b>Đơn thường:</b> nội thành thường nhận sau 1–2 ngày, các tỉnh 2–4 ngày tùy đơn vị vận chuyển; Opalina freeship toàn quốc. Cần gấp, Quý khách nhắn Zalo 0935.23.1818 để được xếp đơn sớm nhất.</div></details>
         <details><summary>Moissanite có phải kim cương không?</summary><div class="a">Không. Moissanite là đá nhân tạo nuôi cấy trong phòng thí nghiệm (lab-created). Đá có độ cứng 9.25/10 và tán sắc cao hơn kim cương nên rất lấp lánh. Opalina công bố minh bạch chất liệu này trên mọi sản phẩm.</div></details>
-        <details><summary>Có giấy kiểm định không?</summary><div class="a">Có. Dòng Moissanite của Opalina đi kèm bộ kiểm định GRA (thẻ cứng kèm thư), cung cấp khi Quý khách yêu cầu. Giấy ghi rõ đá là lab-created.</div></details>
+        <details><summary>Có giấy kiểm định không?</summary><div class="a">Có. Mỗi sản phẩm Moissanite của Opalina đều kèm sẵn bộ kiểm định GRA (thẻ cứng kèm thư), ghi rõ đá là lab-created.</div></details>
         <details><summary>Bạc S925 có bị đen, có gây dị ứng không?</summary><div class="a">Bạc S925 chứa 92,5% bạc nguyên chất, được xi bạch kim, lành tính với phần lớn làn da. Bạc có thể xỉn nhẹ theo thời gian khi gặp mồ hôi, nước hoa; Opalina làm sạch và đánh bóng miễn phí trọn đời.</div></details>
         <details><summary>Nên chọn 4 li hay 5 li?</summary><div class="a">4 li nhỏ xinh, tinh tế, hợp đi làm và đi học. 5 li bắt sáng rõ hơn, nổi bật khi đi tiệc. Bông tai có bán lẻ 1 chiếc hoặc 1 đôi; mặt dây có bán riêng mặt hoặc combo kèm dây bạc S925.</div></details>
         <details><summary>Bảo hành và đổi trả thế nào?</summary><div class="a">Bảo hành lỗi chế tác 12 tháng, làm sạch và đánh bóng miễn phí trọn đời. Đổi trả trong 7 ngày kể từ khi nhận hàng, sản phẩm còn nguyên tem, hộp và chưa qua sử dụng.</div></details>
@@ -402,7 +465,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
     <div class="wrap">
       <span class="eyebrow">Opalina · Tinh hoa ngọc trai</span>
       <h2 style="margin-top:14px">Món quà nhỏ, <em>lấp lánh</em> rất lâu</h2>
-      <p>Đặt hôm nay, nội thành TP.HCM nhận trong 4 giờ. Hộp quà, thiệp và thẻ bảo hành đã có sẵn.</p>
+      <p>Nội thành TP.HCM đặt trước 19h nhận trong 4 giờ. Hộp quà, thiệp, thẻ bảo hành và thẻ GRA đã có sẵn.</p>
       <div class="hero-cta">
         <a class="btn btn-gold" href="#chon-qua">Chọn quà Moissanite</a>
         <a class="btn btn-ghost" href="tel:0784848888">Gọi 07 8484 8888</a>
@@ -413,7 +476,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
 </div>
 
 <div class="oplm-bar" id="oplm-bar" role="region" aria-label="Mua nhanh">
-  <div class="t"><small data-bar-label>Quà Moissanite · Hỏa tốc 4 giờ HCM</small><b>Từ <span data-min-price>308.000₫</span></b></div>
+  <div class="t"><small data-bar-label>Kèm GRA · Hỏa tốc 4 giờ HCM</small><b>Từ <span data-min-price>308.000₫</span></b></div>
   <a class="z" href="https://zalo.me/0935231818" target="_blank" rel="noopener" aria-label="Chat Zalo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></a>
   <a class="go" href="#chon-qua">Chọn quà</a>
 </div>
@@ -422,30 +485,37 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
 (function(){
   var UP='/wp-content/uploads/2026/07/', CHECKOUT='/checkout/';
   var P=[
-    {id:1546,g:'bong-tai',anchor:'bong-tai-trang',tone:'Trắng tinh khiết',c:'#f4f6f8',name:'Bông tai nụ Moissanite Trắng',desc:'Nhỏ xinh, sáng sạch, dễ phối mọi phong cách. Món quà an toàn mà tinh tế.',link:'/san-pham/bong-tai-nu-3-canh-moissanite-trang-4-li-bac-s925/',sku:'OPL-E3-MSW-4',imgs:['-4','','-2','-3','-5'],def:2719,
+    {id:1546,g:'bong-tai',anchor:'bong-tai-trang',vid:'bong-tai-moissanite-trang',tone:'Trắng tinh khiết',c:'#f4f6f8',name:'Bông tai nụ Moissanite Trắng',desc:'Nhỏ xinh, sáng sạch, dễ phối mọi phong cách. Món quà an toàn mà tinh tế.',link:'/san-pham/bong-tai-nu-3-canh-moissanite-trang-4-li-bac-s925/',sku:'OPL-E3-MSW-4',imgs:['-4','','-2','-3','-5'],def:2719,
       v:[[2719,'1 đôi 4 li',489000,611000],[2721,'1 đôi 5 li',552000,690000],[2720,'1 chiếc 4 li',308000,385000],[2722,'1 chiếc 5 li',386000,483000]]},
-    {id:1545,g:'bong-tai',anchor:'bong-tai-xanh',tone:'Xanh lá độc đáo',c:'#2f7d55',name:'Bông tai nụ Moissanite Xanh Lá',desc:'Sắc xanh rêu lạ mắt, dành cho người yêu sự khác biệt.',link:'/san-pham/bong-tai-nu-3-canh-moissanite-xanh-la-4-li-bac-s925/',sku:'OPL-E3-MSG-4',imgs:['-2','','-4','-5','-3'],def:2723,
+    {id:1545,g:'bong-tai',anchor:'bong-tai-xanh',vid:'bong-tai-moissanite-xanh-la',tone:'Xanh lá độc đáo',c:'#2f7d55',name:'Bông tai nụ Moissanite Xanh Lá',desc:'Sắc xanh rêu lạ mắt, dành cho người yêu sự khác biệt.',link:'/san-pham/bong-tai-nu-3-canh-moissanite-xanh-la-4-li-bac-s925/',sku:'OPL-E3-MSG-4',imgs:['-2','','-4','-5','-3'],def:2723,
       v:[[2723,'1 đôi 4 li',594000,742000],[2725,'1 đôi 5 li',648000,810000],[2724,'1 chiếc 4 li',415000,519000],[2726,'1 chiếc 5 li',488000,610000]]},
-    {id:1548,g:'mat-day',anchor:'mat-day-trang',tone:'Trắng tinh khiết',c:'#f4f6f8',name:'Mặt dây Moissanite Trắng',desc:'Mặt đá ổ chấu tối giản, lấp lánh nơi xương quai xanh.',link:'/san-pham/mat-day-moissanite-trang-5-li-bac-s925-xi-bach-kim/',sku:'OPL-PP-MSW-5',imgs:['-3','','-2','-4','-5'],def:2362,
+    {id:1548,g:'mat-day',anchor:'mat-day-trang',vid:'mat-day-moissanite-trang',tone:'Trắng tinh khiết',c:'#f4f6f8',name:'Mặt dây Moissanite Trắng',desc:'Mặt đá ổ chấu tối giản, lấp lánh nơi xương quai xanh.',link:'/san-pham/mat-day-moissanite-trang-5-li-bac-s925-xi-bach-kim/',sku:'OPL-PP-MSW-5',imgs:['-3','','-2','-4','-5'],def:2362,
       v:[[2362,'Combo mặt 5 li + dây',581000,925000],[2731,'Combo mặt 4 li + dây',579000,999000],[2360,'Mặt dây 5 li',315000,630000],[2730,'Mặt dây 4 li',313000,625000]]},
-    {id:1547,g:'mat-day',anchor:'mat-day-xanh',tone:'Xanh lá độc đáo',c:'#2f7d55',name:'Mặt dây Moissanite Xanh Lá',desc:'Điểm nhấn xanh rêu sang trọng, khác biệt mà vẫn thanh lịch.',link:'/san-pham/mat-day-moissanite-xanh-la-5-li-bac-s925-xi-bach-kim/',sku:'OPL-PP-MSG-5',imgs:['','-2','-3','-4','-5'],def:2359,
+    {id:1547,g:'mat-day',anchor:'mat-day-xanh',vid:'mat-day-moissanite-xanh-la',tone:'Xanh lá độc đáo',c:'#2f7d55',name:'Mặt dây Moissanite Xanh Lá',desc:'Điểm nhấn xanh rêu sang trọng, khác biệt mà vẫn thanh lịch.',link:'/san-pham/mat-day-moissanite-xanh-la-5-li-bac-s925-xi-bach-kim/',sku:'OPL-PP-MSG-5',imgs:['','-2','-3','-4','-5'],def:2359,
       v:[[2359,'Combo mặt 5 li + dây',601000,965000],[2733,'Combo mặt 4 li + dây',611000,1054000],[2357,'Mặt dây 5 li',335000,670000],[2732,'Mặt dây 4 li',345000,690000]]}
   ];
   function vnd(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'₫';}
   function img(p,s){return UP+p.sku+s+'-683x1024.jpg';}
+  var VU='/wp-content/uploads/2026/12/opl-';
+  function vsrc(p){return VU+p.vid+'-web.mp4';} function vposter(p){return VU+p.vid+'-poster.jpg';}
+  function pmin(p){var m=1e12;p.v.forEach(function(v){if(!v[4]&&v[2]<m)m=v[2];});return m;}
   var CK='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>';
   function card(p){
     var el=document.createElement('article'); el.className='card'; el.id=p.anchor;
-    var th=p.imgs.slice(0,4).map(function(s,i){return '<button type="button" data-img="'+img(p,s)+'"'+(i?'':' class="on"')+' aria-label="Ảnh '+(i+1)+'"><img src="'+img(p,s).replace('-683x1024','-150x150')+'" alt="" loading="lazy" onerror="this.src=\''+img(p,s)+'\'"></button>';}).join('');
-    el.innerHTML='<div class="gal"><img class="main" src="'+img(p,p.imgs[0])+'" alt="'+p.name+' bạc S925 xi bạch kim Opalina" loading="lazy"><span class="badge" data-off></span><div class="thumbs">'+th+'</div></div>'+
+    var th='<button type="button" class="vid on" data-video="1" aria-label="Xem video"><img src="'+vposter(p)+'" alt="" loading="lazy"></button>'+p.imgs.slice(0,3).map(function(s,i){return '<button type="button" data-img="'+img(p,s)+'" aria-label="Ảnh '+(i+1)+'"><img src="'+img(p,s).replace('-683x1024','-150x150')+'" alt="" loading="lazy" onerror="this.src=\''+img(p,s)+'\'"></button>';}).join('');
+    el.innerHTML='<div class="gal is-video"><video class="main" data-auto muted loop playsinline preload="none" poster="'+vposter(p)+'" src="'+vsrc(p)+'"></video><img class="main" src="'+img(p,p.imgs[0])+'" alt="'+p.name+' bạc S925 xi bạch kim Opalina" loading="lazy" style="display:none"><span class="badge" data-off></span><span class="vtag">▶ Video thật</span><div class="thumbs">'+th+'</div></div>'+
       '<div class="info"><span class="tone"><i style="--c:'+p.c+'"></i>'+p.tone+'</span><h4>'+p.name+'</h4><p class="desc">'+p.desc+'</p>'+
       '<div class="chips" role="radiogroup" aria-label="Phân loại">'+p.v.map(function(v){return '<button type="button" role="radio" data-v="'+v[0]+'">'+v[1]+'</button>';}).join('')+'</div>'+
       '<div class="price"><b data-p></b><s data-r></s><em data-o></em></div>'+
       '<div class="actions"><form method="post" action="'+CHECKOUT+'"><input type="hidden" name="add-to-cart" value=""><input type="hidden" name="quantity" value="1"><button class="btn btn-red" type="submit">Mua ngay</button></form><a class="btn btn-line" href="'+p.link+'">Chi tiết</a></div>'+
-      '<div class="ship-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Nội thành TP.HCM:</b> giao hỏa tốc trong 4 giờ, free ship.</span></div>'+
-      '<div class="assure"><span>'+CK+'Bạc S925 xi bạch kim</span><span>'+CK+'Bảo hành 12 tháng</span><span>'+CK+'Kiểm định GRA theo yêu cầu</span><span>'+CK+'Đổi trả 7 ngày</span></div></div>';
-    var main=el.querySelector('.main');
-    el.querySelectorAll('.thumbs button').forEach(function(b){b.addEventListener('click',function(){main.src=b.getAttribute('data-img');el.querySelectorAll('.thumbs button').forEach(function(x){x.classList.toggle('on',x===b);});});});
+      '<div class="ship-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Nội thành TP.HCM, đặt trước 19h:</b> nhận trong 4 giờ, free ship.</span></div>'+
+      '<div class="assure"><span>'+CK+'Bạc S925 xi bạch kim</span><span>'+CK+'Bảo hành 12 tháng</span><span>'+CK+'Kèm thẻ kiểm định GRA</span><span>'+CK+'Đổi trả 7 ngày</span></div></div>';
+    var gal=el.querySelector('.gal'), mv=gal.querySelector('video.main'), mi=gal.querySelector('img.main');
+    el.querySelectorAll('.thumbs button').forEach(function(b){b.addEventListener('click',function(){
+      var isV=b.hasAttribute('data-video'); gal.classList.toggle('is-video',isV);
+      mv.style.display=isV?'':'none'; mi.style.display=isV?'none':'';
+      if(isV){try{mv.play();}catch(e){}} else {mv.pause(); mi.src=b.getAttribute('data-img');}
+      el.querySelectorAll('.thumbs button').forEach(function(x){x.classList.toggle('on',x===b);});});});
     el.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){if(!b.disabled)pick(p,el,+b.getAttribute('data-v'));});});
     el.querySelector('form').addEventListener('submit',function(){
       var v=cur(p); try{ if(window.gtag) gtag('event','add_to_cart',{currency:'VND',value:v[2],items:[{id:'gla_'+v[0],item_id:'gla_'+v[0],item_name:p.name+' - '+v[1],price:v[2],quantity:1}]}); }catch(e){}
@@ -467,6 +537,21 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
     document.querySelectorAll('[data-min-price]').forEach(function(e){e.textContent=vnd(m);});
     var mo=document.querySelector('[data-max-off]'); if(mo){mo.textContent=o?'· giảm đến '+o+'%':'';}}
   P.forEach(function(p){var box=document.querySelector('.oplm [data-group="'+p.g+'"]'); if(box) box.appendChild(card(p));});
+  var rr=document.querySelector('.oplm [data-reels]');
+  function reels(){ if(!rr)return; if(rr.children.length){P.forEach(function(p,i){var sp=rr.children[i]&&rr.children[i].querySelector('.cap span'); if(sp)sp.textContent='Từ '+vnd(pmin(p));});return;} P.forEach(function(p){
+    var r=document.createElement('a'); r.className='reel'; r.href='#'+p.anchor;
+    r.innerHTML='<video data-auto muted loop playsinline preload="none" poster="'+vposter(p)+'" src="'+vsrc(p)+'"></video><span class="tagc">'+(p.g==='bong-tai'?'Bông tai':'Mặt dây')+' · '+p.tone+'</span><div class="cap"><b>'+p.name+'</b><span>Từ '+vnd(pmin(p))+'</span><em>Chọn mẫu này →</em></div>';
+    r.addEventListener('click',function(ev){ev.preventDefault(); p.el.scrollIntoView({behavior:'smooth',block:'start'}); p.el.classList.remove('flash'); void p.el.offsetWidth; p.el.classList.add('flash');});
+    rr.appendChild(r);}); watch(); }
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target; if(v.style.display==='none')return; if(e.isIntersecting){if(v.preload==='none')v.preload='auto'; var pr=v.play(); if(pr&&pr.catch)pr.catch(function(){});} else v.pause();});},{threshold:.35}):null;
+  function watch(){document.querySelectorAll('.oplm video[data-auto]').forEach(function(v){v.muted=true; if(io&&!v._w){v._w=1;io.observe(v);}});}
+  reels();
+  // Hỏa tốc: đơn đặt trước 19h (giờ Việt Nam).
+  var rush=document.querySelector('[data-rush]');
+  function rushTick(){ if(!rush)return; var n=new Date(Date.now()+7*3600e3), h=n.getUTCHours(), m=n.getUTCMinutes(), left=19*60-(h*60+m);
+    if(left>0&&h>=7){var lh=Math.floor(left/60), lm=left%60; rush.innerHTML='Nội thành TP.HCM: đặt trong <b>'+(lh?lh+' giờ ':'')+lm+' phút</b> nữa (trước 19h) để nhận trong 4 giờ';}
+    else rush.innerHTML='Nội thành TP.HCM: đơn đặt <b>trước 19h</b> nhận trong 4 giờ';}
+  rushTick(); setInterval(rushTick,30000);
   minPrice();
 
   // Giá và tồn kho thật từ WooCommerce (Store API), thay cho giá dự phòng ở trên.
@@ -476,7 +561,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
     P.forEach(function(p){p.v.forEach(function(v){var x=map[v[0]];if(!x)return;var u=Math.pow(10,x.prices.currency_minor_unit||0);v[2]=+x.prices.price/u;v[3]=+x.prices.regular_price/u;v[4]=!x.is_in_stock;});
       p.el.querySelectorAll('.chips button').forEach(function(b){var v=p.v.filter(function(q){return q[0]===+b.getAttribute('data-v');})[0];b.disabled=!!v[4];if(v[4])b.title='Tạm hết hàng';});
       if(cur(p)[4]){var ok=p.v.filter(function(q){return !q[4];})[0]; if(ok) pick(p,p.el,ok[0]);} else pick(p,p.el,p.sel);
-    }); minPrice();
+    }); minPrice(); reels();
   }).catch(function(){});
 
   // Đánh giá thật của khách trên website (không tự thêm đánh giá).
