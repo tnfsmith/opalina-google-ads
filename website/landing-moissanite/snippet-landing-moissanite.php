@@ -195,6 +195,7 @@ body{overflow-x:clip}
 /* STICKY MOBILE BAR */
 .oplm-bar{position:fixed;left:10px;right:10px;bottom:calc(10px + var(--oplm-tb,0px));z-index:390;display:none;align-items:center;gap:10px;padding:10px 10px 10px 16px;border-radius:18px;background:rgba(14,59,44,.96);backdrop-filter:blur(8px);color:#fff;box-shadow:0 18px 40px -12px rgba(0,0,0,.55);transform:translateY(140%);transition:transform .35s ease;font-family:"Plus Jakarta Sans",Arial,sans-serif}
 .oplm-bar.show{transform:none}
+body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,body.oplm-bar-on .osb-dock{translate:0 -80px;transition:translate .35s}
 .oplm-bar .t{flex:1;min-width:0;line-height:1.25}
 .oplm-bar .t small{display:block;font-size:11.5px;color:rgba(255,255,255,.72)}
 .oplm-bar .t b{font-size:15px;color:#ead6a2}
@@ -511,8 +512,8 @@ body{overflow-x:clip}
   // Thanh mua nhanh trên di động: hiện sau hero, nằm trên thanh công cụ của Woodmart.
   var bar=document.getElementById('oplm-bar'), hero=document.querySelector('.oplm .hero'), shop=document.getElementById('chon-qua');
   function tb(){var t=document.querySelector('.wd-toolbar');var h=(t&&getComputedStyle(t).display!=='none')?t.offsetHeight:0;document.documentElement.style.setProperty('--oplm-tb',h+'px');}
-  function onScroll(){var y=hero.getBoundingClientRect().bottom, r=shop.getBoundingClientRect(); var inShop=r.top<innerHeight*.5&&r.bottom>innerHeight*.5; bar.classList.toggle('show',y<0&&!inShop);}
-  tb(); addEventListener('resize',tb); addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  function onScroll(){var y=hero.getBoundingClientRect().bottom, r=shop.getBoundingClientRect(); var inShop=r.top<innerHeight*.5&&r.bottom>innerHeight*.5; var on=y<0&&!inShop&&getComputedStyle(bar).display!=='none'; bar.classList.toggle('show',on); document.body.classList.toggle('oplm-bar-on',on);}
+  tb(); addEventListener('load',tb); setTimeout(tb,1500); addEventListener('resize',tb); addEventListener('scroll',onScroll,{passive:true}); onScroll();
 
   // Mở đúng nhóm từ quảng cáo: ?nhom=bong-tai | mat-day, hoặc #mat-day-trang ...
   var q=new URLSearchParams(location.search).get('nhom'), h=(location.hash||'').slice(1), target=document.getElementById(h)||(q&&document.getElementById(q));
