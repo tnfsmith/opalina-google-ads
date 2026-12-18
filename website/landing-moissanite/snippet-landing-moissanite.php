@@ -888,6 +888,14 @@ add_filter( 'rank_math/opengraph/type', function ( $type ) {
 	return is_page( 3147 ) ? 'website' : $type;
 } );
 
+// Ảnh chia sẻ 1200x630 riêng cho landing (media 3165). REST không ghi được image_id của Rank Math nên đặt bằng filter.
+define( 'OPL_MSN_OG', '/wp-content/uploads/2026/12/opl-og-qua-moissanite-1200x630-1.jpg' );
+foreach ( array( 'rank_math/opengraph/facebook/image', 'rank_math/opengraph/twitter/image' ) as $opl_f ) {
+	add_filter( $opl_f, function ( $img ) {
+		return is_page( 3147 ) ? home_url( OPL_MSN_OG ) : $img;
+	} );
+}
+
 add_filter( 'rank_math/json_ld', function ( $data, $jsonld ) {
 	if ( ! is_page( 3147 ) ) {
 		return $data;
@@ -932,6 +940,8 @@ add_filter( 'rank_math/json_ld', function ( $data, $jsonld ) {
 			$data[ $k ]['name']            = $name;
 			$data[ $k ]['description']     = $desc;
 			$data[ $k ]['breadcrumb']      = array( '@id' => $url . '#breadcrumb' );
+			$data[ $k ]['primaryImageOfPage'] = array( '@id' => $url . '#ogimage' );
+			$data[ $k ]['image']           = array( '@id' => $url . '#ogimage' );
 			$data[ $k ]['mainEntity']      = array( '@id' => $url . '#products' );
 			$data[ $k ]['significantLink'] = $links;
 			$data[ $k ]['about']           = array(
@@ -940,6 +950,15 @@ add_filter( 'rank_math/json_ld', function ( $data, $jsonld ) {
 			);
 		}
 	}
+	$data['oplImage'] = array(
+		'@type'      => 'ImageObject',
+		'@id'        => $url . '#ogimage',
+		'url'        => home_url( OPL_MSN_OG ),
+		'width'      => 1200,
+		'height'     => 630,
+		'caption'    => 'Quà Moissanite Noel và Năm mới 2027: bông tai, dây chuyền bạc S925 Opalina, kèm thẻ GRA',
+		'inLanguage' => 'vi',
+	);
 	$data['oplBreadcrumb'] = array(
 		'@type'           => 'BreadcrumbList',
 		'@id'             => $url . '#breadcrumb',
