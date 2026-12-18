@@ -850,7 +850,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
       '<div class="bar"><span>'+nm[other].replace('Moissanite ','Đá ')+'</span><div class="tr"><i data-w="'+F[other][0]+'"></i></div><em>'+F[other][0]+'%</em></div></div>'+
       '<div class="fs-picks">'+picks+'</div>'+
       '<div class="fs-cta"><a class="btn btn-gold" href="#'+byTone(best)[0].anchor+'" data-anchor="'+byTone(best)[0].anchor+'">Chọn mẫu hợp mệnh</a><a class="btn btn-tg" href="https://t.me/opalinasell_bot" target="_blank" rel="noopener">Hỏi thêm qua Telegram</a></div>';
-    res.hidden=false; setTimeout(function(){res.querySelectorAll('.tr i').forEach(function(i){i.style.width=i.getAttribute('data-w')+'%';});},60);
+    res.hidden=false; if(window.innerWidth<1025) setTimeout(function(){res.scrollIntoView({behavior:'smooth',block:'center'});},120); setTimeout(function(){res.querySelectorAll('.tr i').forEach(function(i){i.style.width=i.getAttribute('data-w')+'%';});},60);
     res.querySelectorAll('[data-anchor]').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var p=P.filter(function(q){return q.anchor===a.getAttribute('data-anchor');})[0];p.el.scrollIntoView({behavior:'smooth',block:'start'});p.el.classList.remove('flash');void p.el.offsetWidth;p.el.classList.add('flash');});});
     try{if(window.gtag)gtag('event','phong_thuy_check',{event_label:el});}catch(e){}
   });

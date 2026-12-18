@@ -72,3 +72,9 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Phong thủy rút gọn: chỉ nhập năm sinh dương lịch, kết quả hiện ngay dưới ô, không popup.
 - SEO/GEO: title, mô tả, ảnh chia sẻ riêng (media 3165), bảng giá tĩnh "Tóm tắt nhanh", schema Breadcrumb/ItemList/FAQ/Video, bỏ NewsArticle. Chi tiết ở `website/landing-moissanite/README.md`. Slug và anchor `#bong-tai`, `#mat-day` giữ nguyên.
 - Kiểm tra: trang 200 khi chưa đăng nhập, schema đọc được (1 khối JSON-LD), og:image mới, nhập 1990 ra Canh Ngọ Lộ Bàng Thổ, nút AI mở popup, xem máy tính và di động 390px. Đã xóa cache LiteSpeed page 3147.
+
+**22:30: landing `/qua-moissanite/` chỉnh theo góp ý anh Thai**
+- Nút "Tư vấn miễn phí" (dải trên cùng) mở bot AI Agent Dify ("Trợ lý AI Opalina" trong dock của site), không mở trợ lý của plugin nữa.
+- Khôi phục vòng ngũ hành bản trước (vòng lớn có tên 5 hành, kết quả có thanh % và gợi ý mẫu), chỉ thay ô nhập năm sinh bằng ô gọn kiểu viên thuốc. Trên di động, bấm Xem ngay tự cuộn tới kết quả.
+- Hero: bỏ nút "Tư vấn AI miễn phí", thay bằng nút "Chọn đá hợp mệnh theo năm sinh" (cuộn tới ô nhập); bỏ dòng link trùng. Bỏ nút AI nổi góc trái; thanh mua di động trả lại nút Zalo. Chỉ còn 1 nút AI ở dải trên cùng.
+- Kiểm tra: nút mở đúng khung Dify; nhập 1995 ra Ất Hợi Sơn Đầu Hỏa; xem máy tính và di động 390px. Đã xóa cache page 3147.
