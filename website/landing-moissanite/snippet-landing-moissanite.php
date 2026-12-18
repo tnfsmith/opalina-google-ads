@@ -205,6 +205,71 @@ body{overflow-x:clip}
 .oplm .divider::before,.oplm .divider::after{content:"";width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
 .oplm .divider::after{transform:scaleX(-1)}
 
+/* PHONG THUY */
+.oplm .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.oplm .btn-tg{background:linear-gradient(135deg,#37aee2,#1e96c8);color:#fff;box-shadow:0 10px 26px -12px rgba(30,150,200,.9)}
+.oplm .btn-tg:hover{color:#fff;filter:brightness(1.08)}
+.oplm .fs{position:relative;overflow:hidden;color:#fff;background:radial-gradient(700px 420px at 80% 40%,rgba(63,163,107,.35),transparent 70%),radial-gradient(600px 400px at 10% 90%,rgba(200,164,87,.18),transparent 70%),linear-gradient(160deg,#0a1f2b,#0b2a22 50%,#06140f)}
+.oplm .fs-stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 80%,#ead6a2,transparent),radial-gradient(1px 1px at 85% 70%,#fff,transparent),radial-gradient(1px 1px at 10% 60%,#fff,transparent),radial-gradient(1.5px 1.5px at 55% 45%,#ead6a2,transparent);background-size:340px 340px;opacity:.6;animation:oplm-drift 60s linear infinite}
+@keyframes oplm-drift{to{background-position:340px 340px}}
+.oplm .fs-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.oplm .fs h2{font-size:clamp(30px,3.8vw,46px);line-height:1.15;margin:14px 0 14px;color:#fff}
+.oplm .fs h2 em{font-style:italic;background:linear-gradient(100deg,#f5e6bd,#d8b468 40%,#fff4d6 60%,#c8a457);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oplm .fs-lead{color:rgba(255,255,255,.8);max-width:520px}
+.oplm .fs-for{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.08);margin:22px 0 14px}
+.oplm .fs-for button{font-family:inherit;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:0;background:transparent;color:rgba(255,255,255,.75);cursor:pointer;min-height:0;text-transform:none;letter-spacing:0}
+.oplm .fs-for button.on{background:#fff;color:#0e3b2c}
+.oplm .fs-form{display:flex;gap:10px;max-width:520px}
+.oplm .fs-form input{flex:1;min-width:0;height:54px;border-radius:999px;border:1px solid rgba(234,214,162,.45);background:rgba(255,255,255,.08);color:#fff;padding:0 22px;font-size:16px;font-family:inherit;margin:0}
+.oplm .fs-form input::placeholder{color:rgba(255,255,255,.55)}
+.oplm .fs-form input:focus{outline:2px solid #ead6a2;outline-offset:2px;background:rgba(255,255,255,.12)}
+.oplm .fs-note{font-size:12.5px;color:rgba(255,255,255,.55);margin-top:12px;max-width:520px}
+.oplm .fs-ai{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:20px;font-size:14px;color:rgba(255,255,255,.8)}
+.oplm .fs-ai a{color:#ead6a2;font-weight:700;text-decoration:underline}
+.oplm .fs-ai .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2);margin-right:4px}
+.oplm .fs-right{position:relative;min-height:440px;display:grid;place-items:center}
+.oplm .fs-wheel{position:relative;width:min(400px,86vw);aspect-ratio:1;transition:opacity .4s,transform .4s}
+.oplm .fs-wheel svg{position:absolute;inset:0;width:100%;height:100%;animation:oplm-rot 40s linear infinite}
+@keyframes oplm-rot{to{transform:rotate(360deg)}}
+.oplm .fs-wheel .el{position:absolute;left:50%;top:50%;--r:42%;transform:translate(-50%,-50%) rotate(calc(var(--a)*72deg)) translateY(calc(var(--r)*-1)) rotate(calc(var(--a)*-72deg));display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.85);transition:transform .4s}
+.oplm .fs-wheel .el i{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 10%,var(--c) 45%,rgba(0,0,0,.5));box-shadow:0 0 24px -2px var(--c);transition:transform .4s,box-shadow .4s}
+.oplm .fs-wheel .el.hit i{transform:scale(1.35);box-shadow:0 0 0 6px rgba(255,255,255,.15),0 0 40px 6px var(--c)}
+.oplm .fs-wheel .el.dim{opacity:.35}
+.oplm .fs-wheel .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:120px;height:120px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.18),rgba(255,255,255,.03));border:1px solid rgba(234,214,162,.45);backdrop-filter:blur(6px);text-align:center}
+.oplm .fs-wheel .core b{font-family:Lora,serif;font-size:30px;color:#ead6a2;line-height:1}
+.oplm .fs-wheel .core small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-top:6px;padding:0 8px}
+.oplm .fs-result{position:relative;width:100%;margin-top:22px;padding:22px;border-radius:24px;background:rgba(255,255,255,.07);border:1px solid rgba(234,214,162,.35);backdrop-filter:blur(10px);animation:oplm-up .5s ease}
+@keyframes oplm-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.oplm .fs-result .hd{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:10px}
+.oplm .fs-result .hd b{font-family:Lora,serif;font-size:22px;color:#ead6a2}
+.oplm .fs-result .hd span{font-size:13.5px;color:rgba(255,255,255,.75)}
+.oplm .fs-result .why{font-size:14px;color:rgba(255,255,255,.85);margin-bottom:14px}
+.oplm .fs-result .bars{display:grid;gap:8px;margin-bottom:16px}
+.oplm .fs-result .bar{display:grid;grid-template-columns:96px 1fr 44px;gap:10px;align-items:center;font-size:13px}
+.oplm .fs-result .bar .tr{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.oplm .fs-result .bar .tr i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#c8a457,#ead6a2);width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.oplm .fs-result .bar em{font-style:normal;color:#ead6a2;font-weight:700;text-align:right}
+.oplm .fs-picks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.oplm .fs-pick{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;padding:8px;border-radius:16px;background:rgba(255,255,255,.95);color:#1d2a24!important;cursor:pointer;text-decoration:none}
+.oplm .fs-pick img{width:64px;height:64px;border-radius:12px;object-fit:cover}
+.oplm .fs-pick b{display:block;font-size:13px;line-height:1.3}
+.oplm .fs-pick span{font-size:13px;color:#a8231c;font-weight:700}
+.oplm .fs-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.oplm .fs-cta .btn{min-height:44px;padding:0 18px;font-size:14px}
+
+/* TELEGRAM trong thẻ + toast */
+.oplm .tg-row{margin-top:8px}
+.oplm .tg-row .btn{width:100%;min-height:44px;font-size:14px}
+.oplm-toast{position:fixed;left:50%;bottom:110px;transform:translate(-50%,20px);opacity:0;z-index:100000;padding:12px 18px;border-radius:14px;background:#0e3b2c;color:#fff;font:600 14px "Plus Jakarta Sans",Arial,sans-serif;box-shadow:0 16px 40px -12px rgba(0,0,0,.6);transition:.3s;pointer-events:none;max-width:90vw;text-align:center}
+.oplm-toast.on{opacity:1;transform:translate(-50%,0)}
+.oplm-bar .tg{width:46px;background:linear-gradient(135deg,#37aee2,#1e96c8);color:#fff}
+.oplm .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:860px;margin:30px auto 0;text-align:left}
+.oplm .ways a{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;border:1px solid rgba(234,214,162,.3);background:rgba(255,255,255,.05);color:#fff!important}
+.oplm .ways a:hover{background:rgba(255,255,255,.1)}
+.oplm .ways i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;font-style:normal}
+.oplm .ways b{display:block;font-size:14.5px}
+.oplm .ways small{display:block;font-size:12.5px;color:rgba(255,255,255,.7)}
+
 /* REVIEWS */
 .oplm .reviews{background:#fff}
 .oplm .rv-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
@@ -255,6 +320,8 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   .oplm .hero-art{height:480px;max-width:560px;margin:0 auto;width:100%}
   .oplm .usp-grid{grid-template-columns:repeat(3,1fr)}
   .oplm .reel-row{grid-template-columns:repeat(2,1fr)}
+  .oplm .fs-grid{grid-template-columns:1fr;gap:30px}
+  .oplm .fs-right{min-height:0}
   .oplm .cards{grid-template-columns:1fr}
   .oplm .why-grid{grid-template-columns:1fr}
   .oplm .why-img{max-width:520px;margin:0 auto;aspect-ratio:1/1}
@@ -262,6 +329,13 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   .oplm .gift-art{max-width:520px;margin:0 auto;width:100%}
 }
 @media (max-width:767px){
+  .oplm .fs-form{flex-direction:column}
+  .oplm .fs-form .btn{width:100%}
+  .oplm .fs-picks{grid-template-columns:1fr}
+  .oplm .fs-wheel{width:min(320px,80vw)}
+  .oplm .fs-wheel .el i{width:38px;height:38px}
+  .oplm .ways{grid-template-columns:1fr}
+  .oplm .fs-result .bar{grid-template-columns:84px 1fr 40px}
   .oplm .reel-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:0 20px 8px;scrollbar-width:none}
   .oplm .reel-row::-webkit-scrollbar{display:none}
   .oplm .reel{flex:0 0 62%;scroll-snap-align:center}
@@ -313,7 +387,8 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
         <div class="hero-cta">
           <a class="btn btn-gold" href="#chon-qua">Chọn quà ngay
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
-          <a class="btn btn-ghost" href="https://zalo.me/0935231818" target="_blank" rel="noopener">Tư vấn qua Zalo</a>
+          <a class="btn btn-tg" href="https://t.me/opalinasell_bot" target="_blank" rel="noopener" data-tg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg> Đặt qua Telegram</a>
+          <a class="btn btn-ghost" href="#phong-thuy">✦ Chọn đá hợp mệnh</a>
         </div>
         <div class="hero-points">
           <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Hỏa tốc 4 giờ (đặt trước 19h, nội thành TP.HCM)</span>
@@ -362,6 +437,43 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
         <p>Clip Opalina tự quay trên sản phẩm thật. Chạm vào clip để chọn đúng mẫu.</p>
       </div>
       <div class="reel-row" data-reels></div>
+    </div>
+  </section>
+
+  <!-- PHONG THUY -->
+  <section class="sec fs" id="phong-thuy">
+    <div class="fs-stars" aria-hidden="true"></div>
+    <div class="wrap fs-grid">
+      <div class="fs-left">
+        <span class="eyebrow">Phong thủy · Khoa học · AI</span>
+        <h2>Chọn sắc đá <em>hợp mệnh</em><br>trong 3 giây</h2>
+        <p class="fs-lead">Nhập năm sinh (âm lịch) của bạn hoặc người nhận quà. Trợ lý tính Can Chi, mệnh Ngũ hành nạp âm và gợi ý sắc Moissanite tương sinh.</p>
+        <div class="fs-for" role="radiogroup" aria-label="Chọn cho ai"><button type="button" class="on" data-for="me">Cho bản thân</button><button type="button" data-for="gift">Tặng người thương</button></div>
+        <form class="fs-form" data-fs-form>
+          <label for="oplm-year" class="sr">Năm sinh</label>
+          <input id="oplm-year" type="number" inputmode="numeric" min="1930" max="2015" placeholder="Năm sinh, ví dụ 1995" required>
+          <button class="btn btn-gold" type="submit">✦ Xem đá hợp mệnh</button>
+        </form>
+        <p class="fs-note">Sinh trước Tết Nguyên đán thì nhập năm trước đó. Theo thuyết Ngũ hành nạp âm của văn hóa phương Đông, mang tính tham khảo tinh thần.</p>
+        <div class="fs-ai"><span class="dot"></span>Cần tư vấn sâu hơn? <a href="#" data-ai-open>Hỏi Trợ lý AI Opalina</a> hoặc <a href="https://t.me/opalinasell_bot" target="_blank" rel="noopener">chat với bot Telegram</a>.</div>
+      </div>
+      <div class="fs-right">
+        <div class="fs-wheel" data-fs-wheel aria-hidden="true">
+          <svg viewBox="0 0 300 300"><defs><radialGradient id="oplmg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ead6a2" stop-opacity=".35"/><stop offset="1" stop-color="#ead6a2" stop-opacity="0"/></radialGradient></defs>
+            <circle cx="150" cy="150" r="140" fill="url(#oplmg)"/>
+            <circle cx="150" cy="150" r="118" fill="none" stroke="rgba(234,214,162,.35)" stroke-dasharray="2 6"/>
+            <polygon points="150,32 262,113 219,245 81,245 38,113" fill="none" stroke="rgba(234,214,162,.5)"/>
+            <polygon points="150,32 219,245 38,113 262,113 81,245" fill="none" stroke="rgba(234,214,162,.18)"/>
+          </svg>
+          <span class="el" style="--a:0" data-el="Hỏa"><i style="--c:#e0463c"></i>Hỏa</span>
+          <span class="el" style="--a:1" data-el="Thổ"><i style="--c:#d6a640"></i>Thổ</span>
+          <span class="el" style="--a:2" data-el="Kim"><i style="--c:#f4f6f8"></i>Kim</span>
+          <span class="el" style="--a:3" data-el="Thủy"><i style="--c:#3b7bd8"></i>Thủy</span>
+          <span class="el" style="--a:4" data-el="Mộc"><i style="--c:#3fa36b"></i>Mộc</span>
+          <div class="core"><b data-fs-core>✦</b><small data-fs-core-sub>Ngũ hành</small></div>
+        </div>
+        <div class="fs-result" data-fs-result hidden></div>
+      </div>
     </div>
   </section>
 
@@ -472,7 +584,11 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
         <a class="btn btn-gold" href="#chon-qua">Chọn quà Moissanite</a>
         <a class="btn btn-ghost" href="tel:0784848888">Gọi 07 8484 8888</a>
       </div>
-      <div class="contact-row"><span>Zalo: <a href="https://zalo.me/0935231818" target="_blank" rel="noopener">0935.23.1818</a></span><span>Hotline: <a href="tel:0784848888">07 8484 8888</a></span></div>
+      <div class="ways">
+        <a href="#chon-qua"><i style="background:linear-gradient(135deg,#e9d39b,#b18a3e);color:#1b1408">🛒</i><span><b>Mua ngay trên web</b><small>Vào thẳng bước thanh toán</small></span></a>
+        <a href="https://t.me/opalinasell_bot" target="_blank" rel="noopener" data-tg><i style="background:linear-gradient(135deg,#37aee2,#1e96c8);color:#fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg></i><span><b>Bot Telegram</b><small>@opalinasell_bot</small></span></a>
+        <a href="https://zalo.me/0935231818" target="_blank" rel="noopener"><i style="background:#0068ff;color:#fff;font-weight:800;font-size:13px">Zalo</i><span><b>Zalo 0935.23.1818</b><small>Hotline 07 8484 8888</small></span></a>
+      </div>
     </div>
   </section>
 </div>
@@ -480,6 +596,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
 <div class="oplm-bar" id="oplm-bar" role="region" aria-label="Mua nhanh">
   <div class="t"><small data-bar-label>Kèm GRA · Hỏa tốc 4 giờ HCM</small><b>Từ <span data-min-price>308.000₫</span></b></div>
   <a class="z" href="https://zalo.me/0935231818" target="_blank" rel="noopener" aria-label="Chat Zalo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></a>
+  <a class="tg" href="https://t.me/opalinasell_bot" target="_blank" rel="noopener" aria-label="Đặt qua Telegram" data-tg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg></a>
   <a class="go" href="#chon-qua">Chọn quà</a>
 </div>
 
@@ -510,6 +627,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
       '<div class="chips" role="radiogroup" aria-label="Phân loại">'+p.v.map(function(v){return '<button type="button" role="radio" data-v="'+v[0]+'">'+v[1]+'</button>';}).join('')+'</div>'+
       '<div class="price"><b data-p></b><s data-r></s><em data-o></em></div>'+
       '<div class="actions"><form method="post" action="'+CHECKOUT+'"><input type="hidden" name="add-to-cart" value=""><input type="hidden" name="quantity" value="1"><button class="btn btn-red" type="submit">Mua ngay</button></form><a class="btn btn-line" href="'+p.link+'">Chi tiết</a></div>'+
+      '<div class="tg-row"><a class="btn btn-tg" href="https://t.me/opalinasell_bot" target="_blank" rel="noopener" data-tg-card><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z\"/></svg> Đặt nhanh qua Telegram</a></div>'+
       '<div class="ship-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Nội thành TP.HCM, đặt trước 19h:</b> nhận trong 4 giờ, free ship.</span></div>'+
       '<div class="assure"><span>'+CK+'Bạc S925 xi bạch kim</span><span>'+CK+'Bảo hành 12 tháng</span><span>'+CK+'Kèm thẻ kiểm định GRA</span><span>'+CK+'Đổi trả 7 ngày</span></div></div>';
     var gal=el.querySelector('.gal'), mv=gal.querySelector('video.main'), mi=gal.querySelector('img.main');
@@ -605,6 +723,50 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   // Mở đúng nhóm từ quảng cáo: ?nhom=bong-tai | mat-day, hoặc #mat-day-trang ...
   var q=new URLSearchParams(location.search).get('nhom'), h=(location.hash||'').slice(1), target=document.getElementById(h)||(q&&document.getElementById(q));
   if(target){setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'});if(target.classList.contains('card'))target.classList.add('flash');},400);}
+  // ===== Đặt qua Telegram: sao chép mẫu đã chọn để dán vào bot =====
+  var toastEl=document.createElement('div'); toastEl.className='oplm-toast'; document.body.appendChild(toastEl);
+  function toast(t){toastEl.textContent=t;toastEl.classList.add('on');clearTimeout(toastEl._t);toastEl._t=setTimeout(function(){toastEl.classList.remove('on');},3600);}
+  function copy(t){try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t);return true;}}catch(e){} try{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var ok=document.execCommand('copy');a.remove();return ok;}catch(e){return false;}}
+  function tgEvent(label){try{if(window.gtag)gtag('event','contact_telegram',{event_label:label});}catch(e){}}
+  P.forEach(function(p){var b=p.el.querySelector('[data-tg-card]'); if(!b)return; b.addEventListener('click',function(){var v=cur(p); var t='Mình muốn đặt: '+p.name+' – '+v[1]+' – '+vnd(v[2])+' (mã '+v[0]+', từ opalina.vn/qua-moissanite)'; var ok=copy(t); toast(ok?'Đã sao chép mẫu bạn chọn. Mở Telegram, dán vào bot để đặt.':'Mở Telegram và gửi tên mẫu cho bot để đặt.'); tgEvent(p.name+' - '+v[1]);});});
+  document.querySelectorAll('.oplm [data-tg], #oplm-bar [data-tg]').forEach(function(a){a.addEventListener('click',function(){tgEvent('chung');});});
+
+  // ===== Trợ lý AI của site =====
+  document.querySelectorAll('[data-ai-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();
+    var oa=document.querySelector('.opalina-assistant'); var b=oa&&oa.querySelector('.oa-launcher,.oa-fab,.oa-toggle:not(.oa-cart-toggle),.oa-bubble,[class*="launcher"]');
+    if(b){b.click();return;} var d=document.querySelector('.osb-dock button,.osb-dock [role=button]'); if(d){d.click();return;} window.open('https://t.me/opalinasell_bot','_blank');});});
+
+  // ===== Phong thủy: Can Chi, Ngũ hành nạp âm =====
+  var CAN=['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','Quý'], CHI=['Tý','Sửu','Dần','Mão','Thìn','Tỵ','Ngọ','Mùi','Thân','Dậu','Tuất','Hợi'];
+  var NAP=['Hải Trung Kim','Lư Trung Hỏa','Đại Lâm Mộc','Lộ Bàng Thổ','Kiếm Phong Kim','Sơn Đầu Hỏa','Giản Hạ Thủy','Thành Đầu Thổ','Bạch Lạp Kim','Dương Liễu Mộc','Tuyền Trung Thủy','Ốc Thượng Thổ','Tích Lịch Hỏa','Tùng Bách Mộc','Trường Lưu Thủy','Sa Trung Kim','Sơn Hạ Hỏa','Bình Địa Mộc','Bích Thượng Thổ','Kim Bạch Kim','Phú Đăng Hỏa','Thiên Hà Thủy','Đại Trạch Thổ','Thoa Xuyến Kim','Tang Đố Mộc','Đại Khê Thủy','Sa Trung Thổ','Thiên Thượng Hỏa','Thạch Lựu Mộc','Đại Hải Thủy'];
+  // Mức hợp của 2 sắc đá với từng mệnh, theo tương sinh – tương khắc.
+  var FIT={
+    'Kim':{w:[96,'Bản mệnh Kim: sắc trắng cùng hành, tăng vượng khí'],g:[62,'Kim khắc Mộc: chế ngự được, dùng làm điểm nhấn'],best:'w'},
+    'Thủy':{w:[95,'Kim sinh Thủy: sắc trắng tương sinh, nâng đỡ bản mệnh'],g:[64,'Thủy sinh Mộc: sinh xuất, vẫn dùng được'],best:'w'},
+    'Mộc':{g:[96,'Bản mệnh Mộc: sắc xanh cùng hành, sinh sôi thăng tiến'],w:[40,'Kim khắc Mộc: nên hạn chế sắc trắng'],best:'g'},
+    'Hỏa':{g:[95,'Mộc sinh Hỏa: sắc xanh tương sinh, thêm năng lượng'],w:[60,'Hỏa khắc Kim: chế ngự được, đeo phối vẫn đẹp'],best:'g'},
+    'Thổ':{w:[82,'Thổ sinh Kim: sắc trắng thuận chiều, thanh nhã an hòa'],g:[38,'Mộc khắc Thổ: nên hạn chế sắc xanh'],best:'w'}
+  };
+  var who='me', form=document.querySelector('[data-fs-form]'), res=document.querySelector('[data-fs-result]'), wheel=document.querySelector('[data-fs-wheel]');
+  document.querySelectorAll('.fs-for button').forEach(function(b){b.addEventListener('click',function(){who=b.getAttribute('data-for');document.querySelectorAll('.fs-for button').forEach(function(x){x.classList.toggle('on',x===b);});});});
+  function byTone(t){return P.filter(function(p){return (t==='w')===(p.c==='#f4f6f8');});}
+  if(form) form.addEventListener('submit',function(e){e.preventDefault();
+    var y=parseInt(document.getElementById('oplm-year').value,10); if(!(y>=1930&&y<=2015)){toast('Nhập năm sinh từ 1930 đến 2015');return;}
+    var c=((y-4)%10+10)%10, z=((y-4)%12+12)%12, n=NAP[Math.floor((((y-4)%60)+60)%60/2)], el=n.split(' ').pop(), F=FIT[el], best=F.best, other=best==='w'?'g':'w';
+    wheel.querySelectorAll('.el').forEach(function(x){var on=x.getAttribute('data-el')===el;x.classList.toggle('hit',on);x.classList.toggle('dim',!on);});
+    document.querySelector('[data-fs-core]').textContent=el; document.querySelector('[data-fs-core-sub]').textContent=n;
+    var picks=byTone(best).map(function(p){return '<a class="fs-pick" href="#'+p.anchor+'" data-anchor="'+p.anchor+'"><img src="'+img(p,p.imgs[0]).replace('-683x1024','-150x150')+'" alt=""><span><b>'+p.name+'</b><span>Từ '+vnd(pmin(p))+'</span></span></a>';}).join('');
+    var nm={w:'Moissanite Trắng',g:'Moissanite Xanh lá'};
+    res.innerHTML='<div class="hd"><b>'+(who==='gift'?'Người nhận':'Bạn')+' mệnh '+el+'</b><span>Năm '+y+' · '+CAN[c]+' '+CHI[z]+' · '+n+'</span></div>'+
+      '<p class="why">Sắc hợp nhất: <b>'+nm[best]+'</b>. '+F[best][1]+'.</p>'+
+      '<div class="bars"><div class="bar"><span>'+nm[best].replace('Moissanite ','Đá ')+'</span><div class="tr"><i data-w="'+F[best][0]+'"></i></div><em>'+F[best][0]+'%</em></div>'+
+      '<div class="bar"><span>'+nm[other].replace('Moissanite ','Đá ')+'</span><div class="tr"><i data-w="'+F[other][0]+'"></i></div><em>'+F[other][0]+'%</em></div></div>'+
+      '<div class="fs-picks">'+picks+'</div>'+
+      '<div class="fs-cta"><a class="btn btn-gold" href="#'+byTone(best)[0].anchor+'" data-anchor="'+byTone(best)[0].anchor+'">Chọn mẫu hợp mệnh</a><a class="btn btn-tg" href="https://t.me/opalinasell_bot" target="_blank" rel="noopener">Hỏi thêm qua Telegram</a></div>';
+    res.hidden=false; setTimeout(function(){res.querySelectorAll('.tr i').forEach(function(i){i.style.width=i.getAttribute('data-w')+'%';});},60);
+    res.querySelectorAll('[data-anchor]').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var p=P.filter(function(q){return q.anchor===a.getAttribute('data-anchor');})[0];p.el.scrollIntoView({behavior:'smooth',block:'start'});p.el.classList.remove('flash');void p.el.offsetWidth;p.el.classList.add('flash');});});
+    try{if(window.gtag)gtag('event','phong_thuy_check',{event_label:el});}catch(e){}
+  });
 })();
 </script>
 

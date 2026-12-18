@@ -16,8 +16,10 @@ add_action('wp_footer', function () {
 (function(){
   var t=document.querySelector('form.variations_form.cart, form.cart')||document.querySelector('.opl-trust'); if(!t||document.querySelector('.opl-ship4h'))return;
   var d=document.createElement('div'); d.className='opl-ship4h';
-  d.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Nội thành TP.HCM:</b> giao hỏa tốc trong 4 giờ, miễn phí ship.</span><a href="https://zalo.me/0935231818" target="_blank" rel="noopener">Cần gấp?</a>';
+  d.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Nội thành TP.HCM, đặt trước 19h:</b> nhận trong 4 giờ, miễn phí ship.</span><a href="https://t.me/opalinasell_bot" target="_blank" rel="noopener">Đặt qua Telegram</a>';
   t.parentNode.insertBefore(d,t.nextSibling);
+  // Dải niềm tin: Moissanite luôn kèm thẻ GRA (anh Thai xác nhận 18/12/2026).
+  document.querySelectorAll('.opl-trust .t').forEach(function(x){ if(/Kiểm định/.test(x.textContent)) x.innerHTML='<i>❖</i>Kèm thẻ<br>GRA'; });
 })();
 </script>
 	<?php
