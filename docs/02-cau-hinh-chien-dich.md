@@ -1,0 +1,128 @@
+# 02. Cấu hình chiến dịch đang chạy
+
+Đọc trực tiếp trong Google Ads lúc 18:40 ngày 18/12/2026 (giờ Việt Nam). Khi sửa trên tài khoản, sửa luôn file này.
+
+## Chiến dịch mới
+
+| Cài đặt | Giá trị |
+|---|---|
+| Tên | `OPL_PMax_Moissanite_Noel26-NamMoi27` |
+| Mã chiến dịch | `24643960943` |
+| Loại | Performance Max, nối Merchant Center `5824687380` |
+| Trạng thái | Enabled, Eligible (Learning) |
+| Ngân sách | 500.000đ/ngày |
+| Chiến lược giá thầu | Tối đa hóa giá trị chuyển đổi. **Chưa** đặt ROAS mục tiêu (tài khoản chưa có dữ liệu đơn) |
+| Mục tiêu chuyển đổi | Mua hàng (Google for WooCommerce purchase action) |
+| Ngày chạy | 18/12/2026 đến 31/12/2026, theo giờ tài khoản GMT-8 |
+| Ngôn ngữ | Tiếng Việt |
+| Khu vực | Ho Chi Minh City và Hanoi. Tùy chọn: Presence (người đang ở trong khu vực) |
+| Mở rộng URL cuối cùng | Tắt. Khách vào đúng trang sản phẩm |
+| Hậu tố URL cuối cùng | `utm_source=google&utm_medium=cpc&utm_campaign=noel26-namoi27_moissanite` |
+| Xuất bản | 18/12/2026, khoảng 17:36 giờ Việt Nam |
+
+Lưu ý: trong khoảng 20 phút đầu sau khi xuất bản, chiến dịch nhắm toàn Việt Nam. Sau đó mới đổi sang chỉ TP.HCM và Hà Nội.
+
+## Tín hiệu đối tượng dùng chung
+
+Tên: **"Opalina - Trang suc va qua tang Noel"**, gắn vào cả 2 nhóm tài sản.
+
+| Loại | Phân khúc |
+|---|---|
+| Sở thích (Affinity) | Jewelry |
+| Đang tìm mua (In-market) | Jewelry & Watches |
+| Đang tìm mua (In-market) | Gifts & Occasions |
+| Đang tìm mua (In-market) | Christmas Shopping |
+| Nhân khẩu học | Tất cả |
+
+Chưa có phân khúc tùy chỉnh theo từ khóa tìm kiếm, vì giao diện không cho tạo trong luồng này. Chủ đề tìm kiếm bên dưới thay vai trò đó.
+
+Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có thể hiện "No audience signals provided". Hãy chuyển sang dạng **Summary**. Ở đó từng nhóm hiện "Audience signal: Interests and detailed demographics", nghĩa là tín hiệu đã được gắn.
+
+## Nhóm tài sản 1: Bong tai nu Moissanite
+
+- **Sản phẩm (listing group, lọc theo Item ID):** `gla_2719` đến `gla_2726` (bông tai nụ trắng và xanh lá, mọi biến thể)
+- **Final URL:** `https://opalina.vn/san-pham/bong-tai-nu-3-canh-moissanite-trang-4-li-bac-s925/`
+- **Trạng thái:** Eligible. Độ mạnh quảng cáo: Poor (xem phần "Việc cải thiện")
+
+**13 tiêu đề (tối đa 30 ký tự):**
+
+1. Bông Tai Moissanite Bạc S925
+2. Quà Noel Cho Bạn Gái
+3. Moissanite Trắng & Xanh Lá
+4. Bông Tai Nụ 4 Li Và 5 Li
+5. Opalina Trang Sức Bạc S925
+6. Quà Năm Mới 2027 Ý Nghĩa
+7. Bông Tai Moissanite Từ 308K
+8. Lấp Lánh Như Kim Cương
+9. Đặt Trước 20/12 Kịp Noel ← **gỡ sau 20/12**
+10. Bạc S925 Xi Bạch Kim
+11. Đá Moissanite Lab-Created
+12. Giao Hỏa Tốc 4H Nội Thành HCM
+13. Free Ship Nội Thành TP.HCM
+
+**Tiêu đề dài:** Bông tai nụ Moissanite trắng và xanh lá 4, 5 li trên bạc S925 xi bạch kim
+
+**5 mô tả:**
+
+1. Moissanite lấp lánh trên bạc S925 xi bạch kim. Quà Noel và năm mới cho nàng.
+2. Chọn 1 chiếc hoặc 1 đôi, cỡ 4 li hoặc 5 li. Đặt online tại Opalina.
+3. Đá Moissanite giác cắt tròn trên bạc S925 xi bạch kim, đeo hằng ngày.
+4. Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina. ← **gỡ sau 20/12**
+5. Nội thành TP.HCM giao hỏa tốc trong 4 giờ, free ship. Đặt quà Noel ngay hôm nay!
+
+**Hình ảnh:** 4 ảnh sản phẩm, kèm logo.
+
+**Chủ đề tìm kiếm (6):** quà noel cho bạn gái, bông tai moissanite, bông tai kim cương moissanite, bông tai nụ bạc nữ, và 2 chủ đề khác (xem trong tài khoản).
+
+## Nhóm tài sản 2: Mat day Moissanite
+
+- **Sản phẩm (listing group):** `gla_2357`, `gla_2359`, `gla_2360`, `gla_2362`, `gla_2730`, `gla_2731`, `gla_2732`, `gla_2733` (mặt dây trắng và xanh lá, mặt lẻ, dây, combo)
+- **Final URL:** `https://opalina.vn/san-pham/mat-day-moissanite-trang-5-li-bac-s925-xi-bach-kim/`
+- **Trạng thái:** Eligible. Độ mạnh quảng cáo: Poor
+
+**13 tiêu đề:**
+
+1. Dây Chuyền Moissanite S925
+2. Quà Noel Cho Bạn Gái
+3. Moissanite Trắng & Xanh Lá
+4. Mặt Dây 4 Li Và 5 Li
+5. Opalina Trang Sức Bạc S925
+6. Quà Năm Mới 2027 Ý Nghĩa
+7. Mặt Dây Moissanite Từ 313K
+8. Combo Mặt Và Dây Bạc S925
+9. Lấp Lánh Như Kim Cương
+10. Giao Hỏa Tốc 4H Nội Thành HCM
+11. Free Ship Nội Thành TP.HCM
+12. Bạc S925 Xi Bạch Kim
+13. Đặt Trước 20/12 Kịp Noel ← **gỡ sau 20/12**
+
+**Tiêu đề dài:** Mặt dây chuyền Moissanite trắng và xanh lá 4, 5 li, bạc S925 xi bạch kim
+
+**5 mô tả:**
+
+1. Moissanite lấp lánh trên bạc S925 xi bạch kim. Quà Noel và năm mới cho nàng.
+2. Chọn mặt dây riêng hoặc combo kèm dây, cỡ 4 li hoặc 5 li. Đặt online tại Opalina.
+3. Nội thành TP.HCM giao hỏa tốc trong 4 giờ, free ship. Đặt quà Noel ngay hôm nay!
+4. Đá Moissanite giác cắt tròn trên bạc S925 xi bạch kim, đeo hằng ngày.
+5. Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina. ← **gỡ sau 20/12**
+
+**Hình ảnh:** 7 ảnh từ thư viện (tên file bắt đầu bằng `OPL-PP`). Một số ảnh bị Google từ chối với lỗi "Image doesn't meet requirements", gồm `OPL-PP-MSW-5-1200x1200` và `OPL-PP-MSG-5_2-1200x1200`.
+
+**Chủ đề tìm kiếm (6):** dây chuyền moissanite, mặt dây chuyền moissanite, dây chuyền bạc nữ, dây chuyền kim cương moissanite, quà năm mới cho người yêu, quà noel cho bạn gái.
+
+## Chiến dịch cũ
+
+| Cài đặt | Giá trị |
+|---|---|
+| Tên | `Opalina-2026-08-11 10:58:18` |
+| Mã | `24118865025` |
+| Trạng thái | **Paused** từ 18/12/2026, 17:37 (anh Thai duyệt) |
+| Lý do dừng | Cùng bán 4 sản phẩm này, 500.000đ/ngày cho toàn bộ sản phẩm. Nếu để chạy, tổng chi lên 1 triệu/ngày và hai chiến dịch tranh nhau. 7 ngày trước khi dừng: 0 lượt hiển thị. Độ mạnh quảng cáo: Kém. Có tiêu đề giá "Từ 240.000đ" không khớp giá web |
+
+Không xóa. Tạm dừng giữ nguyên lịch sử, bật lại được.
+
+## Việc cải thiện (chưa làm)
+
+- **Độ mạnh quảng cáo đang "Poor" ở cả 2 nhóm.** Nên thêm 15 tiêu đề (đang 13), thêm ảnh ngang 1200x628 và ảnh dọc 960x1200, thêm video (thư viện đã có 6 video ngắn 15 đến 18 giây), thêm sitelink. Phải hỏi anh Thai trước khi sửa.
+- Thêm từ khóa phủ định cấp tài khoản: vàng, giá rẻ, sỉ, cũ, PNJ, DOJI, Bảo Tín, kim cương thật.
+- Sửa các ảnh bị từ chối (đúng tỷ lệ, không có chữ đè, không viền).
