@@ -1,0 +1,525 @@
+/* Landing page Moissanite Noel 2026 / Năm mới 2027: shortcode [opl_moissanite_landing].
+ * Nguồn: github.com/tnfsmith/opalina-google-ads/tree/main/website/landing-moissanite . Tắt snippet này thì trang chỉ còn trống. */
+add_shortcode('opl_moissanite_landing', function () {
+	return <<<'OPLHTML'
+<!-- Landing page Moissanite Noel 2026 / Năm mới 2027. Nguồn: github.com/tnfsmith/opalina-google-ads/tree/main/website/landing-moissanite -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style id="oplm-style">
+/* Chỉ có tác dụng trên trang này (CSS nằm trong nội dung trang). */
+.page-title,.wd-page-title,.title-wrapper.page-title{display:none!important}
+body{overflow-x:clip}
+.site-content .oplm,.main-page-wrapper .oplm{margin-top:-40px}
+.oplm{--em:#0e3b2c;--em2:#16513d;--ink:#1d2a24;--mute:#5e6b64;--cream:#faf6ee;--cream2:#f3ecdd;--gold:#c8a457;--gold2:#ead6a2;--red:#a8231c;--line:#e7dfcd;
+  font-family:"Plus Jakarta Sans",Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.6;
+  width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);overflow:hidden}
+.oplm *,.oplm *::before,.oplm *::after{box-sizing:border-box}
+.oplm img{max-width:100%;display:block}
+.oplm h1,.oplm h2,.oplm h3{font-family:Lora,"Playfair Display",Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0;color:inherit}
+.oplm p{margin:0}
+.oplm a{text-decoration:none}
+.oplm .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.oplm .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.oplm .eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.oplm .sec{padding:84px 0}
+.oplm .sec-head{text-align:center;max-width:720px;margin:0 auto 44px}
+.oplm .sec-head h2{font-size:clamp(28px,3.6vw,42px);line-height:1.18;margin:12px 0 12px}
+.oplm .sec-head h2 em{font-style:italic;color:var(--em2)}
+.oplm .sec-head p{color:var(--mute)}
+.oplm .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit;text-transform:none}
+.oplm .btn:hover{transform:translateY(-2px)}
+.oplm .btn-gold{background:linear-gradient(135deg,#e9d39b,#c8a457 55%,#b18a3e);color:#1b1408;box-shadow:0 10px 30px -10px rgba(200,164,87,.7)}
+.oplm .btn-red{background:var(--red);color:#fff;box-shadow:0 10px 26px -12px rgba(168,35,28,.8)}
+.oplm .btn-red:hover{background:#8f1d17;color:#fff}
+.oplm .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.oplm .btn-ghost:hover{border-color:var(--gold2);color:var(--gold2)}
+.oplm .btn-line{background:#fff;color:var(--em);border:1px solid var(--line)}
+.oplm .btn-line:hover{border-color:var(--em);color:var(--em)}
+.oplm svg{flex:none}
+
+/* HERO */
+.oplm .hero{position:relative;background:radial-gradient(1200px 600px at 78% 30%,#1f6a50 0%,rgba(31,106,80,0) 60%),radial-gradient(900px 500px at 0% 100%,#0a2c20 0%,rgba(10,44,32,0) 70%),linear-gradient(160deg,#0b3326,#0e3b2c 45%,#082519);color:#fff;padding:72px 0 92px;isolation:isolate}
+.oplm .hero .sparkles{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.oplm .hero .sparkles i{position:absolute;width:var(--s,10px);height:var(--s,10px);background:radial-gradient(circle,#fff 0 18%,transparent 19%),conic-gradient(from 45deg,transparent 0 22%,rgba(255,255,255,.95) 24% 26%,transparent 28% 47%,rgba(255,255,255,.95) 49% 51%,transparent 53% 72%,rgba(255,255,255,.95) 74% 76%,transparent 78% 97%,rgba(255,255,255,.95) 99%);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);opacity:0;animation:oplm-tw var(--d,4s) ease-in-out var(--dl,0s) infinite}
+@keyframes oplm-tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:.95;transform:scale(1) rotate(45deg)}}
+.oplm .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.oplm .hero h1{font-size:clamp(36px,5.2vw,64px);line-height:1.08;margin:18px 0 20px;color:#fff}
+.oplm .hero h1 em{font-style:italic;background:linear-gradient(100deg,#f5e6bd,#d8b468 40%,#fff4d6 60%,#c8a457);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oplm .hero .lead{font-size:18px;color:rgba(255,255,255,.82);max-width:540px}
+.oplm .price-chip{display:inline-flex;align-items:baseline;gap:10px;margin:26px 0 28px;padding:10px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(234,214,162,.35)}
+.oplm .price-chip small{font-size:13px;color:rgba(255,255,255,.7)}
+.oplm .price-chip b{font-family:Lora,serif;font-size:28px;color:var(--gold2)}
+.oplm .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.oplm .hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14px;color:rgba(255,255,255,.85)}
+.oplm .hero-points span{display:inline-flex;align-items:center;gap:8px}
+.oplm .hero-points svg{color:var(--gold2)}
+.oplm .hero-art{position:relative;height:560px}
+.oplm .hero-art .arch{position:absolute;right:40px;top:0;width:66%;height:100%;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);border:1px solid rgba(234,214,162,.45)}
+.oplm .hero-art .arch img{width:100%;height:100%;object-fit:cover}
+.oplm .hero-art .arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,37,25,.55))}
+.oplm .hero-art .float{position:absolute;left:0;bottom:46px;width:42%;aspect-ratio:4/5;border-radius:22px;overflow:hidden;border:5px solid #fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-4deg)}
+.oplm .hero-art .float img{width:100%;height:100%;object-fit:cover}
+.oplm .hero-art .seal{position:absolute;right:0;top:34px;width:118px;height:118px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff7df,#e2c47f 60%,#b48b3d);color:#3a2a0b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 18px 40px -14px rgba(0,0,0,.6);animation:oplm-spin 24s linear infinite}
+.oplm .hero-art .seal b{font-family:Lora,serif;font-size:30px;letter-spacing:0;line-height:1;text-transform:none}
+@keyframes oplm-spin{0%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}100%{transform:rotate(-8deg)}}
+.oplm .hero-art .tag{position:absolute;left:30%;top:22px;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:0 16px 36px -16px rgba(0,0,0,.6);display:flex;gap:10px;align-items:center}
+.oplm .hero-art .tag b{display:block;font-size:14px}
+.oplm .hero-art .tag i{width:34px;height:34px;border-radius:50%;background:var(--cream2);display:grid;place-items:center;color:var(--red);font-style:normal}
+
+/* RIBBON */
+.oplm .ribbon{background:linear-gradient(90deg,#8f1d17,#b3261e 50%,#8f1d17);color:#fff}
+.oplm .ribbon .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 26px;padding-top:14px;padding-bottom:14px;font-size:15px;text-align:center}
+.oplm .ribbon .cd{display:inline-flex;gap:6px;align-items:center}
+.oplm .ribbon .cd b{display:inline-grid;place-items:center;min-width:40px;height:34px;padding:0 6px;border-radius:8px;background:rgba(0,0,0,.22);font-variant-numeric:tabular-nums;font-size:17px}
+.oplm .ribbon .cd small{opacity:.85;font-size:12px;margin-right:4px}
+
+/* USP */
+.oplm .usp{background:var(--cream);padding:42px 0}
+.oplm .usp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.oplm .usp-item{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 14px;text-align:center}
+.oplm .usp-item .ic{width:46px;height:46px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;background:var(--cream2);color:var(--em2)}
+.oplm .usp-item b{display:block;font-size:14px;line-height:1.35}
+.oplm .usp-item span{display:block;font-size:12.5px;color:var(--mute);line-height:1.4;margin-top:4px}
+.oplm .usp-item.hot{background:var(--em);border-color:var(--em);color:#fff}
+.oplm .usp-item.hot .ic{background:rgba(255,255,255,.12);color:var(--gold2)}
+.oplm .usp-item.hot span{color:rgba(255,255,255,.78)}
+
+/* PRODUCTS */
+.oplm .shop{background:#fff}
+.oplm .group-title{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:0 0 22px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.oplm .group-title h3{font-size:26px}
+.oplm .group-title p{color:var(--mute);font-size:14px}
+.oplm .group + .group{margin-top:64px}
+.oplm .cards{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.oplm .card{display:grid;grid-template-columns:46% 1fr;gap:0;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#fff;transition:box-shadow .3s,transform .3s;scroll-margin-top:120px}
+.oplm .card:hover{box-shadow:0 30px 60px -30px rgba(14,59,44,.35)}
+.oplm .card.flash{animation:oplm-flash 1.6s ease}
+@keyframes oplm-flash{0%,100%{box-shadow:0 0 0 0 rgba(200,164,87,0)}30%{box-shadow:0 0 0 6px rgba(200,164,87,.55)}}
+.oplm .gal{position:relative;background:var(--cream2)}
+.oplm .gal .main{aspect-ratio:4/5;width:100%;height:100%;object-fit:cover}
+.oplm .gal .badge{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font-weight:700;font-size:12px;padding:5px 10px;border-radius:999px}
+.oplm .gal .thumbs{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px}
+.oplm .gal .thumbs button{width:38px;height:38px;border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,.7);padding:0;cursor:pointer;background:#fff;opacity:.85}
+.oplm .gal .thumbs button.on{border-color:var(--gold);opacity:1}
+.oplm .gal .thumbs img{width:100%;height:100%;object-fit:cover}
+.oplm .info{padding:22px 22px 20px;display:flex;flex-direction:column}
+.oplm .info .tone{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.oplm .info .tone i{width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--line)}
+.oplm .info h4{font-family:Lora,serif;font-weight:600;font-size:20px;line-height:1.3;margin:8px 0 6px;color:var(--ink)}
+.oplm .info .desc{font-size:14px;color:var(--mute);line-height:1.5}
+.oplm .chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 14px}
+.oplm .chips button{font-family:inherit;font-size:13px;font-weight:600;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;line-height:1.2;text-transform:none;letter-spacing:0;min-height:0}
+.oplm .chips button.on{border-color:var(--em);background:var(--em);color:#fff}
+.oplm .chips button[disabled]{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.oplm .price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-bottom:14px}
+.oplm .price b{font-family:Lora,serif;font-size:26px;color:var(--red)}
+.oplm .price s{color:#98a19c;font-size:15px}
+.oplm .price em{font-style:normal;font-size:12px;font-weight:700;color:var(--red);background:#fbe9e7;padding:3px 8px;border-radius:999px}
+.oplm .actions{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:auto}
+.oplm .actions form{margin:0}
+.oplm .actions .btn{width:100%;min-height:50px;padding:0 18px}
+.oplm .assure{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--mute);line-height:1.35}
+.oplm .assure span{display:flex;gap:6px;align-items:flex-start}
+.oplm .assure svg{color:var(--em2);margin-top:1px}
+.oplm .ship-note{display:flex;gap:10px;align-items:center;margin-top:10px;padding:9px 12px;border-radius:12px;background:#fff5e6;color:#7a4b06;font-size:13px;line-height:1.35}
+.oplm .ship-note b{color:#5a3604}
+
+/* WHY */
+.oplm .why{background:linear-gradient(180deg,var(--cream),#fff)}
+.oplm .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.oplm .why-img{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-width:470px;width:100%;justify-self:center;box-shadow:0 40px 80px -40px rgba(14,59,44,.5)}
+.oplm .why-img img{width:100%;height:100%;object-fit:cover}
+.oplm .why-img figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-radius:14px;padding:12px 14px;font-size:13px;color:var(--ink)}
+.oplm .feat{display:grid;gap:14px;margin:26px 0 28px}
+.oplm .feat > div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.oplm .feat .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--em);color:var(--gold2)}
+.oplm .feat b{display:block;font-size:16px}
+.oplm .feat span{display:block;color:var(--mute);font-size:14px}
+.oplm table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;margin:0}
+.oplm table.cmp th,.oplm table.cmp td{padding:11px 12px;text-align:center;border:0;border-bottom:1px solid var(--line)}
+.oplm table.cmp tr:last-child td{border-bottom:0}
+.oplm table.cmp th{background:var(--cream2);font-weight:700;font-size:13px}
+.oplm table.cmp th.hl,.oplm table.cmp td.hl{background:var(--em);color:#fff;font-weight:700}
+.oplm table.cmp td:first-child,.oplm table.cmp th:first-child{text-align:left;color:var(--mute)}
+.oplm .note{font-size:12px;color:#8a948f;margin-top:8px}
+
+/* GIFT */
+.oplm .gift{background:var(--em);color:#fff;position:relative}
+.oplm .gift-wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.oplm .gift-art{position:relative;padding:0 0 60px 0}
+.oplm .gift-art .g1{width:84%;border-radius:24px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.oplm .gift-art .g2{position:absolute;right:0;bottom:0;width:46%;border-radius:18px;border:5px solid var(--em);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.oplm .gift-h{font-size:clamp(28px,3.6vw,42px);line-height:1.18;margin:12px 0;color:#fff}
+.oplm .gift-h em{font-style:italic;color:var(--gold2)}
+.oplm .gift-p{color:rgba(255,255,255,.75);margin-bottom:24px}
+.oplm .gift-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.oplm .gift-item{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:start;border:1px solid rgba(234,214,162,.28);border-radius:16px;padding:14px;background:rgba(255,255,255,.04)}
+.oplm .gift-item .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(234,214,162,.12);color:var(--gold2)}
+.oplm .gift-item b{display:block;font-size:15px;margin-bottom:2px}
+.oplm .gift-item span{font-size:13px;color:rgba(255,255,255,.72);line-height:1.4;display:block}
+
+/* REVIEWS */
+.oplm .reviews{background:#fff}
+.oplm .rv-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.oplm .rv-grid > div{flex:0 1 360px}
+.oplm .rv{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--cream)}
+.oplm .rv .stars{color:#e0a526;letter-spacing:2px;font-size:16px}
+.oplm .rv p{margin:10px 0 14px;font-family:Lora,serif;font-style:italic;font-size:17px;line-height:1.5}
+.oplm .rv .who{font-size:13px;color:var(--mute)}
+.oplm .rv .who b{color:var(--ink)}
+.oplm .rv .pics{display:flex;gap:6px;margin-bottom:12px}
+.oplm .rv .pics img{width:64px;height:64px;border-radius:10px;object-fit:cover}
+.oplm .rv-cta{border:1px dashed var(--gold);border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:12px;background:#fffdf7}
+.oplm .rv-cta b{font-family:Lora,serif;font-size:19px}
+.oplm .rv-cta span{font-size:14px;color:var(--mute)}
+
+/* FAQ */
+.oplm .faq{background:var(--cream)}
+.oplm .faq-list{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.oplm details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 20px}
+.oplm summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;font-weight:700;position:relative;font-size:16px}
+.oplm summary::-webkit-details-marker{display:none}
+.oplm summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--cream2);display:grid;place-items:center;font-weight:500;color:var(--em)}
+.oplm details[open] summary::after{content:"–"}
+.oplm details .a{padding:0 0 18px;color:var(--mute);font-size:15px}
+
+/* FINAL */
+.oplm .final{background:radial-gradient(800px 400px at 50% 0,#1f6a50,transparent 70%),#0b3326;color:#fff;text-align:center;padding:80px 0}
+.oplm .final h2{font-size:clamp(28px,4vw,46px);line-height:1.15;color:#fff}
+.oplm .final h2 em{font-style:italic;color:var(--gold2)}
+.oplm .final p{color:rgba(255,255,255,.78);margin:14px auto 28px;max-width:600px}
+.oplm .final .hero-cta{justify-content:center}
+.oplm .contact-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:26px;font-size:14px;color:rgba(255,255,255,.8)}
+.oplm .contact-row a{color:var(--gold2);font-weight:700}
+
+/* STICKY MOBILE BAR */
+.oplm-bar{position:fixed;left:10px;right:10px;bottom:calc(10px + var(--oplm-tb,0px));z-index:390;display:none;align-items:center;gap:10px;padding:10px 10px 10px 16px;border-radius:18px;background:rgba(14,59,44,.96);backdrop-filter:blur(8px);color:#fff;box-shadow:0 18px 40px -12px rgba(0,0,0,.55);transform:translateY(calc(100% + 30px + var(--oplm-tb,0px)));visibility:hidden;transition:transform .35s ease,visibility .35s;font-family:"Plus Jakarta Sans",Arial,sans-serif}
+.oplm-bar.show{transform:none;visibility:visible}
+body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,body.oplm-bar-on .osb-dock{translate:0 -80px;transition:translate .35s}
+.oplm-bar .t{flex:1;min-width:0;line-height:1.25}
+.oplm-bar .t small{display:block;font-size:11.5px;color:rgba(255,255,255,.72)}
+.oplm-bar .t b{font-size:15px;color:#ead6a2}
+.oplm-bar a{display:inline-flex;align-items:center;justify-content:center;height:46px;border-radius:12px;font-weight:700;font-size:14px;text-decoration:none}
+.oplm-bar .z{width:46px;background:rgba(255,255,255,.12);color:#fff}
+.oplm-bar .go{padding:0 18px;background:linear-gradient(135deg,#e9d39b,#c8a457 55%,#b18a3e);color:#1b1408}
+
+@media (max-width:1024px){
+  .oplm .hero-grid{grid-template-columns:1fr;gap:40px}
+  .oplm .hero-art{height:480px;max-width:560px;margin:0 auto;width:100%}
+  .oplm .usp-grid{grid-template-columns:repeat(3,1fr)}
+  .oplm .cards{grid-template-columns:1fr}
+  .oplm .why-grid{grid-template-columns:1fr}
+  .oplm .why-img{max-width:520px;margin:0 auto;aspect-ratio:1/1}
+  .oplm .gift-wrap{grid-template-columns:1fr;gap:36px}
+  .oplm .gift-art{max-width:520px;margin:0 auto;width:100%}
+}
+@media (max-width:767px){
+  .site-content .oplm,.main-page-wrapper .oplm{margin-top:-30px}
+  .oplm{font-size:15px}
+  .oplm .sec{padding:56px 0}
+  .oplm .sec-head{margin-bottom:30px}
+  .oplm .hero{padding:44px 0 56px}
+  .oplm .hero .lead{font-size:16px}
+  .oplm .hero-cta .btn{flex:1 1 100%}
+  .oplm .hero-art{height:400px}
+  .oplm .hero-art .arch{right:10px;width:72%}
+  .oplm .hero-art .float{width:46%;bottom:24px}
+  .oplm .hero-art .seal{width:92px;height:92px;top:auto;bottom:-6px;right:4px;font-size:9.5px}
+  .oplm .hero-art .seal b{font-size:24px}
+  .oplm .hero-art .tag{left:0;top:10px}
+  .oplm .ribbon .wrap{font-size:13.5px;gap:8px}
+  .oplm .usp{padding:28px 0}
+  .oplm .usp-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .oplm .usp-item{padding:14px 10px}
+  .oplm .card{grid-template-columns:1fr}
+  .oplm .gal .main{aspect-ratio:1/1}
+  .oplm .info{padding:18px 16px 18px}
+  .oplm .group-title{flex-direction:column;align-items:flex-start;gap:4px}
+  .oplm .gift-grid{grid-template-columns:1fr;gap:10px}
+  .oplm .gift-art{padding-bottom:40px}
+  .oplm .rv-grid > div{flex:1 1 100%}
+  .oplm table.cmp{font-size:12.5px}
+  .oplm table.cmp th,.oplm table.cmp td{padding:9px 6px}
+  .oplm-bar{display:flex}
+  .oplm .final{padding:56px 0 110px}
+}
+@media (prefers-reduced-motion:reduce){.oplm .hero .sparkles i,.oplm .hero-art .seal{animation:none}.oplm .hero .sparkles i{opacity:.6}}
+</style>
+
+<div class="oplm" id="oplm">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="sparkles" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" data-season-eyebrow>Quà Noel &amp; Năm mới 2027</span>
+        <h1>Moissanite <em>lấp lánh</em><br>cho người bạn thương</h1>
+        <p class="lead">Bông tai nụ và mặt dây Moissanite trên bạc S925 xi bạch kim. Lửa đá rực rỡ dưới mọi ánh đèn, hộp quà sẵn sàng, mở ra là tặng.</p>
+        <div class="price-chip"><small>Chỉ từ</small><b data-min-price>308.000₫</b><small data-max-off>· giảm đến 50%</small></div>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#chon-qua">Chọn quà ngay
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+          <a class="btn btn-ghost" href="https://zalo.me/0935231818" target="_blank" rel="noopener">Tư vấn qua Zalo</a>
+        </div>
+        <div class="hero-points">
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Hỏa tốc 4 giờ nội thành TP.HCM</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Bảo hành 12 tháng</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>Kiểm định GRA</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="arch"><img src="/wp-content/uploads/2026/07/OPL-E3-MSW-4-4-683x1024.jpg" alt="" fetchpriority="high"></div>
+        <div class="float"><img src="/wp-content/uploads/2026/07/OPL-PP-MSW-5-3-683x1024.jpg" alt="" loading="lazy"></div>
+        <div class="seal"><span>Độ cứng</span><b>9.25</b><span>thang Mohs</span></div>
+        <div class="tag"><i>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/></svg></i>
+          <div><b>Hộp quà cao cấp</b>kèm thiệp cảm ơn</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIBBON COUNTDOWN -->
+  <div class="ribbon" data-ribbon>
+    <div class="wrap">
+      <span data-ribbon-text>Còn</span>
+      <span class="cd" data-cd><b data-d>0</b><small>ngày</small><b data-h>00</b><small>giờ</small><b data-m>00</b><small>phút</small></span>
+      <span>· Nội thành TP.HCM giao hỏa tốc trong 4 giờ</span>
+    </div>
+  </div>
+
+  <!-- USP -->
+  <section class="usp">
+    <div class="wrap usp-grid">
+      <div class="usp-item hot"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><b>Hỏa tốc 4 giờ</b><span>Nội thành TP.HCM</span></div>
+      <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><b>Free ship</b><span>Nội thành TP.HCM và toàn quốc</span></div>
+      <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><b>Bảo hành 12 tháng</b><span>Đánh bóng miễn phí trọn đời</span></div>
+      <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/><circle cx="17" cy="15" r="2"/></svg></div><b>Kiểm định GRA</b><span>Thẻ cứng + thư, theo yêu cầu</span></div>
+      <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div><b>Đổi trả 7 ngày</b><span>Theo chính sách Opalina</span></div>
+      <div class="usp-item"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M12 21 8 9l4-6 4 6z"/></svg></div><b>Bạc S925 xi bạch kim</b><span>Ảnh tự chụp trên mẫu thật</span></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="sec shop" id="chon-qua">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Bộ sưu tập Moissanite</span>
+        <h2>Chọn món quà <em>bắt sáng</em> nhất mùa lễ</h2>
+        <p>Hai sắc đá: trắng tinh khiết và xanh lá độc đáo. Chọn phân loại, giá cập nhật theo kho, bấm Mua ngay để đến thẳng bước thanh toán.</p>
+      </div>
+      <div class="group" id="bong-tai">
+        <div class="group-title"><h3>Bông tai nụ Moissanite</h3><p>Nụ đinh tán mini, chốt bạc bám chắc, đeo cả ngày không nặng tai</p></div>
+        <div class="cards" data-group="bong-tai"></div>
+      </div>
+      <div class="group" id="mat-day">
+        <div class="group-title"><h3>Mặt dây Moissanite</h3><p>Mặt đá ổ chấu tối giản, có combo kèm dây bạc S925</p></div>
+        <div class="cards" data-group="mat-day"></div>
+      </div>
+      <noscript><p style="text-align:center;margin-top:20px">Xem sản phẩm: <a href="/san-pham/bong-tai-nu-3-canh-moissanite-trang-4-li-bac-s925/">Bông tai trắng</a> · <a href="/san-pham/bong-tai-nu-3-canh-moissanite-xanh-la-4-li-bac-s925/">Bông tai xanh lá</a> · <a href="/san-pham/mat-day-moissanite-trang-5-li-bac-s925-xi-bach-kim/">Mặt dây trắng</a> · <a href="/san-pham/mat-day-moissanite-xanh-la-5-li-bac-s925-xi-bach-kim/">Mặt dây xanh lá</a></p></noscript>
+    </div>
+  </section>
+
+  <!-- WHY MOISSANITE -->
+  <section class="sec why">
+    <div class="wrap why-grid">
+      <figure class="why-img" style="margin:0">
+        <img src="/wp-content/uploads/2026/07/OPL-E3-MSG-4-2-683x1024.jpg" alt="Bông tai nụ Moissanite xanh lá bạc S925 Opalina" loading="lazy">
+        <figcaption>Ảnh Opalina tự chụp trên mẫu thật: bông tai nụ Moissanite xanh lá 4 li.</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow" style="color:#16513d">Vì sao là Moissanite</span>
+        <h2 style="font-size:clamp(28px,3.4vw,40px);line-height:1.2;margin:12px 0 0">Lửa đá rực rỡ,<br><em style="color:#16513d">minh bạch</em> về chất liệu</h2>
+        <div class="feat">
+          <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></span><div><b>Bắt sáng vượt trội</b><span>Chỉ số tán sắc của Moissanite cao hơn kim cương, nên lửa đá nhiều màu và lấp lánh dưới đèn.</span></div></div>
+          <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l3 6-9 12L3 9z"/></svg></span><div><b>Cứng và bền</b><span>Độ cứng 9.25/10 thang Mohs, chỉ sau kim cương, đeo hằng ngày vẫn giữ độ sáng.</span></div></div>
+          <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Nói thật về nguồn gốc</b><span>Đá nhân tạo (lab-created), không phải kim cương. Opalina công bố rõ, giấy GRA cũng ghi rõ như vậy.</span></div></div>
+        </div>
+        <table class="cmp">
+          <tr><th></th><th class="hl">Moissanite</th><th>Kim cương</th><th>Đá CZ</th></tr>
+          <tr><td>Độ cứng (Mohs)</td><td class="hl">9.25</td><td>10</td><td>8 – 8.5</td></tr>
+          <tr><td>Tán sắc (lửa đá)</td><td class="hl">0.104</td><td>0.044</td><td>~0.060</td></tr>
+          <tr><td>Chiết suất</td><td class="hl">2.65 – 2.69</td><td>2.42</td><td>2.15 – 2.18</td></tr>
+        </table>
+        <p class="note">Số liệu ngọc học tham khảo phổ biến. Chỉ số càng cao, đá càng bắt sáng.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFT -->
+  <section class="sec gift">
+    <div class="wrap gift-wrap">
+      <div class="gift-art">
+        <img class="g1" src="/wp-content/uploads/2026/12/opl-hop-qua-moissanite-trang-768x768.jpg" alt="Bông tai nụ Moissanite trắng trong hộp quà Opalina" loading="lazy" width="768" height="768">
+        <img class="g2" src="/wp-content/uploads/2026/12/opl-hop-qua-moissanite-xanh-la-600x600.jpg" alt="Bông tai nụ Moissanite xanh lá trong hộp quà Opalina" loading="lazy" width="600" height="600">
+      </div>
+      <div>
+        <span class="eyebrow">Trọn bộ khi nhận hàng</span>
+        <h2 class="gift-h">Mở hộp là <em>tặng được ngay</em></h2>
+        <p class="gift-p">Mỗi đơn đều đóng gói như một món quà, không cần gói lại. Ảnh thật do Opalina tự chụp.</p>
+        <div class="gift-grid">
+          <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/></svg></div><div><b>Hộp trang sức cao cấp</b><span>Hộp nhung Opalina, thích hợp làm quà</span></div></div>
+          <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div><div><b>Túi xách Opalina</b><span>Túi thời trang để trao tay</span></div></div>
+          <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><b>Thẻ bảo hành &amp; thiệp</b><span>Bảo hành 12 tháng, kèm thiệp cảm ơn</span></div></div>
+          <div class="gift-item"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/><circle cx="17" cy="15" r="2"/></svg></div><div><b>Kiểm định GRA</b><span>Thẻ cứng kèm thư, khi Quý khách yêu cầu</span></div></div>
+        </div>
+        <a class="btn btn-gold" href="#chon-qua" style="margin-top:26px">Chọn quà trong hộp này</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec reviews" data-reviews hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" style="color:#16513d">Khách hàng nói gì</span>
+        <h2>Cảm nhận <em>thật</em> từ khách hàng</h2>
+      </div>
+      <div class="rv-grid" data-rv-grid></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" style="color:#16513d">Hỏi nhanh, đáp gọn</span>
+        <h2>Trước khi <em>đặt quà</em></h2>
+      </div>
+      <div class="faq-list">
+        <details open><summary>Giao hàng bao lâu? Có kịp Noel không?</summary><div class="a">Nội thành TP.HCM giao hỏa tốc trong 4 giờ và miễn phí giao hàng. Các tỉnh khác giao theo đơn vị vận chuyển, Opalina freeship toàn quốc theo chính sách. Cần gấp, Quý khách nhắn Zalo 0935.23.1818 để Opalina xếp đơn sớm nhất.</div></details>
+        <details><summary>Moissanite có phải kim cương không?</summary><div class="a">Không. Moissanite là đá nhân tạo nuôi cấy trong phòng thí nghiệm (lab-created). Đá có độ cứng 9.25/10 và tán sắc cao hơn kim cương nên rất lấp lánh. Opalina công bố minh bạch chất liệu này trên mọi sản phẩm.</div></details>
+        <details><summary>Có giấy kiểm định không?</summary><div class="a">Có. Dòng Moissanite của Opalina đi kèm bộ kiểm định GRA (thẻ cứng kèm thư), cung cấp khi Quý khách yêu cầu. Giấy ghi rõ đá là lab-created.</div></details>
+        <details><summary>Bạc S925 có bị đen, có gây dị ứng không?</summary><div class="a">Bạc S925 chứa 92,5% bạc nguyên chất, được xi bạch kim, lành tính với phần lớn làn da. Bạc có thể xỉn nhẹ theo thời gian khi gặp mồ hôi, nước hoa; Opalina làm sạch và đánh bóng miễn phí trọn đời.</div></details>
+        <details><summary>Nên chọn 4 li hay 5 li?</summary><div class="a">4 li nhỏ xinh, tinh tế, hợp đi làm và đi học. 5 li bắt sáng rõ hơn, nổi bật khi đi tiệc. Bông tai có bán lẻ 1 chiếc hoặc 1 đôi; mặt dây có bán riêng mặt hoặc combo kèm dây bạc S925.</div></details>
+        <details><summary>Bảo hành và đổi trả thế nào?</summary><div class="a">Bảo hành lỗi chế tác 12 tháng, làm sạch và đánh bóng miễn phí trọn đời. Đổi trả trong 7 ngày kể từ khi nhận hàng, sản phẩm còn nguyên tem, hộp và chưa qua sử dụng.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap">
+      <span class="eyebrow">Opalina · Tinh hoa ngọc trai</span>
+      <h2 style="margin-top:14px">Món quà nhỏ, <em>lấp lánh</em> rất lâu</h2>
+      <p>Đặt hôm nay, nội thành TP.HCM nhận trong 4 giờ. Hộp quà, thiệp và thẻ bảo hành đã có sẵn.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#chon-qua">Chọn quà Moissanite</a>
+        <a class="btn btn-ghost" href="tel:0784848888">Gọi 07 8484 8888</a>
+      </div>
+      <div class="contact-row"><span>Zalo: <a href="https://zalo.me/0935231818" target="_blank" rel="noopener">0935.23.1818</a></span><span>Hotline: <a href="tel:0784848888">07 8484 8888</a></span></div>
+    </div>
+  </section>
+</div>
+
+<div class="oplm-bar" id="oplm-bar" role="region" aria-label="Mua nhanh">
+  <div class="t"><small data-bar-label>Quà Moissanite · Hỏa tốc 4 giờ HCM</small><b>Từ <span data-min-price>308.000₫</span></b></div>
+  <a class="z" href="https://zalo.me/0935231818" target="_blank" rel="noopener" aria-label="Chat Zalo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></a>
+  <a class="go" href="#chon-qua">Chọn quà</a>
+</div>
+
+<script id="oplm-js" data-no-optimize="1" data-no-defer="1" data-cfasync="false">
+(function(){
+  var UP='/wp-content/uploads/2026/07/', CHECKOUT='/checkout/';
+  var P=[
+    {id:1546,g:'bong-tai',anchor:'bong-tai-trang',tone:'Trắng tinh khiết',c:'#f4f6f8',name:'Bông tai nụ Moissanite Trắng',desc:'Nhỏ xinh, sáng sạch, dễ phối mọi phong cách. Món quà an toàn mà tinh tế.',link:'/san-pham/bong-tai-nu-3-canh-moissanite-trang-4-li-bac-s925/',sku:'OPL-E3-MSW-4',imgs:['-4','','-2','-3','-5'],def:2719,
+      v:[[2719,'1 đôi 4 li',489000,611000],[2721,'1 đôi 5 li',552000,690000],[2720,'1 chiếc 4 li',308000,385000],[2722,'1 chiếc 5 li',386000,483000]]},
+    {id:1545,g:'bong-tai',anchor:'bong-tai-xanh',tone:'Xanh lá độc đáo',c:'#2f7d55',name:'Bông tai nụ Moissanite Xanh Lá',desc:'Sắc xanh rêu lạ mắt, dành cho người yêu sự khác biệt.',link:'/san-pham/bong-tai-nu-3-canh-moissanite-xanh-la-4-li-bac-s925/',sku:'OPL-E3-MSG-4',imgs:['-2','','-4','-5','-3'],def:2723,
+      v:[[2723,'1 đôi 4 li',594000,742000],[2725,'1 đôi 5 li',648000,810000],[2724,'1 chiếc 4 li',415000,519000],[2726,'1 chiếc 5 li',488000,610000]]},
+    {id:1548,g:'mat-day',anchor:'mat-day-trang',tone:'Trắng tinh khiết',c:'#f4f6f8',name:'Mặt dây Moissanite Trắng',desc:'Mặt đá ổ chấu tối giản, lấp lánh nơi xương quai xanh.',link:'/san-pham/mat-day-moissanite-trang-5-li-bac-s925-xi-bach-kim/',sku:'OPL-PP-MSW-5',imgs:['-3','','-2','-4','-5'],def:2362,
+      v:[[2362,'Combo mặt 5 li + dây',581000,925000],[2731,'Combo mặt 4 li + dây',579000,999000],[2360,'Mặt dây 5 li',315000,630000],[2730,'Mặt dây 4 li',313000,625000]]},
+    {id:1547,g:'mat-day',anchor:'mat-day-xanh',tone:'Xanh lá độc đáo',c:'#2f7d55',name:'Mặt dây Moissanite Xanh Lá',desc:'Điểm nhấn xanh rêu sang trọng, khác biệt mà vẫn thanh lịch.',link:'/san-pham/mat-day-moissanite-xanh-la-5-li-bac-s925-xi-bach-kim/',sku:'OPL-PP-MSG-5',imgs:['','-2','-3','-4','-5'],def:2359,
+      v:[[2359,'Combo mặt 5 li + dây',601000,965000],[2733,'Combo mặt 4 li + dây',611000,1054000],[2357,'Mặt dây 5 li',335000,670000],[2732,'Mặt dây 4 li',345000,690000]]}
+  ];
+  function vnd(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'₫';}
+  function img(p,s){return UP+p.sku+s+'-683x1024.jpg';}
+  var CK='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>';
+  function card(p){
+    var el=document.createElement('article'); el.className='card'; el.id=p.anchor;
+    var th=p.imgs.slice(0,4).map(function(s,i){return '<button type="button" data-img="'+img(p,s)+'"'+(i?'':' class="on"')+' aria-label="Ảnh '+(i+1)+'"><img src="'+img(p,s).replace('-683x1024','-150x150')+'" alt="" loading="lazy" onerror="this.src=\''+img(p,s)+'\'"></button>';}).join('');
+    el.innerHTML='<div class="gal"><img class="main" src="'+img(p,p.imgs[0])+'" alt="'+p.name+' bạc S925 xi bạch kim Opalina" loading="lazy"><span class="badge" data-off></span><div class="thumbs">'+th+'</div></div>'+
+      '<div class="info"><span class="tone"><i style="--c:'+p.c+'"></i>'+p.tone+'</span><h4>'+p.name+'</h4><p class="desc">'+p.desc+'</p>'+
+      '<div class="chips" role="radiogroup" aria-label="Phân loại">'+p.v.map(function(v){return '<button type="button" role="radio" data-v="'+v[0]+'">'+v[1]+'</button>';}).join('')+'</div>'+
+      '<div class="price"><b data-p></b><s data-r></s><em data-o></em></div>'+
+      '<div class="actions"><form method="post" action="'+CHECKOUT+'"><input type="hidden" name="add-to-cart" value=""><input type="hidden" name="quantity" value="1"><button class="btn btn-red" type="submit">Mua ngay</button></form><a class="btn btn-line" href="'+p.link+'">Chi tiết</a></div>'+
+      '<div class="ship-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Nội thành TP.HCM:</b> giao hỏa tốc trong 4 giờ, free ship.</span></div>'+
+      '<div class="assure"><span>'+CK+'Bạc S925 xi bạch kim</span><span>'+CK+'Bảo hành 12 tháng</span><span>'+CK+'Kiểm định GRA theo yêu cầu</span><span>'+CK+'Đổi trả 7 ngày</span></div></div>';
+    var main=el.querySelector('.main');
+    el.querySelectorAll('.thumbs button').forEach(function(b){b.addEventListener('click',function(){main.src=b.getAttribute('data-img');el.querySelectorAll('.thumbs button').forEach(function(x){x.classList.toggle('on',x===b);});});});
+    el.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){if(!b.disabled)pick(p,el,+b.getAttribute('data-v'));});});
+    el.querySelector('form').addEventListener('submit',function(){
+      var v=cur(p); try{ if(window.gtag) gtag('event','add_to_cart',{currency:'VND',value:v[2],items:[{id:'gla_'+v[0],item_id:'gla_'+v[0],item_name:p.name+' - '+v[1],price:v[2],quantity:1}]}); }catch(e){}
+    });
+    p.el=el; pick(p,el,p.def); return el;
+  }
+  function cur(p){for(var i=0;i<p.v.length;i++)if(p.v[i][0]===p.sel)return p.v[i];return p.v[0];}
+  function pick(p,el,id){
+    p.sel=id; var v=cur(p);
+    el.querySelectorAll('.chips button').forEach(function(b){var on=+b.getAttribute('data-v')===id;b.classList.toggle('on',on);b.setAttribute('aria-checked',on);});
+    el.querySelector('[data-p]').textContent=vnd(v[2]);
+    var has=v[3]>v[2], off=has?Math.round((1-v[2]/v[3])*100):0;
+    el.querySelector('[data-r]').textContent=has?vnd(v[3]):'';
+    el.querySelector('[data-o]').textContent=has?'-'+off+'%':''; el.querySelector('[data-o]').style.display=has?'':'none';
+    el.querySelector('[data-off]').textContent=has?'-'+off+'%':''; el.querySelector('[data-off]').style.display=has?'':'none';
+    el.querySelector('input[name="add-to-cart"]').value=v[0];
+  }
+  function minPrice(){var m=1e12,o=0;P.forEach(function(p){p.v.forEach(function(v){if(v[4])return;if(v[2]<m)m=v[2];if(v[3]>v[2])o=Math.max(o,Math.round((1-v[2]/v[3])*100));});});
+    document.querySelectorAll('[data-min-price]').forEach(function(e){e.textContent=vnd(m);});
+    var mo=document.querySelector('[data-max-off]'); if(mo){mo.textContent=o?'· giảm đến '+o+'%':'';}}
+  P.forEach(function(p){var box=document.querySelector('.oplm [data-group="'+p.g+'"]'); if(box) box.appendChild(card(p));});
+  minPrice();
+
+  // Giá và tồn kho thật từ WooCommerce (Store API), thay cho giá dự phòng ở trên.
+  var ids=[];P.forEach(function(p){p.v.forEach(function(v){ids.push(v[0]);});});
+  fetch('/wp-json/wc/store/v1/products?type=variation&per_page=50&include='+ids.join(','),{credentials:'same-origin'}).then(function(r){return r.json();}).then(function(list){
+    var map={};(list||[]).forEach(function(x){map[x.id]=x;});
+    P.forEach(function(p){p.v.forEach(function(v){var x=map[v[0]];if(!x)return;var u=Math.pow(10,x.prices.currency_minor_unit||0);v[2]=+x.prices.price/u;v[3]=+x.prices.regular_price/u;v[4]=!x.is_in_stock;});
+      p.el.querySelectorAll('.chips button').forEach(function(b){var v=p.v.filter(function(q){return q[0]===+b.getAttribute('data-v');})[0];b.disabled=!!v[4];if(v[4])b.title='Tạm hết hàng';});
+      if(cur(p)[4]){var ok=p.v.filter(function(q){return !q[4];})[0]; if(ok) pick(p,p.el,ok[0]);} else pick(p,p.el,p.sel);
+    }); minPrice();
+  }).catch(function(){});
+
+  // Đánh giá thật của khách trên website (không tự thêm đánh giá).
+  Promise.all(P.map(function(p){return fetch('/wp-json/wc/store/v1/products/reviews?per_page=6&product_id='+p.id).then(function(r){return r.json();}).catch(function(){return [];});})).then(function(all){
+    var rv=[];all.forEach(function(l,i){(l||[]).forEach(function(r){r._p=P[i];rv.push(r);});});
+    rv=rv.filter(function(r){return r.rating>=4;}).sort(function(a,b){return a.date_created<b.date_created?1:-1;}).slice(0,5);
+    if(!rv.length)return;
+    var g=document.querySelector('[data-rv-grid]');
+    rv.forEach(function(r){var d=document.createElement('div');d.className='rv';var t=document.createElement('div');t.innerHTML=r.review;
+      var pics=(r.images||[]).slice(0,3).map(function(im){return '<img src="'+(im.thumbnail||im.src)+'" alt="Ảnh khách gửi" loading="lazy">';}).join('');
+      d.innerHTML=(pics?'<div class="pics">'+pics+'</div>':'')+'<div class="stars">'+'★★★★★'.slice(0,r.rating)+'</div><p></p><div class="who"><b></b> · <span></span></div>';
+      d.querySelector('p').textContent='“'+t.textContent.trim()+'”';d.querySelector('.who b').textContent=r.reviewer;
+      d.querySelector('.who span').textContent=r._p.name+' · '+new Date(r.date_created).toLocaleDateString('vi-VN');g.appendChild(d);});
+    var c=document.createElement('div');c.className='rv-cta';
+    c.innerHTML='<b>Đã nhận quà từ Opalina?</b><span>Gửi ảnh nhận hàng qua Zalo để Opalina đăng kèm cảm nhận của bạn.</span><a class="btn btn-line" href="https://zalo.me/0935231818" target="_blank" rel="noopener">Gửi ảnh qua Zalo</a>';
+    g.appendChild(c); document.querySelector('[data-reviews]').hidden=false;
+  });
+
+  // Đếm ngược theo mùa (giờ Việt Nam).
+  var rib=document.querySelector('[data-ribbon]'), rt=document.querySelector('[data-ribbon-text]'), eb=document.querySelector('[data-season-eyebrow]');
+  var NOEL=Date.parse('2026-12-25T00:00:00+07:00'), NY=Date.parse('2027-01-01T00:00:00+07:00');
+  function tick(){var now=Date.now(),t,cd=rib.querySelector('[data-cd]');
+    if(now<NOEL){t=NOEL;rt.textContent='Đến Noel còn';}
+    else if(now<NY){t=NY;rt.textContent='Đến Năm mới 2027 còn';}
+    else {cd.style.display='none';rt.textContent='Quà Năm mới 2027';return;}
+    var s=Math.max(0,(t-now)/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
+    rib.querySelector('[data-d]').textContent=d;rib.querySelector('[data-h]').textContent=('0'+h).slice(-2);rib.querySelector('[data-m]').textContent=('0'+m).slice(-2);}
+  tick(); setInterval(tick,30000);
+
+  // Lấp lánh ở hero.
+  var sp=document.querySelector('.oplm .sparkles'); if(sp){for(var i=0;i<34;i++){var e=document.createElement('i');e.style.cssText='left:'+(Math.random()*100)+'%;top:'+(Math.random()*100)+'%;--s:'+(6+Math.random()*14)+'px;--d:'+(2.5+Math.random()*4)+'s;--dl:'+(Math.random()*5)+'s';sp.appendChild(e);}}
+
+  // Thanh mua nhanh trên di động: hiện sau hero, nằm trên thanh công cụ của Woodmart.
+  var bar=document.getElementById('oplm-bar'), hero=document.querySelector('.oplm .hero'), shop=document.getElementById('chon-qua');
+  function tb(){var t=document.querySelector('.wd-toolbar');var h=(t&&getComputedStyle(t).display!=='none')?t.offsetHeight:0;document.documentElement.style.setProperty('--oplm-tb',h+'px');}
+  function onScroll(){var y=hero.getBoundingClientRect().bottom, r=shop.getBoundingClientRect(); var inShop=r.top<innerHeight*.5&&r.bottom>innerHeight*.5; var on=y<0&&!inShop&&getComputedStyle(bar).display!=='none'; bar.classList.toggle('show',on); document.body.classList.toggle('oplm-bar-on',on);}
+  tb(); addEventListener('load',tb); setTimeout(tb,1500); addEventListener('resize',tb); addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  // Mở đúng nhóm từ quảng cáo: ?nhom=bong-tai | mat-day, hoặc #mat-day-trang ...
+  var q=new URLSearchParams(location.search).get('nhom'), h=(location.hash||'').slice(1), target=document.getElementById(h)||(q&&document.getElementById(q));
+  if(target){setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'});if(target.classList.contains('card'))target.classList.add('flash');},400);}
+})();
+</script>
+
+OPLHTML;
+});
