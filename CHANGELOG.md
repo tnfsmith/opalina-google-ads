@@ -56,3 +56,14 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Cách làm: thêm snippet mới #19 trong Code Snippets "Header + footer theo mùa cho trang Quà Noel (2964) và Quà Tết (2969)", chỉ in CSS khi `is_page(2964, 2969)`. Không sửa theme, header builder, footer, hay snippet cũ nào (#14 đến #18 giữ nguyên). Mã nguồn: [website/](website/).
 - Hoàn tác: tắt snippet #19 trong Snippets, rồi xóa cache LiteSpeed 2 trang (Toolbox > Purge > Post ID 2964, 2969).
 - Kiểm tra: đã xóa cache LiteSpeed theo Post ID 2964, 2969. Khách chưa đăng nhập tải 2 trang thấy CSS mới; trang chủ không có CSS này, header trang chủ vẫn nền kem như cũ. Đã xem thử desktop và mobile (390px).
+
+**19:05: logo chân trang, hoa mai đào, nút nhạc nền** (anh Thai yêu cầu)
+- Logo chân trang ở cả 2 trang nhỏ lại 20% (300px còn 240px); nón Noel ở chân trang Noel thu nhỏ theo.
+- Chân trang Tết: thêm hoa mai (chữ O) và hoa đào (chữ A), dùng đúng hình đang chạy ở header (snippet #18), không có pháo hoa.
+- Nút bật/tắt nhạc ngay cạnh logo header (cả header dính khi cuộn):
+  - Trang Noel: nút chuông, bật lên thì chuông lắc và lấp lánh. Nhạc Jingle Bells không lời, tiếng chuông + lục lạc + bass nhẹ, nhịp vui.
+  - Trang Tết: nút lồng đèn, bật lên thì đèn đung đưa. Giai điệu ngũ cung tự soạn (tiếng đàn gảy, trống nhẹ) + tiếng pháo hoa xa mỗi 7 đến 13 giây.
+  - Nhạc tạo bằng Web Audio ngay trên trình duyệt, không tải file, không lời. Jingle Bells (1857) là giai điệu phạm vi công cộng; nhạc Tết tự soạn nên không vướng bản quyền.
+  - Mặc định tắt, khách bấm mới phát (trình duyệt cũng chặn tự phát). Tự tắt khi khách chuyển tab. Âm lượng đo offline: khoảng -30 dBFS RMS, đỉnh khoảng -11 dBFS, tức nhạc nền nhỏ.
+- Cách làm: cập nhật snippet #19 (thêm phần `wp_footer` in script). Bản cũ của snippet nằm ở commit trước trong repo.
+- Kiểm tra: xóa cache LiteSpeed Post ID 2964, 2969. Khách chưa đăng nhập tải 2 trang thấy cả CSS và script mới; trang chủ không có. Đã bấm thử bật/tắt trên cả 2 trang, xem desktop và mobile 390px.
