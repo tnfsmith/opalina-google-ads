@@ -59,8 +59,14 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 11. Đá Moissanite Lab-Created
 12. Giao Hỏa Tốc 4H Nội Thành HCM
 13. Free Ship Nội Thành TP.HCM
+14. Miễn Phí Ship Toàn Quốc
+15. Bảo Hành 12 Tháng Tại Opalina
 
-**Tiêu đề dài:** Bông tai nụ Moissanite trắng và xanh lá 4, 5 li trên bạc S925 xi bạch kim
+**3 tiêu đề dài:**
+
+1. Bông tai nụ Moissanite trắng và xanh lá 4, 5 li trên bạc S925 xi bạch kim
+2. Quà Noel và năm mới 2027: bông tai Moissanite lấp lánh, free ship toàn quốc
+3. Bông tai nụ Moissanite bạc S925, bảo hành 12 tháng, đánh bóng trọn đời
 
 **5 mô tả:**
 
@@ -70,7 +76,7 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 4. Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina. ← **gỡ sau 20/12**
 5. Nội thành TP.HCM giao hỏa tốc trong 4 giờ, free ship. Đặt quà Noel ngay hôm nay!
 
-**Hình ảnh:** 4 ảnh sản phẩm, kèm logo.
+**Hình ảnh (16, lọc lại 18/12 tối):** 4 dọc 4:5, 6 vuông, 6 ngang. Gồm 4 ảnh sản phẩm gốc nền đá trắng và 12 ảnh hộp quà nhung cắt từ ảnh anh Thai gửi (file trong `assets/ads-images/`). Đã bỏ ảnh quét từ web có nền tối hoặc làm bạc trông ngả vàng.
 
 **Chủ đề tìm kiếm (6):** quà noel cho bạn gái, bông tai moissanite, bông tai kim cương moissanite, bông tai nụ bạc nữ, và 2 chủ đề khác (xem trong tài khoản).
 
@@ -95,8 +101,14 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 11. Free Ship Nội Thành TP.HCM
 12. Bạc S925 Xi Bạch Kim
 13. Đặt Trước 20/12 Kịp Noel ← **gỡ sau 20/12**
+14. Miễn Phí Ship Toàn Quốc
+15. Bảo Hành 12 Tháng Tại Opalina
 
-**Tiêu đề dài:** Mặt dây chuyền Moissanite trắng và xanh lá 4, 5 li, bạc S925 xi bạch kim
+**3 tiêu đề dài:**
+
+1. Mặt dây chuyền Moissanite trắng và xanh lá 4, 5 li, bạc S925 xi bạch kim
+2. Quà Noel và năm mới 2027: mặt dây Moissanite lấp lánh, free ship toàn quốc
+3. Mặt dây chuyền Moissanite bạc S925, bảo hành 12 tháng, đánh bóng trọn đời
 
 **5 mô tả:**
 
@@ -106,7 +118,7 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 4. Đá Moissanite giác cắt tròn trên bạc S925 xi bạch kim, đeo hằng ngày.
 5. Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina. ← **gỡ sau 20/12**
 
-**Hình ảnh:** 7 ảnh từ thư viện (tên file bắt đầu bằng `OPL-PP`). Một số ảnh bị Google từ chối với lỗi "Image doesn't meet requirements", gồm `OPL-PP-MSW-5-1200x1200` và `OPL-PP-MSG-5_2-1200x1200`.
+**Hình ảnh (14, lọc lại 18/12 tối):** 3 vuông gốc `OPL-PP-*-1200x1200`, cộng 11 ảnh cắt lại từ ảnh sản phẩm trên web (`OPL-PP-MSW-5-*`, `OPL-PP-MSG-5-*`, 1707x2560) để đủ viên đá và móc: ngang, vuông, dọc 4:5, có 3 ảnh người mẫu đeo. Đã bỏ 4 ảnh ngang cũ vì cắt mất viên đá.
 
 **Chủ đề tìm kiếm (6):** dây chuyền moissanite, mặt dây chuyền moissanite, dây chuyền bạc nữ, dây chuyền kim cương moissanite, quà năm mới cho người yêu, quà noel cho bạn gái.
 
@@ -121,8 +133,19 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 
 Không xóa. Tạm dừng giữ nguyên lịch sử, bật lại được.
 
+## Sitelink (cấp chiến dịch, dùng chung 2 nhóm)
+
+| Tiêu đề | URL | Mô tả 1 / Mô tả 2 |
+|---|---|---|
+| Bảo Hành 12 Tháng | /chinh-sach-bao-hanh/ | Bảo hành miễn phí lỗi chế tác / Làm sạch, đánh bóng trọn đời |
+| Miễn Phí Ship Toàn Quốc | /van-chuyen-giao-nhan/ | Free ship mọi đơn trên toàn quốc / Thanh toán COD, được đồng kiểm |
+| Đổi Trả Trong 7 Ngày | /tra-hang-hoan-tien/ | Đổi trả khi lỗi kỹ thuật, giao sai / Hộp quà niêm phong, an tâm mua |
+| Quà Noel & Năm Mới | /qua-noel-nam-moi/ | Gợi ý quà Noel và năm mới 2027 / Trang sức bạc S925 làm quà tặng |
+| Bông Tai Bạc S925 | /bong-tai/ | Bông tai Moissanite, ngọc trai / 12 mẫu bông tai bạc S925 cho nàng |
+| Dây Chuyền & Mặt Dây | /day-chuyen-mat-day/ | Mặt dây Moissanite trắng, xanh lá / Dây chuyền bạc S925 xi bạch kim |
+
 ## Việc cải thiện (chưa làm)
 
-- **Độ mạnh quảng cáo đang "Poor" ở cả 2 nhóm.** Nên thêm 15 tiêu đề (đang 13), thêm ảnh ngang 1200x628 và ảnh dọc 960x1200, thêm video (thư viện đã có 6 video ngắn 15 đến 18 giây), thêm sitelink. Phải hỏi anh Thai trước khi sửa.
+- **Video:** chưa có. Thư viện chỉ có video ngọc trai (sai sản phẩm) nên không gắn. Cần video Moissanite dưới 60 giây (dọc 9:16 hoặc vuông).
 - Thêm từ khóa phủ định cấp tài khoản: vàng, giá rẻ, sỉ, cũ, PNJ, DOJI, Bảo Tín, kim cương thật.
 - Sửa các ảnh bị từ chối (đúng tỷ lệ, không có chữ đè, không viền).

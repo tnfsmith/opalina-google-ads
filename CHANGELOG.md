@@ -48,3 +48,12 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Chưa có lượt hiển thị (chiến dịch vừa bắt đầu học).
 
 **Tạo repo này** để agent khác tiếp quản được.
+
+**Tối 18/12: làm theo khuyến nghị Google Advisor, phần độ mạnh quảng cáo** (anh Thai yêu cầu)
+- Cả 2 nhóm: thêm tiêu đề 14 "Miễn Phí Ship Toàn Quốc", 15 "Bảo Hành 12 Tháng Tại Opalina" và 2 tiêu đề dài (xem docs/02). Kiểm tra: 15 tiêu đề, 3 tiêu đề dài.
+- Thêm 6 sitelink cấp chiến dịch: bảo hành, free ship, đổi trả, trang quà Noel, danh mục bông tai, danh mục dây chuyền.
+- Ảnh nhóm bông tai: cắt ảnh anh Thai gửi (Moissanite trắng, xanh lá trong hộp nhung) thành 3 khổ, bỏ khung chữ. Không dùng ảnh Garnet, Topaz, Citrine, Amethyst và ảnh bìa có chữ.
+- Lọc ảnh theo yêu cầu "ảnh phải đẹp, chuẩn chỉnh": nhóm bông tai bỏ 7 ảnh quét từ web (nền tối, bạc ngả vàng), thêm 3 ảnh hộp quà, còn 16. Nhóm mặt dây bỏ 4 ảnh ngang cắt mất viên đá, thêm 11 ảnh cắt lại từ ảnh sản phẩm 1707x2560 trên web, còn 14.
+- Kiểm tra: cả 2 nhóm lưu xong, Google báo không có vấn đề chính sách. Độ mạnh quảng cáo đang tính lại (trước khi lọc, nhóm bông tai đạt Good).
+- Chưa gắn video: thư viện chỉ có video ngọc trai.
+- Mâu thuẫn còn mở: trang chính sách vận chuyển ghi 3 đến 7 ngày cho mọi đơn, chưa nhắc giao 4 giờ nội thành TP.HCM như quảng cáo. Chờ anh Thai quyết.

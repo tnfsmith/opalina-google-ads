@@ -6,13 +6,13 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 
 > **Agent tiếp quản: đọc [AGENTS.md](AGENTS.md) trước khi làm bất cứ việc gì.**
 
-## Tình trạng hiện tại (cập nhật 18/12/2026, 18:30 giờ Việt Nam)
+## Tình trạng hiện tại (cập nhật 18/12/2026, tối)
 
 | Hạng mục | Trạng thái |
 |---|---|
 | PMax mới `OPL_PMax_Moissanite_Noel26-NamMoi27` | **Đang chạy** (Eligible, Learning). 500.000đ/ngày, từ 18/12 đến 31/12/2026 |
-| Nhóm tài sản "Bong tai nu Moissanite" | Đã lưu, Google đang duyệt |
-| Nhóm tài sản "Mat day Moissanite" | Đã lưu, Google đang duyệt |
+| Nhóm tài sản "Bong tai nu Moissanite" | 15 tiêu đề, 3 tiêu đề dài, 16 ảnh đã lọc, 6 sitelink. Thiếu video |
+| Nhóm tài sản "Mat day Moissanite" | 15 tiêu đề, 3 tiêu đề dài, 14 ảnh đã lọc, 6 sitelink. Thiếu video |
 | Khu vực | Chỉ TP.HCM và Hà Nội (người đang ở trong khu vực) |
 | PMax cũ `Opalina-2026-08-11 10:58:18` | **Tạm dừng** (18/12, 17:37) |
 | Thẻ Google Ads trong Site Kit | Đã sửa về đúng thẻ của tài khoản |
@@ -37,7 +37,9 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 3. **Sáng 21/12:** gỡ tiêu đề "Đặt Trước 20/12 Kịp Noel" và mô tả "Đặt trước 20/12..." ở cả 2 nhóm. Thay bằng thông điệp năm mới.
 4. **Thứ Hai 21/12:** viết báo cáo tuần đầu.
 5. **Website:** ghi rõ "free ship nội thành TP.HCM" và "giao hỏa tốc 4 giờ" trên trang sản phẩm, để khớp với quảng cáo.
-6. **01/01/2027, khoảng 15:00 giờ Việt Nam:** chiến dịch tự dừng (tài khoản dùng múi giờ GMT-8). Viết tổng kết và đề xuất cho Tết Nguyên đán.
+6. **Video:** chờ anh Thai gửi video Moissanite dưới 60 giây rồi gắn vào 2 nhóm.
+7. **Landing page:** khi trang mới xong, hỏi anh Thai trước khi đổi Final URL.
+8. **01/01/2027, khoảng 15:00 giờ Việt Nam:** chiến dịch tự dừng (tài khoản dùng múi giờ GMT-8). Viết tổng kết và đề xuất cho Tết Nguyên đán.
 
 ## Quy ước về thông tin trong repo
 
