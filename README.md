@@ -17,6 +17,7 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 | PMax cũ `Opalina-2026-08-11 10:58:18` | **Tạm dừng** (18/12, 17:37) |
 | Thẻ Google Ads trong Site Kit | Đã sửa về đúng thẻ của tài khoản |
 | GA4 liên kết với Google Ads | Đã liên kết (18/12). Dữ liệu cần đến 24 giờ để hiện |
+| Header/footer trang Quà Noel và Quà Tết | Đã đổi theo mùa (18/12), snippet #19 trong Code Snippets. Trang chủ không đổi |
 | Chuyển đổi Mua hàng trong Ads | **Chưa xác nhận** đã ghi đơn. Kiểm tra tối 18/12 |
 
 ## Mục lục
