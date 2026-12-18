@@ -34,7 +34,7 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 
 1. **Tối 18/12:** kiểm tra chuyển đổi "Google for WooCommerce purchase action" đã ghi đơn chưa.
 2. **Trước 28/12:** nạp thêm khoảng 2 triệu. Tài khoản đang có 5 triệu, nhưng 14 ngày x 500.000đ cần khoảng 6,5 đến 7 triệu.
-3. **Sáng 21/12:** gỡ tiêu đề "Đặt Trước 20/12 Kịp Noel" và mô tả "Đặt trước 20/12..." ở cả 2 nhóm. Thay bằng thông điệp năm mới.
+3. **Sáng 21/12:** gỡ tiêu đề "Đặt Trước 20/12 Kịp Noel" và mô tả "Đặt trước 20/12..." ở cả 2 nhóm. Thay bằng thông điệp năm mới. Đề xuất tiêu đề thay thế: "Tặng Kèm Thẻ Kiểm Định GRA" (anh Thai xác nhận 18/12: GRA tặng kèm mặc định với Moissanite; hỏa tốc 4 giờ áp dụng cho đơn đặt trước 19h). Hỏi anh trước khi đổi.
 4. **Thứ Hai 21/12:** viết báo cáo tuần đầu.
 5. **Website:** ghi rõ "free ship nội thành TP.HCM" và "giao hỏa tốc 4 giờ" trên trang sản phẩm, để khớp với quảng cáo.
 6. **Video:** đủ 3 khổ, cả 2 nhóm đạt Excellent (18/12).
