@@ -48,3 +48,11 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Chưa có lượt hiển thị (chiến dịch vừa bắt đầu học).
 
 **Tạo repo này** để agent khác tiếp quản được.
+
+**~19:30: Landing page Moissanite và tối ưu trang sản phẩm** (anh Thai yêu cầu làm theo khuyến nghị B của Google Advisor)
+- Khảo sát: 4 trang sản phẩm đã có sẵn dải niềm tin (chính hãng, kiểm định GRA theo yêu cầu, bảo hành 12 tháng, freeship toàn quốc, đổi trả 7 ngày) và nút mua ghim trên di động của Woodmart. Chỉ có 1 đánh giá thật (mặt dây trắng); không thêm đánh giá giả.
+- Tạo trang **nháp** "Quà Moissanite Noel & Năm mới 2027", page `3147`, slug `/qua-moissanite/`. Nội dung là shortcode `[opl_moissanite_landing]` từ Code Snippets **#20** (mã nguồn `website/landing-moissanite/`). Giá và tồn kho lấy trực tiếp từ WooCommerce; nút "Mua ngay" thêm đúng biến thể vào giỏ và mở thẳng trang thanh toán.
+- Tải lên 2 ảnh hộp quà anh Thai gửi: media `3148`, `3149`.
+- Code Snippets **#21**: dòng "Nội thành TP.HCM: giao hỏa tốc trong 4 giờ, miễn phí ship" ngay dưới nút Mua, chỉ trên sản phẩm 1545–1548. Đã xóa cache LiteSpeed cho 4 sản phẩm.
+- Kiểm tra: trang nháp hiển thị đúng trên máy tính và di động (390px); thử "Mua ngay" bằng phiên khách mới (không đụng giỏ hàng của anh): vào trang thanh toán với "Combo (Mặt 5 li + Dây)" 581.000đ, miễn phí vận chuyển. 4 trang sản phẩm khi chưa đăng nhập đã có dòng hỏa tốc; trang chủ không đổi.
+- Chưa làm: công khai trang và đổi Final URL trong Google Ads (chờ anh Thai duyệt).
