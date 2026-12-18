@@ -1,6 +1,7 @@
 /* Opalina: nút nhạc nền cạnh logo cho 2 trang landing.
  * - Trang Quà Noel (2964): giai điệu Jingle Bells (J. Pierpont, 1857, phạm vi công cộng), chuông + tiếng lục lạc nhẹ.
- * - Trang Quà Tết (2969): giai điệu ngũ cung tự soạn (không lấy bài hát có bản quyền), tiếng đàn gảy, trống nhẹ, pháo hoa xa.
+ * - Trang Quà Tết (2969): giai điệu ngũ cung tự soạn, âm hưởng nhạc Tết truyền thống (sáo trúc, đàn tranh, trống, phách),
+ *   không chép bài hát có bản quyền; thêm tiếng pháo hoa xa.
  * Âm thanh tổng hợp bằng Web Audio ngay trên trình duyệt: không tải file nhạc, không lời.
  * Mặc định TẮT. Khách bấm nút mới phát. Âm lượng nhỏ, tự dừng khi chuyển tab.
  * Kèm: hoa mai + hoa đào ở logo chân trang Tết (lấy đúng hình đang dùng ở header, snippet #18). */
@@ -12,7 +13,7 @@
 	var THEME = isNoel ? 'noel' : 'tet';
 	var LABEL_ON = isNoel ? 'Bật nhạc Giáng sinh' : 'Bật nhạc Tết';
 	var LABEL_OFF = 'Tắt nhạc';
-	var VOL = isNoel ? 0.26 : 0.30;
+	var VOL = isNoel ? 0.26 : 0.19;
 
 	var BELL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a1.4 1.4 0 0 1 1.4 1.4v.4a5.8 5.8 0 0 1 4.4 5.6v4.2l1.9 2.1v.9H4.3v-.9l1.9-2.1v-4.2A5.8 5.8 0 0 1 10.6 5v-.4A1.4 1.4 0 0 1 12 3.2z" fill="currentColor"/><circle cx="12" cy="19.9" r="1.9" fill="currentColor"/><path d="M9.6 4.3C8.2 3 6.3 3.5 6.5 4.9c.2 1.2 2.1 1.3 3.1.7zM14.4 4.3c1.4-1.3 3.3-.8 3.1.6-.2 1.2-2.1 1.3-3.1.7z" fill="#e3262f"/><circle cx="12" cy="4.6" r="1" fill="#e3262f"/></svg>';
 	var LANTERN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8v2.4" stroke="currentColor" stroke-width="1.2"/><rect x="8.3" y="2.8" width="7.4" height="2" rx="1" fill="currentColor"/><ellipse cx="12" cy="11.3" rx="7" ry="6.4" fill="#e3262f" stroke="currentColor" stroke-width="1"/><path d="M12 4.9v12.8M8.6 6c-1.7 3.5-1.7 7.1 0 10.6M15.4 6c1.7 3.5 1.7 7.1 0 10.6" stroke="currentColor" stroke-width=".8" fill="none"/><rect x="9" y="17.2" width="6" height="1.9" rx=".9" fill="currentColor"/><path d="M12 19v4" stroke="currentColor" stroke-width="1.3"/></svg>';
@@ -103,15 +104,49 @@
 		SONG = build(mel, ch, 4);
 		SONG.beat = 0.29;
 	} else {
-		/* Giai điệu ngũ cung tự soạn cho Opalina (Đô - Rê - Mi - Son - La) */
-		var a = 'E5:.5 G5:.5 A5:1 G5:.5 E5:.5 D5:1 E5:.5 G5:.5 C6:.5 A5:.5 G5:2 A5:.5 C6:.5 D6:1 C6:.5 A5:.5 G5:1 A5:.5 G5:.5 E5:.5 D5:.5 C5:2';
-		var b2 = 'D5:.5 E5:.5 G5:1 E5:.5 G5:.5 A5:1 G5:.5 A5:.5 C6:.5 D6:.5 E6:2 D6:.5 C6:.5 A5:1 G5:.5 A5:.5 C6:1 A5:.5 G5:.5 E5:.5 D5:.5 C5:2';
-		var c = 'A5:1 G5:.5 A5:.5 C6:1 A5:1 G5:.5 E5:.5 G5:1 D5:2 E5:.5 G5:.5 A5:.5 G5:.5 E5:1 D5:1 C5:.5 D5:.5 E5:.5 G5:.5 C5:2';
-		var mel2 = seq(a + ' ' + b2 + ' ' + c + ' ' + b2);
+		/* Giai điệu ngũ cung tự soạn cho Opalina, âm hưởng nhạc Tết truyền thống Việt Nam:
+		 * sáo trúc dẫn giai điệu (luyến, rung hơi), đàn tranh rải hợp âm và vuốt dây đầu câu,
+		 * trống + phách giữ nhịp vui. Không chép giai điệu bài hát nào. */
+		var tA = 'G5:.5 A5:.5 C6:.75 A5:.25 G5:.5 E5:.5 G5:1 ' +
+			'A5:.5 G5:.5 E5:.5 D5:.5 E5:2 ' +
+			'G5:.5 E5:.5 D5:.5 C5:.5 D5:.75 E5:.25 G5:1 ' +
+			'A5:.5 C6:.5 A5:.5 G5:.5 A5:2 ' +
+			'C6:.5 D6:.5 E6:.75 D6:.25 C6:.5 A5:.5 C6:1 ' +
+			'D6:.5 C6:.5 A5:.5 G5:.5 A5:1 R:.5 G5:.5 ' +
+			'E5:.5 G5:.5 A5:.5 C6:.5 A5:.75 G5:.25 E5:.5 D5:.5 ' +
+			'C5:.5 D5:.5 E5:.5 G5:.5 C5:2';
+		var tB = 'E6:.5 E6:.5 D6:.5 C6:.5 D6:1 C6:.5 A5:.5 ' +
+			'C6:.5 C6:.5 A5:.5 G5:.5 A5:2 ' +
+			'G5:.5 A5:.5 G5:.5 E5:.5 G5:.75 A5:.25 C6:1 ' +
+			'D6:.5 E6:.5 D6:.5 C6:.5 D6:2 ' +
+			'E6:.5 D6:.5 C6:.5 A5:.5 C6:.75 D6:.25 E6:1 ' +
+			'D6:.5 C6:.5 A5:.5 G5:.5 A5:1 C6:1 ' +
+			'G5:.5 E5:.5 G5:.5 A5:.5 G5:.75 E5:.25 D5:1 ' +
+			'E5:.5 G5:.5 D5:.5 E5:.5 C5:2';
 		var C3 = 48, A2 = 45, D3 = 50, G2 = 43;
-		var ch2 = [C3, A2, D3, C3, D3, A2, D3, C3, A2, G2, A2, C3, D3, A2, D3, C3];
-		SONG = build(mel2, ch2, 4);
-		SONG.beat = 0.34;
+		var chA = [C3, A2, C3, A2, C3, A2, G2, C3], chB = [C3, A2, G2, D3, C3, A2, G2, C3];
+		var PENTA = [0, 2, 4, 7, 9];
+		var evT = [], bt = 0, bars = 0;
+		function addPart(mel, chords, dbl) {
+			var b0 = bt;
+			seq(mel).forEach(function (m) { if (m[0] !== null) evT.push({ b: bt, k: 'lead', n: m[0], d: m[1], dbl: dbl }); bt += m[1]; });
+			chords.forEach(function (r, i) {
+				var bb = b0 + i * 4;
+				/* đàn tranh rải: gốc - quãng 5 - quãng 8 - quãng 5, mỗi nửa phách */
+				var pat = [0, 7, 12, 7, 0, 7, 12, 16];
+				for (var j = 0; j < 8; j++) evT.push({ b: bb + j / 2, k: 'arp', n: r + 12 + pat[j], acc: j === 0 });
+				evT.push({ b: bb, k: 'bass', n: r });
+				for (var q = 0; q < 4; q++) evT.push({ b: bb + q, k: 'drum', acc: q === 0 || q === 2 });
+				for (var h = 0; h < 4; h++) evT.push({ b: bb + h + 0.5, k: 'phach' });
+				if (i % 4 === 0) { evT.push({ b: bb, k: 'cym' }); evT.push({ b: bb - 0.45, k: 'gliss', n: r + 24 }); }
+				bars++;
+			});
+		}
+		addPart(tA, chA, false); addPart(tB, chB, true);
+		addPart(tA, chA, false); addPart(tB, chB, true);
+		evT.sort(function (x, y) { return x.b - y.b; });
+		evT = evT.filter(function (e) { return e.b >= 0; });
+		SONG = { ev: evT, len: bt, beat: 0.40, penta: PENTA };
 	}
 
 	/* ---------- Bộ tổng hợp âm thanh ---------- */
@@ -146,15 +181,45 @@
 				osc('sine', f * 2, t, 0.09, 0.004, dec * 0.45);
 				osc('sine', f * 4.01, t, 0.035, 0.002, 0.18);
 			},
-			pluck: function (n, t, beats, beat) { /* đàn gảy (gợi tiếng đàn tranh) */
-				var f = mtof(n), dec = Math.min(1.4, 0.45 + beats * beat * 1.1);
-				var lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 3200; lp.connect(out);
-				var o = osc('triangle', f, t, 0.34, 0.004, dec, lp);
-				o.frequency.setValueAtTime(f * 0.975, t);
-				o.frequency.exponentialRampToValueAtTime(f, t + 0.05);
-				osc('sine', f * 2, t, 0.08, 0.003, dec * 0.35, lp);
-			},
 			bass: function (n, t, dur) { osc('triangle', mtof(n), t, 0.20, 0.01, dur); },
+			flute: function (n, t, beats, beat) { /* sáo trúc: hơi thổi, luyến vào nốt, rung hơi */
+				var f = mtof(n), len = Math.max(0.12, beats * beat * 0.92);
+				var lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 4200; lp.connect(out);
+				var g = ctx.createGain();
+				g.gain.setValueAtTime(0.0001, t);
+				g.gain.linearRampToValueAtTime(0.26, t + 0.035);
+				g.gain.setValueAtTime(0.22, t + Math.max(0.05, len - 0.06));
+				g.gain.exponentialRampToValueAtTime(0.0001, t + len + 0.09);
+				g.connect(lp);
+				var o = ctx.createOscillator(); o.type = 'sine';
+				o.frequency.setValueAtTime(f * 0.965, t);
+				o.frequency.exponentialRampToValueAtTime(f, t + 0.06);
+				var o2 = ctx.createOscillator(); o2.type = 'triangle'; o2.frequency.setValueAtTime(f, t);
+				var g2 = ctx.createGain(); g2.gain.value = 0.18; o2.connect(g2); g2.connect(g);
+				o.connect(g);
+				if (len > 0.35) { /* rung hơi ở nốt dài */
+					var lfo = ctx.createOscillator(), lg = ctx.createGain();
+					lfo.frequency.value = 5.6;
+					lg.gain.setValueAtTime(0, t); lg.gain.linearRampToValueAtTime(f * 0.014, t + 0.25);
+					lfo.connect(lg); lg.connect(o.frequency); lg.connect(o2.frequency);
+					lfo.start(t); lfo.stop(t + len + 0.15);
+				}
+				o.start(t); o2.start(t); o.stop(t + len + 0.15); o2.stop(t + len + 0.15);
+				noise(t, 0.09, 0.03, 'bandpass', f * 2, 2, lp); /* tiếng hơi */
+			},
+			tranh: function (n, t, peak) { /* đàn tranh: gảy sáng, nhấn nhẹ cao độ rồi thả */
+				var f = mtof(n);
+				var lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 3800; lp.connect(out);
+				var o = osc('triangle', f, t, peak, 0.003, 0.9, lp);
+				o.frequency.setValueAtTime(f, t);
+				o.frequency.setValueAtTime(f, t + 0.12);
+				o.frequency.linearRampToValueAtTime(f * 1.012, t + 0.28);
+				o.frequency.linearRampToValueAtTime(f, t + 0.5);
+				osc('sine', f * 2, t, peak * 0.35, 0.002, 0.3, lp);
+				osc('sine', f * 3, t, peak * 0.12, 0.002, 0.12, lp);
+			},
+			phach: function (t) { osc('sine', 1650, t, 0.07, 0.001, 0.04); osc('sine', 2480, t, 0.03, 0.001, 0.025); },
+			cym: function (t) { noise(t, 0.45, 0.035, 'highpass', 6500); },
 			sleigh: function (t, acc) { /* lục lạc */
 				noise(t, 0.07, acc ? 0.06 : 0.035, 'highpass', 7000);
 				noise(t + 0.03, 0.05, acc ? 0.035 : 0.02, 'highpass', 8000);
@@ -163,7 +228,6 @@
 				var o = osc('sine', 120, t, acc ? 0.30 : 0.16, 0.004, 0.22);
 				o.frequency.exponentialRampToValueAtTime(55, t + 0.15);
 			},
-			wood: function (t) { osc('sine', 1250, t, 0.05, 0.002, 0.05); },
 			firework: function (t) { /* pháo hoa ở xa: tiếng vút, tiếng nổ, tiếng lách tách */
 				var w = noise(t, 0.75, 0.025, 'bandpass', 350, 4);
 				w.frequency.exponentialRampToValueAtTime(2400, t + 0.7);
@@ -177,15 +241,27 @@
 
 	function playEv(E, ev, t, beat) {
 		if (ev.k === 'lead') {
-			isNoel ? E.bell(ev.n, t, ev.d, beat) : E.pluck(ev.n, t, ev.d, beat);
+			if (isNoel) E.bell(ev.n, t, ev.d, beat);
+			else { E.flute(ev.n, t, ev.d, beat); if (ev.dbl) E.tranh(ev.n - 12, t, 0.10); }
 		} else if (isNoel) {
 			if (ev.j === 0) E.bass(ev.n, t, beat * 1.6);
 			if (ev.j === 2) E.bass(ev.n + 7, t, beat * 1.6);
 			E.sleigh(t, ev.j % 2 === 1);
-		} else {
-			if (ev.j === 0) E.bass(ev.n, t, beat * 3.2);
-			E.drum(t, ev.j === 0 || ev.j === 2);
-			E.wood(t + beat / 2);
+		} else if (ev.k === 'arp') {
+			E.tranh(ev.n, t, ev.acc ? 0.11 : 0.075);
+		} else if (ev.k === 'bass') {
+			E.bass(ev.n, t, beat * 3.4);
+		} else if (ev.k === 'drum') {
+			E.drum(t, ev.acc);
+		} else if (ev.k === 'phach') {
+			E.phach(t);
+		} else if (ev.k === 'cym') {
+			E.cym(t);
+		} else if (ev.k === 'gliss') { /* vuốt dây đàn tranh đi lên trước đầu câu */
+			for (var g = 0; g < 6; g++) {
+				var nn2 = ev.n - 12 + SONG.penta[g % 5] + 12 * Math.floor(g / 5);
+				E.tranh(nn2, t + g * 0.06, 0.06);
+			}
 		}
 	}
 	/* xếp lịch các nốt trong khoảng [from, to) giây; dùng chung cho phát thật và kiểm tra offline */
@@ -202,7 +278,7 @@
 					st.i++;
 					if (st.i >= SONG.ev.length) { st.i = 0; st.loop0 += SONG.len * beat + beat; }
 				}
-				if (isTet) while (st.fw < to) { E.firework(st.fw); st.fw += 7 + Math.random() * 6; }
+				if (isTet) while (st.fw < to) { E.firework(st.fw); st.fw += 10 + Math.random() * 6; }
 			}
 		};
 	}

@@ -67,3 +67,9 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
   - Mặc định tắt, khách bấm mới phát (trình duyệt cũng chặn tự phát). Tự tắt khi khách chuyển tab. Âm lượng đo offline: khoảng -30 dBFS RMS, đỉnh khoảng -11 dBFS, tức nhạc nền nhỏ.
 - Cách làm: cập nhật snippet #19 (thêm phần `wp_footer` in script). Bản cũ của snippet nằm ở commit trước trong repo.
 - Kiểm tra: xóa cache LiteSpeed Post ID 2964, 2969. Khách chưa đăng nhập tải 2 trang thấy cả CSS và script mới; trang chủ không có. Đã bấm thử bật/tắt trên cả 2 trang, xem desktop và mobile 390px.
+
+**19:20: đổi nhạc trang Tết sang âm hưởng truyền thống Việt Nam** (anh Thai yêu cầu: tone như "Xuân đã về", "Tết đến rồi", vui tươi hơn)
+- Giai điệu ngũ cung mới, tự soạn, khoảng 50 giây rồi lặp. Không chép giai điệu 2 bài anh nêu vì có thể còn bản quyền.
+- Nhạc cụ mô phỏng: sáo trúc dẫn giai điệu (luyến vào nốt, rung hơi ở nốt dài), đàn tranh rải hợp âm theo nửa phách và vuốt dây đầu mỗi câu, đàn tranh đánh đôi giai điệu ở đoạn điệp khúc, trống, phách, chũm chọe nhẹ. Tiếng pháo hoa xa giãn ra 10 đến 16 giây một lần.
+- Âm lượng: khoảng -29 dBFS RMS, ngang nhạc trang Noel.
+- Cập nhật snippet #19, xóa cache LiteSpeed 2964, 2969. Kiểm tra: khách chưa đăng nhập tải được bản mới; trang chủ không có; bấm bật/tắt trên trang Tết chạy, console không lỗi.
