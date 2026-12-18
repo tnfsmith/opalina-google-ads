@@ -64,3 +64,8 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Nhóm bông tai: clip bông tai xanh lá và trắng. Nhóm mặt dây: clip mặt dây xanh lá và trắng.
 - Kiểm tra: bảng nhóm tài sản hiện "+2 videos" ở cả 2 nhóm, Google báo không có vấn đề chính sách.
 - Lưu ý: agent không nghe được nhạc nền. Nếu YouTube báo bản quyền âm thanh thì phải thay nhạc.
+
+**20:55: đối chiếu khuyến nghị CRO của Advisor, thêm video vuông và ngang** (anh Thai yêu cầu kiểm tra đã tối ưu hết chưa)
+- Từ 4 clip dọc, tạo bản vuông 1:1 (cắt giữa khung) và ngang 16:9 (clip dọc ở giữa, nền mờ), lưu ở `assets/ads-videos/`. Đăng qua kênh lưu trữ quảng cáo như lần trước.
+- Mỗi nhóm giờ có 6 video. Kiểm tra: độ mạnh quảng cáo cả 2 nhóm là **Excellent**, Google báo không có vấn đề chính sách.
+- Trang sản phẩm (chỉ đọc, không sửa): đã có nút "Mua Ngay" đưa thẳng tới thanh toán, dock Zalo/Messenger nổi trên di động, dòng giao hỏa tốc 4 giờ. Bộ ảnh sản phẩm chưa có ảnh hộp quà và thẻ GRA. Phần hỏi đáp còn ghi "nội thành nhận sau 1–2 ngày". Có 0 đánh giá.
