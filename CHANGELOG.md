@@ -78,3 +78,8 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Khôi phục vòng ngũ hành bản trước (vòng lớn có tên 5 hành, kết quả có thanh % và gợi ý mẫu), chỉ thay ô nhập năm sinh bằng ô gọn kiểu viên thuốc. Trên di động, bấm Xem ngay tự cuộn tới kết quả.
 - Hero: bỏ nút "Tư vấn AI miễn phí", thay bằng nút "Chọn đá hợp mệnh theo năm sinh" (cuộn tới ô nhập); bỏ dòng link trùng. Bỏ nút AI nổi góc trái; thanh mua di động trả lại nút Zalo. Chỉ còn 1 nút AI ở dải trên cùng.
 - Kiểm tra: nút mở đúng khung Dify; nhập 1995 ra Ất Hợi Sơn Đầu Hỏa; xem máy tính và di động 390px. Đã xóa cache page 3147.
+
+**23:15: landing, khối tra phong thủy** (anh Thai yêu cầu)
+- Sau khi tra mệnh: nút Telegram đổi thành "Đặt mua qua Telegram" (sao chép mẫu hợp mệnh đang chọn để dán vào bot đặt hàng), không còn "Hỏi thêm qua Telegram".
+- Thêm nút "Hỏi thêm trợ lý phong thủy AI": mở khung chat "Trợ lý phong thủy Opalina" ngay trên trang, cùng bot Dify và cách gửi thông tin như trang Quà Noel (mệnh, nạp âm, năm Can Chi, màu hợp và nên tránh, 4 mẫu kèm giá và link, lịch giao hàng). Có câu hỏi gợi ý, trả lời chạy chữ, link chỉ cho phép opalina.vn, Telegram, Zalo. Trên điện thoại khung chat mở từ dưới lên.
+- Kiểm tra: năm 1992 ra Nhâm Thân Kiếm Phong Kim; hỏi thử 1 câu, bot trả lời đúng mệnh và gợi ý đúng 4 mẫu với link sản phẩm. Đã xóa cache page 3147.
