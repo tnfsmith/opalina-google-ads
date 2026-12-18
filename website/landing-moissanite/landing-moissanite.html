@@ -190,8 +190,8 @@ body{overflow-x:clip}
 .oplm .contact-row a{color:var(--gold2);font-weight:700}
 
 /* STICKY MOBILE BAR */
-.oplm-bar{position:fixed;left:10px;right:10px;bottom:calc(10px + var(--oplm-tb,0px));z-index:390;display:none;align-items:center;gap:10px;padding:10px 10px 10px 16px;border-radius:18px;background:rgba(14,59,44,.96);backdrop-filter:blur(8px);color:#fff;box-shadow:0 18px 40px -12px rgba(0,0,0,.55);transform:translateY(140%);transition:transform .35s ease;font-family:"Plus Jakarta Sans",Arial,sans-serif}
-.oplm-bar.show{transform:none}
+.oplm-bar{position:fixed;left:10px;right:10px;bottom:calc(10px + var(--oplm-tb,0px));z-index:390;display:none;align-items:center;gap:10px;padding:10px 10px 10px 16px;border-radius:18px;background:rgba(14,59,44,.96);backdrop-filter:blur(8px);color:#fff;box-shadow:0 18px 40px -12px rgba(0,0,0,.55);transform:translateY(calc(100% + 30px + var(--oplm-tb,0px)));visibility:hidden;transition:transform .35s ease,visibility .35s;font-family:"Plus Jakarta Sans",Arial,sans-serif}
+.oplm-bar.show{transform:none;visibility:visible}
 body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,body.oplm-bar-on .osb-dock{translate:0 -80px;transition:translate .35s}
 .oplm-bar .t{flex:1;min-width:0;line-height:1.25}
 .oplm-bar .t small{display:block;font-size:11.5px;color:rgba(255,255,255,.72)}
