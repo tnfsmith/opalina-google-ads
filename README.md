@@ -17,8 +17,8 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 | PMax cũ `Opalina-2026-08-11 10:58:18` | **Tạm dừng** (18/12, 17:37) |
 | Thẻ Google Ads trong Site Kit | Đã sửa về đúng thẻ của tài khoản |
 | GA4 liên kết với Google Ads | Đã liên kết (18/12). Dữ liệu cần đến 24 giờ để hiện |
-| Landing page `/qua-moissanite/` (page 3147) | **Nháp**, chờ anh Thai duyệt rồi mới công khai và đổi Final URL |
-| Trang 4 sản phẩm Moissanite | Đã thêm dòng giao hỏa tốc 4 giờ dưới nút Mua (Code Snippets #21) |
+| Landing page `/qua-moissanite/` (page 3147) | **Đang chạy** từ 18/12 21:15. Final URL: bông tai `#bong-tai`, mặt dây `#mat-day` |
+| Trang 4 sản phẩm Moissanite | Dòng hỏa tốc 4 giờ (đơn trước 19h) dưới nút Mua, ô "Kèm thẻ GRA" (snippet #21); mô tả đã sửa GRA + giao hàng |
 | Chuyển đổi Mua hàng trong Ads | **Chưa xác nhận** đã ghi đơn. Kiểm tra tối 18/12 |
 
 ## Mục lục
@@ -38,7 +38,7 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 2. **Trước 28/12:** nạp thêm khoảng 2 triệu. Tài khoản đang có 5 triệu, nhưng 14 ngày x 500.000đ cần khoảng 6,5 đến 7 triệu.
 3. **Sáng 21/12:** gỡ tiêu đề "Đặt Trước 20/12 Kịp Noel" và mô tả "Đặt trước 20/12..." ở cả 2 nhóm. Thay bằng thông điệp năm mới.
 4. **Thứ Hai 21/12:** viết báo cáo tuần đầu.
-5. **Website:** đã thêm "giao hỏa tốc 4 giờ, miễn phí ship nội thành" dưới nút Mua (18/12). Còn lại: câu hỏi thường gặp trên trang sản phẩm vẫn ghi "nội thành thường nhận sau 1–2 ngày", cần sửa cho khớp.
+5. **Website:** xong 18/12: hỏa tốc 4 giờ cho đơn trước 19h và GRA kèm sẵn đã khớp trên landing, trang sản phẩm và mô tả.
 6. **01/01/2027, khoảng 15:00 giờ Việt Nam:** chiến dịch tự dừng (tài khoản dùng múi giờ GMT-8). Viết tổng kết và đề xuất cho Tết Nguyên đán.
 
 ## Quy ước về thông tin trong repo

@@ -56,3 +56,12 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Code Snippets **#21**: dòng "Nội thành TP.HCM: giao hỏa tốc trong 4 giờ, miễn phí ship" ngay dưới nút Mua, chỉ trên sản phẩm 1545–1548. Đã xóa cache LiteSpeed cho 4 sản phẩm.
 - Kiểm tra: trang nháp hiển thị đúng trên máy tính và di động (390px); thử "Mua ngay" bằng phiên khách mới (không đụng giỏ hàng của anh): vào trang thanh toán với "Combo (Mặt 5 li + Dây)" 581.000đ, miễn phí vận chuyển. 4 trang sản phẩm khi chưa đăng nhập đã có dòng hỏa tốc; trang chủ không đổi.
 - Chưa làm: công khai trang và đổi Final URL trong Google Ads (chờ anh Thai duyệt).
+
+**~21:30: Landing page công khai và nâng cấp theo góp ý của anh Thai**
+- Anh Thai xác nhận: thẻ GRA kèm sẵn với Moissanite (đá quý khác thì theo yêu cầu); hỏa tốc 4 giờ cho đơn đặt trước 19h nội thành TP.HCM; đơn thường giữ như cũ.
+- Mô tả 4 sản phẩm 1545–1548: sửa 3 câu GRA thành "kèm sẵn" và câu giao hàng thành "hỏa tốc 4 giờ cho đơn trước 19h; đơn thường nội thành 1–2 ngày, tỉnh 2–4 ngày". Bản gốc lưu ở meta `opl_desc_backup_20261218` của từng sản phẩm.
+- Snippet #21: dòng hỏa tốc ghi "đặt trước 19h", nút "Đặt qua Telegram"; ô "Kiểm định theo yêu cầu" ở dải niềm tin đổi thành "Kèm thẻ GRA" (chỉ 4 sản phẩm này).
+- Landing (snippet #20): video thật trong phần đầu và trong từng thẻ sản phẩm, khối 4 clip dọc (clip nén 540x960, tắt tiếng, media `3152`–`3159`), trang trí Noel (quả châu, nút ánh kim), trợ lý phong thủy theo năm sinh (Can Chi, Ngũ hành nạp âm, gợi ý sắc đá theo mô tả sản phẩm: trắng hợp Kim/Thủy, xanh lá hợp Mộc/Hỏa), nút đặt qua bot Telegram `@opalinasell_bot` (đầu trang, từng thẻ sản phẩm có sao chép mẫu đã chọn, thanh di động, cuối trang), nút mở Trợ lý AI của site.
+- 21:15: **công khai** `/qua-moissanite/` (anh Thai chọn "Công khai + đổi Final URL"). Luồng Google Ads đổi Final URL lúc 21:20: bông tai → `#bong-tai`, mặt dây → `#mat-day`. Không đổi slug và 2 anchor này nếu chưa báo.
+- Kiểm tra: trang trả 200 khi chưa đăng nhập, kể cả có UTM và gclid; năm 1988, 1990, 1995 ra đúng Đại Lâm Mộc, Lộ Bàng Thổ, Sơn Đầu Hỏa; video tự chạy khi cuộn tới. Đã xóa cache LiteSpeed cho 3147 và 1545–1548.
+- Lưu ý: tham số `?m=` trên URL là tham số lưu trữ của WordPress, sẽ ra 404. Đừng dùng nó khi gắn tham số quảng cáo.
