@@ -269,6 +269,8 @@ body{overflow-x:clip}
 .oplm .fs-link .orb{width:24px;height:24px;flex-basis:24px}
 .oplm .fs-link:hover{text-decoration:underline}
 .oplm-fab{position:fixed;left:18px;bottom:22px;z-index:380;padding:6px 18px 6px 8px;min-height:0;font-size:14.5px}
+.oplm-fab{opacity:0;visibility:hidden;translate:0 16px;transition:opacity .35s,visibility .35s,translate .35s}
+body.oplm-fab-on .oplm-fab{opacity:1;visibility:visible;translate:0 0}
 .oplm-fab .bot{width:30px;height:30px;flex-basis:30px}
 
 /* TELEGRAM trong thẻ + toast */
@@ -796,6 +798,10 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   P.forEach(function(p){var b=p.el.querySelector('[data-tg-card]'); if(!b)return; b.addEventListener('click',function(){var v=cur(p); var t='Mình muốn đặt: '+p.name+' – '+v[1]+' – '+vnd(v[2])+' (mã '+v[0]+', từ opalina.vn/qua-moissanite)'; var ok=copy(t); toast(ok?'Đã sao chép mẫu bạn chọn. Mở Telegram, dán vào bot để đặt.':'Mở Telegram và gửi tên mẫu cho bot để đặt.'); tgEvent(p.name+' - '+v[1]);});});
   document.querySelectorAll('.oplm [data-tg], #oplm-bar [data-tg]').forEach(function(a){a.addEventListener('click',function(){tgEvent('chung');});});
 
+  // Nút AI nổi chỉ hiện khi đã cuộn qua hero (không che giá ở màn đầu).
+  var heroEl=document.querySelector('.oplm .hero');
+  function fabTick(){var lim=heroEl?heroEl.getBoundingClientRect().bottom:-1; document.body.classList.toggle('oplm-fab-on',lim<0);}
+  window.addEventListener('scroll',fabTick,{passive:true}); fabTick();
   // ===== Trợ lý AI của site =====
   document.querySelectorAll('[data-ai-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();
     try{if(window.gtag)gtag('event','ai_consult_open',{event_label:a.className});}catch(e){}
