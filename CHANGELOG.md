@@ -104,3 +104,8 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 **09:20: đổi mục tiêu chuyển đổi của PMax mới** (anh Thai duyệt "Bỏ Page view, chỉ giữ Mua hàng")
 - Cài đặt chiến dịch > Conversion goals: từ "Account-default" (Purchases + Page views) sang "Campaign-specific", chỉ chọn Purchases. Mặc định tài khoản và chiến dịch khác giữ nguyên.
 - Kiểm tra: dòng tóm tắt hiện "optimized to drive Purchases"; danh sách chiến dịch hiện "Eligible (Learning)", hết cảnh báo "missing a primary conversion action".
+
+**09:35: sửa chuyển đổi "Click Messenger"** (anh Thai duyệt "Gắn mã đo click chat, để phụ")
+- Chuyển đổi tạo từ 2017 (ID 254185392), nguồn Website, sự kiện thủ công, chưa từng nhận dữ liệu vì site không có mã gửi sự kiện (nên báo Misconfigured và làm hỏng mục tiêu mặc định "Page views").
+- Trong Ads: Action optimization từ Primary sang **Secondary** (chỉ báo cáo, không dùng tối ưu giá thầu); đổi tên thành "Click chat - Messenger, Zalo, Telegram, Goi". Kiểm tra: trang cài đặt hiện "Page views, Secondary action" và tên mới.
+- Mã website: `website/tracking/snippet-click-chat-conversion.php` gửi `AW-828659332/es0eCLCfmnkQhK2RiwM` (500đ) khi bấm link m.me, messenger.com, zalo.me, t.me, tel:. Đã thử trên /qua-moissanite/ với gtag giả: 4 loại link đều gửi đúng, link thường không gửi. Không gửi thêm sự kiện GA4 vì Site Kit đã tự gửi `contact_link_click`. Chuyển luồng website gắn bằng Code Snippets.
