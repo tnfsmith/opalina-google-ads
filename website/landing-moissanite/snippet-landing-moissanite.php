@@ -342,6 +342,7 @@ body.oplm-fab-on .oplm-fab{opacity:1;visibility:visible;translate:0 0}
 .oplb-st{position:relative;max-width:min(1200px,100%);max-height:calc(100vh - 170px);overflow:auto;border-radius:14px;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.5);-webkit-overflow-scrolling:touch}
 .oplb-st img{display:block;width:100%;height:auto;max-width:none;cursor:zoom-in}
 .oplb-st.z img{width:240%;cursor:zoom-out}
+.oplb-zh{display:none}
 .oplb-cap{max-width:900px;margin:14px auto 0;color:#fff;text-align:center;font-size:15px;line-height:1.5}
 .oplb-cap small{display:block;color:rgba(255,255,255,.6);font-size:12.5px;margin-top:4px}
 .oplb button{position:absolute;border:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.14);display:grid;place-items:center;border-radius:50%;padding:0;min-height:0;transition:background .2s}
@@ -351,7 +352,7 @@ body.oplm-fab-on .oplm-fab{opacity:1;visibility:visible;translate:0 0}
 .oplb-p{left:10px}.oplb-n{right:10px}
 .oplb-c{position:absolute;top:22px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.8);font-size:14px;font-weight:700}
 html.oplb-on,html.oplb-on body{overflow:hidden}
-@media(max-width:767px){.oplm .rvc{flex-basis:290px;padding:14px 15px}.oplm .rvc .q{font-size:16px}.oplm .rv-track{gap:12px;padding:0 16px}.oplb{padding:58px 8px 84px}.oplb-st{max-height:calc(100vh - 230px)}.oplb-p,.oplb-n{top:auto;bottom:18px;margin:0}.oplb-p{left:calc(50% - 64px)}.oplb-n{right:calc(50% - 64px)}.oplb-cap{font-size:14.5px;padding:0 8px}}
+@media(max-width:767px){.oplm .rvc{flex-basis:290px;padding:14px 15px}.oplm .rvc .q{font-size:16px}.oplm .rv-track{gap:12px;padding:0 16px}.oplb{padding:58px 8px 84px}.oplb-st{max-height:calc(100vh - 230px)}.oplb-p,.oplb-n{top:auto;bottom:18px;margin:0}.oplb-p{left:calc(50% - 64px)}.oplb-n{right:calc(50% - 64px)}.oplb-cap{font-size:14.5px;padding:0 8px}.oplb-st.z img{width:280%}.oplb-st.z{max-height:calc(100vh - 200px)}.oplb-zh{display:inline-flex;margin-top:10px;padding:6px 12px;border-radius:999px;background:rgba(243,217,138,.18);border:1px solid rgba(243,217,138,.5);color:#f3d98a;font-size:13px;font-weight:700}.oplb.zm .oplb-cap{display:none}}
 
 /* THONG TIN NHANH */
 .oplm .qi{position:relative;background:radial-gradient(900px 380px at 50% 0,rgba(234,214,162,.38),transparent 70%),linear-gradient(180deg,#f6efe0,#fbf8f1)}
@@ -475,7 +476,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   .oplm .fs-wheel .el i{width:38px;height:38px}
   .oplm .fs-result .bar{grid-template-columns:84px 1fr 40px}
   .oplm .fs-form{max-width:none;height:auto;flex-direction:column;align-items:stretch;gap:8px;padding:8px;border-radius:20px}
-  .oplm .fs-sel{height:50px;border-radius:14px;background:rgba(255,255,255,.07);overflow:hidden}
+  .oplm .fs-sel{flex:0 0 50px;height:50px;border-radius:14px;background:rgba(255,255,255,.07);overflow:hidden}
   .oplm .fs-sel select{font-size:16px!important;padding:0 24px 0 12px!important;background-position:right 9px center!important}
   .oplm .fs-go{height:48px;font-size:15px}
   .oplm .ways{grid-template-columns:1fr}
@@ -956,15 +957,15 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   // Xem ảnh đánh giá: phóng to, đóng, qua lại, vuốt trên di động, phím mũi tên.
   var RVLB=[].slice.call(document.querySelectorAll('.oplm .rv-sp:not(.clone)')).map(function(a){return {src:a.getAttribute('href'),cap:a.getAttribute('data-cap'),alt:(a.querySelector('img')||{}).alt||''};});
   var lb=null, li=0;
-  function lbShow(i){li=(i+RVLB.length)%RVLB.length; var it=RVLB[li], st=lb.querySelector('.oplb-st'), im=st.querySelector('img'); st.classList.remove('z'); st.scrollTop=0; st.scrollLeft=0; im.src=it.src; im.alt=it.alt;
-    lb.querySelector('.oplb-cap').innerHTML=esc(it.cap)+'<small>Ảnh chụp từ Shopee Mall @opalina.vn · đã che tên và mã đơn của khách'+(window.innerWidth<768?' · chạm ảnh để phóng to':'')+'</small>'; lb.querySelector('.oplb-c').textContent=(li+1)+' / '+RVLB.length;
+  function lbShow(i){li=(i+RVLB.length)%RVLB.length; var it=RVLB[li], st=lb.querySelector('.oplb-st'), im=st.querySelector('img'); st.classList.remove('z'); lb.classList.remove('zm'); st.scrollTop=0; st.scrollLeft=0; im.src=it.src; im.alt=it.alt;
+    lb.querySelector('.oplb-cap').innerHTML=esc(it.cap)+'<small>Ảnh chụp từ Shopee Mall @opalina.vn · đã che tên và mã đơn của khách</small>'; lb.querySelector('.oplb-c').textContent=(li+1)+' / '+RVLB.length;
     var nx=new Image(); nx.src=RVLB[(li+1)%RVLB.length].src;}
   function lbOpen(i){ if(!lb){lb=document.createElement('div');lb.className='oplb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Ảnh đánh giá của khách');
-      lb.innerHTML='<div class="oplb-c"></div><button type="button" class="oplb-x" aria-label="Đóng">×</button><button type="button" class="oplb-p" aria-label="Ảnh trước">‹</button><div class="oplb-st"><img alt=""></div><div class="oplb-cap"></div><button type="button" class="oplb-n" aria-label="Ảnh sau">›</button>';
+      lb.innerHTML='<div class="oplb-c"></div><button type="button" class="oplb-x" aria-label="Đóng">×</button><button type="button" class="oplb-p" aria-label="Ảnh trước">‹</button><div class="oplb-st"><img alt=""></div><span class="oplb-zh">Chạm vào ảnh để phóng to, chạm lần nữa để thu nhỏ</span><div class="oplb-cap"></div><button type="button" class="oplb-n" aria-label="Ảnh sau">›</button>';
       document.body.appendChild(lb);
       lb.querySelector('.oplb-x').onclick=lbClose; lb.querySelector('.oplb-p').onclick=function(){lbShow(li-1);}; lb.querySelector('.oplb-n').onclick=function(){lbShow(li+1);};
       lb.addEventListener('click',function(e){if(e.target===lb)lbClose();});
-      var st=lb.querySelector('.oplb-st'); st.querySelector('img').addEventListener('click',function(){st.classList.toggle('z');});
+      var st=lb.querySelector('.oplb-st'); st.querySelector('img').addEventListener('click',function(e){var im=this, rx=e.offsetX/im.clientWidth, ry=e.offsetY/im.clientHeight, on=st.classList.toggle('z'); lb.classList.toggle('zm',on); if(on){st.scrollLeft=rx*im.clientWidth-st.clientWidth/2; st.scrollTop=ry*im.clientHeight-st.clientHeight/2;}});
       var sx=0,sy=0; lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY;},{passive:true});
       lb.addEventListener('touchend',function(e){if(st.classList.contains('z'))return; var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy; if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5) lbShow(li+(dx<0?1:-1));},{passive:true});
       document.addEventListener('keydown',function(e){if(lb.hidden)return; if(e.key==='Escape')lbClose(); else if(e.key==='ArrowRight')lbShow(li+1); else if(e.key==='ArrowLeft')lbShow(li-1);});}
