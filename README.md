@@ -17,7 +17,7 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 | PMax cũ `Opalina-2026-08-11 10:58:18` | **Tạm dừng** (18/12, 17:37) |
 | Thẻ Google Ads trong Site Kit | Đã sửa về đúng thẻ của tài khoản |
 | GA4 liên kết với Google Ads | Đã liên kết (18/12). Dữ liệu cần đến 24 giờ để hiện |
-| Landing page `/qua-moissanite/` (page 3147) | **Đang chạy** từ 18/12 21:15. Final URL: bông tai `#bong-tai`, mặt dây `#mat-day`. 22:20 thêm header Noel, nút Tư vấn AI, SEO/GEO (Rank Math + schema) |
+| Landing page `/qua-moissanite/` (page 3147) | **Đang chạy** từ 18/12 21:15. Final URL: bông tai `#bong-tai`, mặt dây `#mat-day`. 22:20 thêm header Noel, nút Tư vấn AI, SEO/GEO (Rank Math + schema). 19/12: chọn ngày/tháng/năm sinh, 2 hàng đánh giá Shopee có xem ảnh, bảng giá có nút Mua ngay |
 | Trang 4 sản phẩm Moissanite | Dòng hỏa tốc 4 giờ (đơn trước 19h) dưới nút Mua, ô "Kèm thẻ GRA" (snippet #21); mô tả đã sửa GRA + giao hàng |
 | Chuyển đổi Mua hàng trong Ads | **Chưa xác nhận** đã ghi đơn. Kiểm tra tối 18/12 |
 

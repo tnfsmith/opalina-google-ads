@@ -90,3 +90,15 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Tạo Code Snippets **#22** "OPL - Đo click chat (Messenger, Zalo, Telegram, Gọi)", chỉ chạy front-end, toàn site, đã kích hoạt. Xóa toàn bộ cache LiteSpeed.
 - Kiểm tra: trang chủ, `/qua-moissanite/`, `/qua-noel-nam-moi/` khi chưa đăng nhập đều có mã; bấm thử link gọi điện, Zalo, Telegram trên landing đều gửi conversion `AW-828659332/es0eCLCfmnkQhK2RiwM` (thử bằng gtag giả, chặn mở link).
 - Tắt snippet #22 là gỡ hoàn toàn.
+
+## 19/12/2026 ~12:30 landing Moissanite: chọn ngày sinh, đánh giá Shopee, bảng giá
+
+Anh Thai yêu cầu (19/12 11:22). Snippet #20 (`website/landing-moissanite/`), xóa cache trang 3147.
+- Nút "Tư vấn miễn phí" trên cùng giờ chạy xuống mục "Phong thủy · Khoa học · AI" và làm sáng khung chọn năm (không mở chat nữa).
+- Ô nhập năm đổi thành 3 danh sách Ngày / Tháng / Năm (1935 đến 2015) như trang Quà Noel. Chỉ bắt buộc năm. Có ngày tháng thì đổi sang năm âm lịch theo ngày Tết (giờ Việt Nam), ví dụ 20/01/1990 ra Kỷ Tỵ 1989, Đại Lâm Mộc. Ngày sinh gửi kèm sang khung chat Dify.
+- Mục "Khách hàng nói gì": bỏ lưới cũ, thay bằng 2 hàng cuộn ngang tự chạy ngược chiều (dừng khi rê chuột, chạm, vuốt; tắt tự chạy khi máy bật giảm chuyển động). Hàng 1: 6 thẻ từ 6 ảnh chụp đánh giá 5 sao ở Shopee Mall @opalina.vn. Hàng 2: 3 cảm nhận khách ở trang chủ (Bảo Phương, khanhine_, annguyen1007) và đánh giá thật trên website. Bấm thẻ mở khung xem ảnh: đóng, qua lại, phím mũi tên, vuốt, chạm để phóng to trên di động.
+- 6 ảnh đánh giá đã che tên khách (3 ký tự đầu + 2 cuối), che mã đơn, làm mờ ảnh đại diện, cắt bỏ phần phản hồi của shop (có họ tên khách). Media 3168 đến 3173. Ảnh gốc chưa che không đưa lên repo.
+- Bảng giá: nền và viền nổi bật hơn, nút "Chọn mua" từng dòng chạy tới đúng thẻ sản phẩm, hàng nút "Mua ngay" (lên Bộ sưu tập), Telegram @opalinasell_bot, Zalo 0935.23.1818, Gọi 07 8484 8888. Dòng "Đặt hàng" có liên kết.
+- Đoạn "Tóm tắt nhanh" rộng ra, còn 2 dòng trên desktop. Di động: chữ nội dung tăng 1 đến 2px.
+- Sự kiện GA4 mới: `review_gallery_open`, `price_table_buy`.
+- Kiểm tra: desktop 1440px và di động 390px; 20/01/1990 ra Mộc; mở gallery 1/6, qua 2/6, đóng bằng Esc; slug và neo `#bong-tai`, `#mat-day` giữ nguyên.
