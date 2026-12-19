@@ -100,3 +100,7 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Cả 2 nhóm Ad strength Excellent. Chuyển đổi "[304d] Google for WooCommerce purchase action" vẫn "Awaiting conversions".
 - Trạng thái chiến dịch: "Eligible (Limited) — Your targeted goal is missing a primary conversion action". Chẩn đoán: Tài khoản, Tài sản, Tín hiệu, Sản phẩm, Dữ liệu doanh nghiệp đều ổn; chiến lược giá thầu đang học (còn 5 ngày).
 - Nguyên nhân: chiến dịch dùng mục tiêu mặc định của tài khoản, trong đó có mục tiêu "Page view" (nguồn Website) không có hành động chuyển đổi chính nào (Misconfigured). Đề xuất bỏ "Page view" khỏi mục tiêu của chiến dịch, chỉ giữ Mua hàng. Chờ anh Thai duyệt.
+
+**09:20: đổi mục tiêu chuyển đổi của PMax mới** (anh Thai duyệt "Bỏ Page view, chỉ giữ Mua hàng")
+- Cài đặt chiến dịch > Conversion goals: từ "Account-default" (Purchases + Page views) sang "Campaign-specific", chỉ chọn Purchases. Mặc định tài khoản và chiến dịch khác giữ nguyên.
+- Kiểm tra: dòng tóm tắt hiện "optimized to drive Purchases"; danh sách chiến dịch hiện "Eligible (Learning)", hết cảnh báo "missing a primary conversion action".

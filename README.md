@@ -10,7 +10,7 @@ Chiến dịch hiện tại: **Noel 2026 và Năm mới 2027**, chạy cho 4 s�
 
 | Hạng mục | Trạng thái |
 |---|---|
-| PMax mới `OPL_PMax_Moissanite_Noel26-NamMoi27` | **Đang chạy** (Eligible, Learning). 500.000đ/ngày, từ 18/12 đến 31/12/2026 |
+| PMax mới `OPL_PMax_Moissanite_Noel26-NamMoi27` | **Đang chạy** (Eligible, Learning). 500.000đ/ngày, từ 18/12 đến 31/12/2026. Mục tiêu chuyển đổi: riêng chiến dịch, chỉ Mua hàng (từ 19/12) |
 | Nhóm tài sản "Bong tai nu Moissanite" | 15 tiêu đề, 3 tiêu đề dài, Excellent: 16 ảnh, 6 video (dọc, vuông, ngang), 6 sitelink |
 | Nhóm tài sản "Mat day Moissanite" | 15 tiêu đề, 3 tiêu đề dài, Excellent: 14 ảnh, 6 video (dọc, vuông, ngang), 6 sitelink |
 | Khu vực | Chỉ TP.HCM và Hà Nội (người đang ở trong khu vực) |
