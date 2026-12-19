@@ -954,11 +954,11 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
   if(rows[1]) rvDone.then(function(){marquee(rows[1]);});
 
   // Xem ảnh đánh giá: phóng to, đóng, qua lại, vuốt trên di động, phím mũi tên.
-  var LB=[].slice.call(document.querySelectorAll('.oplm .rv-sp:not(.clone)')).map(function(a){return {src:a.getAttribute('href'),cap:a.getAttribute('data-cap'),alt:(a.querySelector('img')||{}).alt||''};});
+  var RVLB=[].slice.call(document.querySelectorAll('.oplm .rv-sp:not(.clone)')).map(function(a){return {src:a.getAttribute('href'),cap:a.getAttribute('data-cap'),alt:(a.querySelector('img')||{}).alt||''};});
   var lb=null, li=0;
-  function lbShow(i){li=(i+LB.length)%LB.length; var it=LB[li], st=lb.querySelector('.oplb-st'), im=st.querySelector('img'); st.classList.remove('z'); st.scrollTop=0; st.scrollLeft=0; im.src=it.src; im.alt=it.alt;
-    lb.querySelector('.oplb-cap').innerHTML=esc(it.cap)+'<small>Ảnh chụp từ Shopee Mall @opalina.vn · đã che tên và mã đơn của khách'+(window.innerWidth<768?' · chạm ảnh để phóng to':'')+'</small>'; lb.querySelector('.oplb-c').textContent=(li+1)+' / '+LB.length;
-    var nx=new Image(); nx.src=LB[(li+1)%LB.length].src;}
+  function lbShow(i){li=(i+RVLB.length)%RVLB.length; var it=RVLB[li], st=lb.querySelector('.oplb-st'), im=st.querySelector('img'); st.classList.remove('z'); st.scrollTop=0; st.scrollLeft=0; im.src=it.src; im.alt=it.alt;
+    lb.querySelector('.oplb-cap').innerHTML=esc(it.cap)+'<small>Ảnh chụp từ Shopee Mall @opalina.vn · đã che tên và mã đơn của khách'+(window.innerWidth<768?' · chạm ảnh để phóng to':'')+'</small>'; lb.querySelector('.oplb-c').textContent=(li+1)+' / '+RVLB.length;
+    var nx=new Image(); nx.src=RVLB[(li+1)%RVLB.length].src;}
   function lbOpen(i){ if(!lb){lb=document.createElement('div');lb.className='oplb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Ảnh đánh giá của khách');
       lb.innerHTML='<div class="oplb-c"></div><button type="button" class="oplb-x" aria-label="Đóng">×</button><button type="button" class="oplb-p" aria-label="Ảnh trước">‹</button><div class="oplb-st"><img alt=""></div><div class="oplb-cap"></div><button type="button" class="oplb-n" aria-label="Ảnh sau">›</button>';
       document.body.appendChild(lb);
@@ -971,7 +971,7 @@ body.oplm-bar-on .scrollToTop,body.oplm-bar-on .opalina-assistant.oa-floating,bo
     lbShow(i); lb.hidden=false; document.documentElement.classList.add('oplb-on'); lb.querySelector('.oplb-x').focus({preventScroll:true});
     try{if(window.gtag)gtag('event','review_gallery_open',{event_label:'shopee '+(li+1)});}catch(e){} }
   function lbClose(){if(!lb)return; lb.hidden=true; document.documentElement.classList.remove('oplb-on');}
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.oplm .rv-sp'); if(!a||!LB.length)return; e.preventDefault(); e.stopImmediatePropagation(); lbOpen(+a.getAttribute('data-lb')||0);},true);
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.oplm .rv-sp'); if(!a||!RVLB.length)return; e.preventDefault(); e.stopImmediatePropagation(); lbOpen(+a.getAttribute('data-lb')||0);},true);
 
   // Đếm ngược theo mùa (giờ Việt Nam).
   var rib=document.querySelector('[data-ribbon]'), rt=document.querySelector('[data-ribbon-text]'), eb=document.querySelector('[data-season-eyebrow]');
