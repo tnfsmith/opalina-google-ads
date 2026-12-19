@@ -22,7 +22,8 @@ function opl_msn_price_rows() {
 	if ( ! function_exists( 'wc_get_product' ) ) {
 		return '';
 	}
-	$rows = '';
+	$rows    = '';
+	$anchors = array( 1546 => 'bong-tai-trang', 1545 => 'bong-tai-xanh', 1548 => 'mat-day-trang', 1547 => 'mat-day-xanh' );
 	foreach ( opl_msn_items() as $it ) {
 		$p = wc_get_product( $it[0] );
 		if ( ! $p ) {
@@ -36,7 +37,8 @@ function opl_msn_price_rows() {
 		}
 		$price = ( $lo === $hi ) ? opl_msn_vnd( $lo ) : opl_msn_vnd( $lo ) . ' – ' . opl_msn_vnd( $hi );
 		$rows .= '<tr><th scope="row"><a href="' . esc_url( get_permalink( $it[0] ) ) . '">' . esc_html( $it[1] ) . '</a><small>' . esc_html( $it[2] ) . '</small></th>'
-			. '<td class="opt">' . esc_html( $it[2] ) . '</td><td><b data-pt="' . (int) $it[0] . '">' . esc_html( $price ) . '</b></td></tr>';
+			. '<td class="opt">' . esc_html( $it[2] ) . '</td><td><b data-pt="' . (int) $it[0] . '">' . esc_html( $price ) . '</b>'
+			. ( isset( $anchors[ $it[0] ] ) ? '<a class="qi-buy" href="#' . $anchors[ $it[0] ] . '">Chọn mua</a>' : '' ) . '</td></tr>';
 	}
 	return $rows;
 }
