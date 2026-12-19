@@ -83,3 +83,10 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Sau khi tra mệnh: nút Telegram đổi thành "Đặt mua qua Telegram" (sao chép mẫu hợp mệnh đang chọn để dán vào bot đặt hàng), không còn "Hỏi thêm qua Telegram".
 - Thêm nút "Hỏi thêm trợ lý phong thủy AI": mở khung chat "Trợ lý phong thủy Opalina" ngay trên trang, cùng bot Dify và cách gửi thông tin như trang Quà Noel (mệnh, nạp âm, năm Can Chi, màu hợp và nên tránh, 4 mẫu kèm giá và link, lịch giao hàng). Có câu hỏi gợi ý, trả lời chạy chữ, link chỉ cho phép opalina.vn, Telegram, Zalo. Trên điện thoại khung chat mở từ dưới lên.
 - Kiểm tra: năm 1992 ra Nhâm Thân Kiếm Phong Kim; hỏi thử 1 câu, bot trả lời đúng mệnh và gợi ý đúng 4 mẫu với link sản phẩm. Đã xóa cache page 3147.
+
+## 19/12/2026
+
+**~09:40: gắn mã đo click chat** (anh Thai duyệt thẻ "Gắn mã đo click chat, để phụ"; mã do luồng Google Ads viết, `website/tracking/snippet-click-chat-conversion.php` trên main, commit 7e7dc36)
+- Tạo Code Snippets **#22** "OPL - Đo click chat (Messenger, Zalo, Telegram, Gọi)", chỉ chạy front-end, toàn site, đã kích hoạt. Xóa toàn bộ cache LiteSpeed.
+- Kiểm tra: trang chủ, `/qua-moissanite/`, `/qua-noel-nam-moi/` khi chưa đăng nhập đều có mã; bấm thử link gọi điện, Zalo, Telegram trên landing đều gửi conversion `AW-828659332/es0eCLCfmnkQhK2RiwM` (thử bằng gtag giả, chặn mở link).
+- Tắt snippet #22 là gỡ hoàn toàn.
