@@ -92,3 +92,11 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
   - Vàng 24k, 9999, vàng tây: anh Thai muốn giữ khách tìm vàng.
 - Cũng không thêm tên thương hiệu đối thủ, để giữ khách đang so sánh giá.
 - Kiểm tra: danh sách hiện "1 - 10 of 39". Công cụ ước tính mức ảnh hưởng báo mất 0% giá trị chuyển đổi, vì chiến dịch chưa có dữ liệu.
+
+## 19/12/2026
+
+**09:00: kiểm tra định kỳ (không thay đổi gì)**
+- PMax mới từ khi xuất bản: 0 lượt hiển thị, 0 lượt nhấp, 0đ chi, 0 chuyển đổi. PMax cũ vẫn Paused, 0đ.
+- Cả 2 nhóm Ad strength Excellent. Chuyển đổi "[304d] Google for WooCommerce purchase action" vẫn "Awaiting conversions".
+- Trạng thái chiến dịch: "Eligible (Limited) — Your targeted goal is missing a primary conversion action". Chẩn đoán: Tài khoản, Tài sản, Tín hiệu, Sản phẩm, Dữ liệu doanh nghiệp đều ổn; chiến lược giá thầu đang học (còn 5 ngày).
+- Nguyên nhân: chiến dịch dùng mục tiêu mặc định của tài khoản, trong đó có mục tiêu "Page view" (nguồn Website) không có hành động chuyển đổi chính nào (Misconfigured). Đề xuất bỏ "Page view" khỏi mục tiêu của chiến dịch, chỉ giữ Mua hàng. Chờ anh Thai duyệt.
