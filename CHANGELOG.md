@@ -119,3 +119,10 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 
 **18:27: tắt snippet #22** (anh Thai chọn "Anh đã gỡ, tắt snippet #22": anh tự gỡ chuyển đổi Click chat lúc 15:00)
 - Luồng website tắt (không xóa) Code Snippets #22, xóa cache LiteSpeed. Kiểm tra khi chưa đăng nhập: trang chủ, /qua-moissanite/, /qua-noel-nam-moi/ không còn mã `es0eCLCfmnkQhK2RiwM`. Lượt bấm chat vẫn có trong GA4 qua sự kiện `contact_link_click` của Site Kit. File `website/tracking/snippet-click-chat-conversion.php` giữ lại để tham khảo.
+
+## 20/12/2026
+
+**09:00: kiểm tra (không thay đổi gì)**
+- PMax mới, toàn thời gian đến 19/12 giờ PT: vẫn 0 hiển thị, 0 click, 0đ (khoảng 40 giờ sau khi xuất bản, 24 giờ sau khi sửa mục tiêu).
+- Đã soát: trạng thái Eligible (Learning), chẩn đoán không có lỗi; 2 nhóm tài sản Eligible + Excellent; sản phẩm trong nhóm Eligible; giá thầu Maximize conversion value không đặt tROAS; số dư 5.000.000đ; chính sách: không có lỗi quảng cáo. Tài khoản có "Advertiser verification (Dun & Bradstreet) recommended", anh Thai đã nộp 19/12, đang xét (tối đa 5 ngày làm việc).
+- Chưa thấy nguyên nhân chặn rõ ràng. Kiểm lại 21/12 09:00 (cùng lúc gỡ tiêu đề "Đặt trước 20/12"). Nếu vẫn 0: đề xuất anh Thai chat hỗ trợ Google Ads, hoặc tạm mở vùng ra toàn Việt Nam (hỏi trước).
