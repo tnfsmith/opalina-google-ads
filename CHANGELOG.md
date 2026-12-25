@@ -148,3 +148,9 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Kiểm tra: Google báo không có vấn đề chính sách sau mỗi lần lưu. Mở lại nhóm bông tai thấy đúng các dòng mới. Độ mạnh quảng cáo cả 2 nhóm đang tính lại (Pending).
 - Lưu ý: hạn 28/12 theo lời anh Thai, chưa thấy trên website. Giao toàn quốc 3 đến 7 ngày, nên chỉ đơn nội thành TP.HCM là chắc kịp.
 - Để dành, chưa dùng: "Quà Tết Dương Lịch 2027", "Quà Đầu Năm 2027 Cho Nàng".
+
+## 25/12/2026
+
+**23:00: kiểm tra (không thay đổi gì)** (việc nhắc 21/12 bị lỗi giữa chừng, làm bù)
+- Anh Thai chọn "Thay bằng câu GRA + Năm mới" cho dòng "Đặt trước 20/12". Khi mở 2 nhóm thì nội dung **đã được sửa từ trước** (không phải luồng này): cả 2 nhóm có tiêu đề "Tặng Kèm Thẻ Kiểm Định GRA", "Đặt Trước 28/12 Kịp Năm Mới"; mô tả "Đặt trước 28/12 để kịp quà Tết Dương lịch. Nội thành TP.HCM giao hỏa tốc 4 giờ." và "Quà năm mới 2027 cho nàng: ... kèm thẻ GRA."; đã bỏ "Quà Noel Cho Bạn Gái". Còn sót chữ Noel ở tiêu đề dài 2 và mô tả 1. Sau 28/12 cần gỡ dòng "Đặt trước 28/12".
+- PMax mới, 30 ngày đến 24/12: vẫn **0 hiển thị, 0 click, 0đ**; trạng thái Eligible. Chính sách: không lỗi, xác minh nhà quảng cáo đã xong (chỉ còn mục EU political ads khuyến nghị). Số dư 5.000.000đ. Chưa tìm ra nguyên nhân; đề xuất anh Thai liên hệ hỗ trợ Google Ads.
