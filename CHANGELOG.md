@@ -126,3 +126,13 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - PMax mới, toàn thời gian đến 19/12 giờ PT: vẫn 0 hiển thị, 0 click, 0đ (khoảng 40 giờ sau khi xuất bản, 24 giờ sau khi sửa mục tiêu).
 - Đã soát: trạng thái Eligible (Learning), chẩn đoán không có lỗi; 2 nhóm tài sản Eligible + Excellent; sản phẩm trong nhóm Eligible; giá thầu Maximize conversion value không đặt tROAS; số dư 5.000.000đ; chính sách: không có lỗi quảng cáo. Tài khoản có "Advertiser verification (Dun & Bradstreet) recommended", anh Thai đã nộp 19/12, đang xét (tối đa 5 ngày làm việc).
 - Chưa thấy nguyên nhân chặn rõ ràng. Kiểm lại 21/12 09:00 (cùng lúc gỡ tiêu đề "Đặt trước 20/12"). Nếu vẫn 0: đề xuất anh Thai chat hỗ trợ Google Ads, hoặc tạm mở vùng ra toàn Việt Nam (hỏi trước).
+
+## 21/12/2026
+
+**Khoảng 13:30: kiểm tra (không thay đổi gì)**
+- Cả 3 chiến dịch đang bật (PMax Moissanite và 2 chiến dịch Search LQT) đều 0 hiển thị trong 30 ngày. Trạng thái Eligible, chẩn đoán PMax không báo lỗi. Số dư 5.000.000đ, không có thông báo.
+
+**Khoảng 14:30: gỡ dòng Noel hết hạn khỏi PMax Moissanite** (anh Thai duyệt "Gỡ tiêu đề Noel")
+- Cả 2 nhóm "Bong tai nu Moissanite" và "Mat day Moissanite": gỡ tiêu đề "Đặt Trước 20/12 Kịp Noel" và mô tả "Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina."
+- Kiểm tra: Google báo không có vấn đề chính sách. Mỗi nhóm còn 14 tiêu đề và 4 mô tả, không còn dòng nào nhắc 20/12. Độ mạnh quảng cáo đang tính lại (Pending).
+- Chưa thêm dòng năm mới thay vào.
