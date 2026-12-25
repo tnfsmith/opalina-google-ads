@@ -136,3 +136,15 @@ Mỗi dòng ghi: làm gì, ai duyệt, kiểm tra ra sao.
 - Cả 2 nhóm "Bong tai nu Moissanite" và "Mat day Moissanite": gỡ tiêu đề "Đặt Trước 20/12 Kịp Noel" và mô tả "Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina."
 - Kiểm tra: Google báo không có vấn đề chính sách. Mỗi nhóm còn 14 tiêu đề và 4 mô tả, không còn dòng nào nhắc 20/12. Độ mạnh quảng cáo đang tính lại (Pending).
 - Chưa thêm dòng năm mới thay vào.
+
+## 25/12/2026
+
+**Khoảng 15:20: thêm dòng năm mới vào PMax Moissanite** (anh Thai duyệt "Làm như vậy")
+- Cả 2 nhóm "Bong tai nu Moissanite" và "Mat day Moissanite":
+  - Thay tiêu đề "Quà Noel Cho Bạn Gái" bằng "Tặng Kèm Thẻ Kiểm Định GRA".
+  - Thêm tiêu đề "Đặt Trước 28/12 Kịp Năm Mới" (đủ 15 tiêu đề).
+  - Thay mô tả "Nội thành TP.HCM giao hỏa tốc trong 4 giờ, free ship. Đặt quà Noel ngay hôm nay!" bằng "Đặt trước 28/12 để kịp quà Tết Dương lịch. Nội thành TP.HCM giao hỏa tốc 4 giờ."
+  - Thêm mô tả "Quà năm mới 2027 cho nàng: Moissanite lấp lánh trên bạc S925 xi bạch kim, kèm thẻ GRA." (đủ 5 mô tả).
+- Kiểm tra: Google báo không có vấn đề chính sách sau mỗi lần lưu. Mở lại nhóm bông tai thấy đúng các dòng mới. Độ mạnh quảng cáo cả 2 nhóm đang tính lại (Pending).
+- Lưu ý: hạn 28/12 theo lời anh Thai, chưa thấy trên website. Giao toàn quốc 3 đến 7 ngày, nên chỉ đơn nội thành TP.HCM là chắc kịp.
+- Để dành, chưa dùng: "Quà Tết Dương Lịch 2027", "Quà Đầu Năm 2027 Cho Nàng".

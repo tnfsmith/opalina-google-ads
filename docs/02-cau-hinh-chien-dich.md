@@ -47,20 +47,21 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 **13 tiêu đề (tối đa 30 ký tự):**
 
 1. Bông Tai Moissanite Bạc S925
-2. Quà Noel Cho Bạn Gái
+2. Tặng Kèm Thẻ Kiểm Định GRA (thay "Quà Noel Cho Bạn Gái" 25/12)
 3. Moissanite Trắng & Xanh Lá
 4. Bông Tai Nụ 4 Li Và 5 Li
 5. Opalina Trang Sức Bạc S925
 6. Quà Năm Mới 2027 Ý Nghĩa
 7. Bông Tai Moissanite Từ 308K
 8. Lấp Lánh Như Kim Cương
-9. Đặt Trước 20/12 Kịp Noel ← **gỡ sau 20/12**
+9. ~~Đặt Trước 20/12 Kịp Noel~~ (gỡ 21/12)
 10. Bạc S925 Xi Bạch Kim
 11. Đá Moissanite Lab-Created
 12. Giao Hỏa Tốc 4H Nội Thành HCM
 13. Free Ship Nội Thành TP.HCM
 14. Miễn Phí Ship Toàn Quốc
 15. Bảo Hành 12 Tháng Tại Opalina
+16. Đặt Trước 28/12 Kịp Năm Mới (thêm 25/12)
 
 **3 tiêu đề dài:**
 
@@ -73,8 +74,9 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 1. Moissanite lấp lánh trên bạc S925 xi bạch kim. Quà Noel và năm mới cho nàng.
 2. Chọn 1 chiếc hoặc 1 đôi, cỡ 4 li hoặc 5 li. Đặt online tại Opalina.
 3. Đá Moissanite giác cắt tròn trên bạc S925 xi bạch kim, đeo hằng ngày.
-4. Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina. ← **gỡ sau 20/12**
-5. Nội thành TP.HCM giao hỏa tốc trong 4 giờ, free ship. Đặt quà Noel ngay hôm nay!
+4. ~~Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina.~~ (gỡ 21/12)
+5. Đặt trước 28/12 để kịp quà Tết Dương lịch. Nội thành TP.HCM giao hỏa tốc 4 giờ. (thay mô tả "...Đặt quà Noel ngay hôm nay!" 25/12)
+6. Quà năm mới 2027 cho nàng: Moissanite lấp lánh trên bạc S925 xi bạch kim, kèm thẻ GRA. (thêm 25/12)
 
 **Hình ảnh (16, lọc lại 18/12 tối):** 4 dọc 4:5, 6 vuông, 6 ngang. Gồm 4 ảnh sản phẩm gốc nền đá trắng và 12 ảnh hộp quà nhung cắt từ ảnh anh Thai gửi (file trong `assets/ads-images/`). Đã bỏ ảnh quét từ web có nền tối hoặc làm bạc trông ngả vàng.
 
@@ -89,7 +91,7 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 **13 tiêu đề:**
 
 1. Dây Chuyền Moissanite S925
-2. Quà Noel Cho Bạn Gái
+2. Tặng Kèm Thẻ Kiểm Định GRA (thay "Quà Noel Cho Bạn Gái" 25/12)
 3. Moissanite Trắng & Xanh Lá
 4. Mặt Dây 4 Li Và 5 Li
 5. Opalina Trang Sức Bạc S925
@@ -100,9 +102,10 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 10. Giao Hỏa Tốc 4H Nội Thành HCM
 11. Free Ship Nội Thành TP.HCM
 12. Bạc S925 Xi Bạch Kim
-13. Đặt Trước 20/12 Kịp Noel ← **gỡ sau 20/12**
+13. ~~Đặt Trước 20/12 Kịp Noel~~ (gỡ 21/12)
 14. Miễn Phí Ship Toàn Quốc
 15. Bảo Hành 12 Tháng Tại Opalina
+16. Đặt Trước 28/12 Kịp Năm Mới (thêm 25/12)
 
 **3 tiêu đề dài:**
 
@@ -114,9 +117,10 @@ Lưu ý khi kiểm tra: ở dạng bảng (Table), cột "Audience signal" có t
 
 1. Moissanite lấp lánh trên bạc S925 xi bạch kim. Quà Noel và năm mới cho nàng.
 2. Chọn mặt dây riêng hoặc combo kèm dây, cỡ 4 li hoặc 5 li. Đặt online tại Opalina.
-3. Nội thành TP.HCM giao hỏa tốc trong 4 giờ, free ship. Đặt quà Noel ngay hôm nay!
+3. Đặt trước 28/12 để kịp quà Tết Dương lịch. Nội thành TP.HCM giao hỏa tốc 4 giờ. (thay mô tả "...Đặt quà Noel ngay hôm nay!" 25/12)
 4. Đá Moissanite giác cắt tròn trên bạc S925 xi bạch kim, đeo hằng ngày.
-5. Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina. ← **gỡ sau 20/12**
+5. ~~Đặt trước 20/12 để kịp nhận quà Noel. Giao hàng toàn quốc từ Opalina.~~ (gỡ 21/12)
+6. Quà năm mới 2027 cho nàng: Moissanite lấp lánh trên bạc S925 xi bạch kim, kèm thẻ GRA. (thêm 25/12)
 
 **Hình ảnh (14, lọc lại 18/12 tối):** 3 vuông gốc `OPL-PP-*-1200x1200`, cộng 11 ảnh cắt lại từ ảnh sản phẩm trên web (`OPL-PP-MSW-5-*`, `OPL-PP-MSG-5-*`, 1707x2560) để đủ viên đá và móc: ngang, vuông, dọc 4:5, có 3 ảnh người mẫu đeo. Đã bỏ 4 ảnh ngang cũ vì cắt mất viên đá.
 
